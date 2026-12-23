@@ -26,8 +26,17 @@ header{background:var(--deep);color:#fff;padding:14px var(--pad);display:flex;al
 .tabs button{background:none;border:0;border-bottom:3px solid transparent;color:#d7e4e1;padding:10px 0;min-height:44px;white-space:nowrap;cursor:pointer;font-weight:500}
 .tabs button[aria-pressed=true]{color:#fff;border-color:var(--sun)}
 .tools{display:flex;gap:8px}
-.tools select,.tools input{height:44px;border-radius:22px;border:1px solid #ffffff55;background:transparent;color:#fff;padding:0 16px}
-.tools option{color:#000}.tools input{width:150px}.tools input::placeholder{color:#d7e4e1}
+.tools #days,.tools input{height:44px;border-radius:22px;border:1px solid #ffffff55;background:transparent;color:#fff;padding:0 16px}
+.cal{position:relative}#days{cursor:pointer;white-space:nowrap}#days::after{content:"";display:inline-block;width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);margin-left:10px}
+#pop{position:absolute;z-index:9;right:0;top:52px;width:336px;max-width:calc(100vw - 36px);background:#fff;color:var(--ink);border-radius:14px;padding:18px;box-shadow:0 14px 44px #0a201f4d}
+#pop button{border:0;background:none;border-radius:8px;min-height:40px;cursor:pointer;padding:0}
+#pop button:hover:enabled{background:#ffe3cb}#pop button:disabled{color:#9aa6a4;cursor:default}
+#pop button[aria-pressed=true]{background:var(--deep);color:#fff;font-weight:600}
+.yr{display:flex;align-items:center;justify-content:space-between;font:600 21px var(--serif);margin-bottom:10px}.yr button{width:44px;font-size:20px}
+.mo{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line);font-size:14px}
+.dy{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:15px}.dy span{font-size:12px;color:var(--mute);padding:4px 0}
+#pop .today{width:100%;margin-top:12px;background:var(--pale);font-weight:600}
+.tools input{width:150px}.tools input::placeholder{color:#d7e4e1}
 /* tin chính */
 .hero{background:var(--deep);color:#fff;display:grid;grid-template-columns:minmax(340px,37%) 1fr;min-height:min(76vh,720px)}
 .hero .txt{padding:clamp(26px,4vw,56px) var(--pad);display:flex;flex-direction:column;justify-content:flex-end;gap:16px;align-items:flex-start}
@@ -79,14 +88,14 @@ footer{background:var(--deep);color:#d7e4e1;padding:40px var(--pad) 56px;font-si
 footer ul{columns:3;padding-left:18px}summary{cursor:pointer;min-height:36px;color:#fff;font-weight:600}.bad{color:var(--sun)}
 @media(max-width:1000px){.tiles{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}.tabs{order:3;flex-basis:100%}.tools{margin-left:auto}}
 @media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0}.hero>a{order:-1}.hero .pic{min-height:0;aspect-ratio:5/4}header{gap:8px 12px}.head .pill{padding:0 16px;font-size:14px}h2{font-size:27px}.date{margin:0}
-.cards,.split,.links.two,.digest{grid-template-columns:1fr}.digest{gap:16px}.tools input{width:96px}.tools select{width:118px}.tools select,.tools input{padding:0 12px;font-size:16px}
+.cards,.split,.links.two,.digest{grid-template-columns:1fr}.digest{gap:16px}header{position:relative}.cal{position:static}#pop{left:18px;right:18px;top:64px;width:auto;max-width:none}.tools input{width:96px}.tools #days,.tools input{padding:0 14px;font-size:16px}
 .on-deep.f{padding-left:0;padding-right:0}.on-deep.f .head,.on-deep.f .links,.on-deep.f .digest{padding:0 var(--pad)}.tile .b{left:14px;right:12px;bottom:14px}.tile h3{font-size:16px}footer ul{columns:1}}
 @media(prefers-reduced-motion:reduce){*,*::before{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header><button class="logo" id="home">Hot News</button><nav class="tabs" id="tabs" aria-label="Chủ đề"></nav>
-<div class="tools"><select id="days" aria-label="Chọn ngày"></select><input id="q" type="search" placeholder="Tìm tin" aria-label="Tìm trong ngày"></div></header>
+<div class="tools"><div class="cal"><button id="days" aria-haspopup="dialog" aria-expanded="false">Hôm nay</button><div id="pop" role="dialog" aria-label="Chọn ngày" hidden></div></div><input id="q" type="search" placeholder="Tìm tin" aria-label="Tìm trong ngày"></div></header>
 <p id="warn" hidden></p>
 <main id="main"><p class="empty" style="padding-left:var(--pad)">Đang tải…</p></main>
 <footer><div class="in"><details><summary id="hs">Tình trạng nguồn tin</summary><ul id="health"></ul></details>
@@ -147,10 +156,24 @@ function render(){
   const lead=doc.topics.filter(t=>t.id!=='fashion').flatMap(t=>t.items.slice(0,8)).filter(i=>i.image).sort((x,y)=>(y.also?.length||0)-(x.also?.length||0))[0]||doc.topics.flatMap(t=>t.items)[0];
   if(lead)m.append(hero(lead,day));
   doc.topics.forEach(t=>m.append(band(t,lead)))}
+// lịch: chỉ bấm được năm, tháng, ngày có bản tin
+let closeCal=()=>{};
+function calendar(y,m){
+  const p2=n=>String(n).padStart(2,'0'),has=x=>days.find(d=>d.startsWith(x)),years=[...new Set(days.map(d=>+d.slice(0,4)))],P=$('pop');
+  const btn=(txt,on,off,fn,label)=>{const b=el('button','',txt);b.disabled=off;if(on!=null)b.setAttribute('aria-pressed',on);if(label)b.setAttribute('aria-label',label);b.onclick=fn;return b};
+  const jump=Y=>{const d=has(Y+'-'+p2(m))||has(Y+'-');calendar(Y,+d.slice(5,7))};
+  const older=years.find(v=>v<y),newer=years.filter(v=>v>y).pop();
+  const M=el('div','mo'),D=el('div','dy');
+  for(let k=1;k<=12;k++)M.append(btn('Th'+k,k===m,!has(`${y}-${p2(k)}`),()=>calendar(y,k),`Tháng ${k} năm ${y}`));
+  ['T2','T3','T4','T5','T6','T7','CN'].forEach(x=>D.append(el('span','',x)));
+  const gap=(new Date(Date.UTC(y,m-1,1)).getUTCDay()+6)%7,n=new Date(Date.UTC(y,m,0)).getUTCDate();
+  for(let k=1;k<=n;k++){const d=`${y}-${p2(m)}-${p2(k)}`,b=btn(k,d===doc.date,!days.includes(d),()=>{closeCal();show(d);scrollTo({top:0,behavior:'instant'})},`Ngày ${k} tháng ${m} năm ${y}`);if(k===1)b.style.gridColumnStart=gap+1;D.append(b)}
+  const t=btn('Bản tin mới nhất',null,false,()=>{closeCal();show(days[0]);scrollTo({top:0,behavior:'instant'})});t.className='today';
+  P.replaceChildren(el('div','yr',btn('‹',null,!older,()=>jump(older),'Năm trước'),String(y),btn('›',null,!newer,()=>jump(newer),'Năm sau')),M,D,t)}
 function go(t){tab=t;$('q').value='';render();scrollTo({top:0,behavior:'instant'})}
 async function show(d){
   try{doc=await get(`data/${d}.json`)}catch{$('main').textContent='';$('main').append(el('section','',el('p','empty','Không tải được bản tin ngày này. Hãy thử tải lại trang.')));return}
-  const k=days.indexOf(d);$('days').value=d;history.replaceState(null,'',k===0?location.pathname:'#'+d);
+  const k=days.indexOf(d);$('days').textContent=k===0&&d===vnToday()?'Hôm nay':fmt(d+'T05:00:00Z',{day:'2-digit',month:'2-digit',year:days[0].slice(0,4)===d.slice(0,4)?undefined:'numeric'});history.replaceState(null,'',k===0?location.pathname:'#'+d);
   const late=k===0&&(Date.parse(vnToday())-Date.parse(d))/864e5>=2;
   $('warn').hidden=!late;if(late)$('warn').textContent=`Bản tin đã ngừng cập nhật từ ${fmt(d,{day:'numeric',month:'numeric'})}. Mở tab Actions trong GitHub để xem lỗi và chạy lại.`;
   const bad=doc.health.filter(h=>h.status==='failed'),L={direct:'lấy trực tiếp',backup:'lấy qua Google News',quiet:'không có tin mới',failed:'đang lỗi'};
@@ -161,8 +184,12 @@ async function show(d){
 (async()=>{
   try{days=(await get('data/index.json')).days}catch{}
   if(!days.length){$('main').textContent='';$('main').append(el('section','',el('p','empty','Chưa có bản tin nào. Bản đầu tiên sẽ xuất hiện sau lần chạy đầu.')));return}
-  days.forEach((d,n)=>{const o=el('option','',n===0&&d===vnToday()?'Hôm nay':fmt(d+'T05:00:00Z',{day:'2-digit',month:'2-digit',year:'numeric'}));o.value=d;$('days').append(o)});
-  $('days').onchange=e=>show(e.target.value);$('home').onclick=()=>doc&&go('all');
+  const toggle=o=>{$('pop').hidden=!o;$('days').setAttribute('aria-expanded',o);if(o&&doc)calendar(...doc.date.split('-').map(Number))};
+  $('days').onclick=()=>toggle($('pop').hidden);
+  addEventListener('pointerdown',e=>{if(!e.target.closest('.cal'))toggle(false)});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('pop').hidden){toggle(false);$('days').focus()}});
+  closeCal=()=>toggle(false);
+  $('home').onclick=()=>doc&&go('all');
   let w;$('q').oninput=()=>{clearTimeout(w);w=setTimeout(()=>doc&&render(),150)};
   const h=location.hash.slice(1);show(days.includes(h)?h:days[0])})();
 </script>

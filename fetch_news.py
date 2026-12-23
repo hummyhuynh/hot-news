@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = Path(os.environ.get("NEWS_DATA_DIR", ROOT / "site" / "data"))
 CONFIG = Path(os.environ.get("NEWS_CONFIG", ROOT / "sources.json"))
 VN = timezone(timedelta(hours=7))
-KEEP_DAYS = 180
+KEEP_DAYS = 1830  # khoảng 5 năm
 UA = "Mozilla/5.0 (compatible; PersonalNewsDigest/1.0; RSS reader)"
 
 

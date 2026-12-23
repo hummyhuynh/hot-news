@@ -31,4 +31,4 @@ Key hỏng hoặc hết hạn mức thì trang vẫn có tin, chỉ thiếu ph�
 
 - Cuối trang có mục **Tình trạng nguồn tin** cho biết báo nào đang lỗi.
 - Trang tự cảnh báo khi đã 2 ngày không có bản tin mới. Khi đó mở tab **Actions** để xem lỗi.
-- Trang lưu lại 180 ngày gần nhất.
+- Trang lưu lại khoảng 5 năm gần nhất. Bấm ô ngày ở góc trên để chọn năm, tháng, ngày.
