@@ -1,0 +1,46 @@
+{
+  "topics": [
+    {
+      "id": "tech", "name": "Công nghệ & AI", "window_hours": 48, "max_items": 24,
+      "sources": [
+        {"name": "TechCrunch AI", "lang": "en", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "backup": "site:techcrunch.com AI"},
+        {"name": "The Verge", "lang": "en", "url": "https://www.theverge.com/rss/index.xml", "backup": "site:theverge.com tech"},
+        {"name": "MIT Technology Review", "lang": "en", "url": "https://www.technologyreview.com/feed/", "backup": "site:technologyreview.com"},
+        {"name": "Ars Technica AI", "lang": "en", "url": "https://arstechnica.com/ai/feed/", "backup": "site:arstechnica.com AI"},
+        {"name": "VnExpress Số hóa", "lang": "vi", "url": "https://vnexpress.net/rss/so-hoa.rss", "backup": "site:vnexpress.net công nghệ AI"},
+        {"name": "Tuổi Trẻ Công nghệ", "lang": "vi", "url": "https://tuoitre.vn/rss/nhip-song-so.rss", "backup": "site:tuoitre.vn công nghệ"}
+      ]
+    },
+    {
+      "id": "fashion", "name": "Thời trang", "window_hours": 72, "max_items": 20,
+      "sources": [
+        {"name": "Vogue", "lang": "en", "url": "https://www.vogue.com/feed/rss", "backup": "site:vogue.com fashion trend"},
+        {"name": "WWD", "lang": "en", "url": "https://wwd.com/fashion-news/feed/", "backup": "site:wwd.com fashion"},
+        {"name": "Fashionista", "lang": "en", "url": "https://fashionista.com/feed", "backup": "site:fashionista.com"},
+        {"name": "The Guardian Fashion", "lang": "en", "url": "https://www.theguardian.com/fashion/rss", "backup": "site:theguardian.com/fashion"},
+        {"name": "ELLE Việt Nam", "lang": "vi", "url": "https://www.elle.vn/feed", "backup": "site:elle.vn thời trang"},
+        {"name": "Harper's Bazaar Việt Nam", "lang": "vi", "url": "https://bazaarvietnam.vn/feed/", "backup": "site:bazaarvietnam.vn thời trang"}
+      ]
+    },
+    {
+      "id": "world", "name": "Tài chính thế giới", "window_hours": 36, "max_items": 20,
+      "sources": [
+        {"name": "CNBC Finance", "lang": "en", "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html", "backup": "site:cnbc.com markets"},
+        {"name": "BBC Business", "lang": "en", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "backup": "site:bbc.com business"},
+        {"name": "Financial Times", "lang": "en", "paywall": true, "url": "https://www.ft.com/markets?format=rss", "backup": "site:ft.com markets"},
+        {"name": "Bloomberg", "lang": "en", "paywall": true, "url": "https://feeds.bloomberg.com/markets/news.rss", "backup": "site:bloomberg.com markets"}
+      ]
+    },
+    {
+      "id": "vietnam", "name": "Tài chính Việt Nam", "window_hours": 36, "max_items": 24,
+      "sources": [
+        {"name": "VnExpress Kinh doanh", "lang": "vi", "url": "https://vnexpress.net/rss/kinh-doanh.rss", "backup": "site:vnexpress.net kinh doanh"},
+        {"name": "VnEconomy", "lang": "vi", "url": "https://vneconomy.vn/chung-khoan.rss", "backup": "site:vneconomy.vn tài chính"},
+        {"name": "CafeF", "lang": "vi", "url": "https://cafef.vn/thi-truong-chung-khoan.rss", "backup": "site:cafef.vn chứng khoán"},
+        {"name": "Tuổi Trẻ Kinh doanh", "lang": "vi", "url": "https://tuoitre.vn/rss/kinh-doanh.rss", "backup": "site:tuoitre.vn kinh doanh"},
+        {"name": "Financial Times: Vietnam", "lang": "en", "paywall": true, "url": "https://www.ft.com/vietnam?format=rss", "backup": "site:ft.com Vietnam economy"}
+      ]
+    }
+  ],
+  "skip_if_title_contains": ["quay số", "trúng thưởng", "khuyến mãi", "khuyến mại", "coupon", "promo code", "best deals", "deals of the day", "gift guide", "horoscope", "crossword"]
+}
