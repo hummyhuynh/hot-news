@@ -176,6 +176,35 @@ def select(items, limit, now, hours, prefer=()):
     return picked
 
 
+def article_image(link):
+    """Ảnh đại diện (og:image) của bài báo, thường lớn và nét hơn ảnh trong RSS."""
+    if "news.google.com" in link:
+        return ""
+    try:
+        head = http(link, headers={"Accept": "text/html"}, timeout=12)[:600_000].decode("utf-8", "ignore")
+    except Exception:
+        return ""
+    for tag in re.findall(r"<meta\b[^>]*>", head, re.I):
+        if re.search(r"""(property|name)\s*=\s*["']?(og:image|og:image:secure_url|twitter:image)["'\s>]""", tag, re.I):
+            m = re.search(r"""content\s*=\s*(?:"([^"]+)"|'([^']+)')""", tag, re.I)
+            url = html.unescape((m[1] or m[2]).strip()) if m else ""
+            if url.startswith("//"):
+                url = "https:" + url
+            if url.startswith("https://") and not re.search(r"logo|default|placeholder|favicon", url, re.I):
+                return url
+    return ""
+
+
+def add_images(topics):
+    items = [i for t in topics for i in t["items"]]
+    with cf.ThreadPoolExecutor(12) as ex:
+        for i, url in zip(items, ex.map(lambda i: article_image(i["link"]), items)):
+            i["image"] = url or i["image"]
+    for t in topics:
+        print(f"Ảnh {t['id']}: {sum(bool(i['image']) for i in t['items'])}/{len(t['items'])}",
+              "| thiếu:", ", ".join(sorted({i["source"] for i in t["items"] if not i["image"]})))
+
+
 def add_vietnamese(topics):
     """Tuỳ chọn. Lỗi ở đây chỉ làm mất phần tóm tắt, tin vẫn đăng bình thường."""
     key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -256,6 +285,7 @@ def main():
     if total == 0:
         print("Không lấy được tin nào; giữ nguyên bản tin cũ.")
         return 1
+    add_images(topics)
     ai = add_vietnamese(topics)
     print(f"Tổng {total} tin, tóm tắt tiếng Việt: {ai}")
     doc = {"date": today, "updated": now.astimezone(VN).isoformat(timespec="minutes"), "ai": ai,
