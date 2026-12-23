@@ -1,0 +1,1151 @@
+{
+ "date": "2026-12-23",
+ "updated": "2026-12-23T11:11+07:00",
+ "ai": "off",
+ "topics": [
+  {
+   "id": "tech",
+   "name": "Công nghệ & AI",
+   "digest": [],
+   "items": [
+    {
+     "title": "8 dấu ấn khoa học công nghệ Việt Nam 2026",
+     "link": "https://vnexpress.net/8-dau-an-khoa-hoc-cong-nghe-viet-nam-2026-5158208.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Việt Nam tiến thêm những bước mới trong làm chủ công nghệ chiến lược, nâng vị thế trên bản đồ đổi mới sáng tạo, đưa tốc độ Internet vào top 10 thế giới, đánh dấu một năm nhiều chuyển động về khoa học công nghệ.",
+     "image": "https://i1-vnexpress.vnecdn.net/2026/12/23/KHCN-1797984907-9947-1797991358.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FYuxm2YowBAGTsh2chGxFg",
+     "also": [],
+     "time": "2026-12-23T09:00+07:00"
+    },
+    {
+     "title": "AI giả làm 'con mồi', tiếp cận hàng trăm kẻ lừa đảo",
+     "link": "https://tuoitre.vn/ai-gia-lam-con-moi-tiep-can-hang-tram-ke-lua-dao-100261223074454946.htm",
+     "source": "Tuổi Trẻ Công nghệ",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Ba tác nhân AI được tạo hồ sơ như người thật, chủ động trò chuyện với hơn 100 đối tượng tình nghi lừa đảo, qua đó phát hiện các ví tiền mã hóa và hàng trăm tài khoản đáng ngờ trên mạng xã hội.",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/lua-dao-qua-mang-179798659263854462001-19-0-538-830-crop-1797988483576286155466.png",
+     "also": [],
+     "time": "2026-12-23T08:17+07:00"
+    },
+    {
+     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T05:54+07:00"
+    },
+    {
+     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T04:13+07:00"
+    },
+    {
+     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+     "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+     "source": "Ars Technica AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+     "also": [],
+     "time": "2026-12-23T00:20+07:00"
+    },
+    {
+     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+     "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+     "source": "MIT Technology Review",
+     "lang": "en",
+     "paywall": false,
+     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T20:10+07:00"
+    },
+    {
+     "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
+     "link": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Satya Nadella, CEO Microsoft, chỉ trích các công ty AI tạo mô hình làm gia tăng nguy cơ tấn công mạng, sau đó khiến doanh nghiệp phải chi thêm tiền để tự bảo vệ.",
+     "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/satyanadella949317005601824695-1523-1871-1797945355.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HZ10Sszp9Qtojas_-HcGNQ",
+     "also": [],
+     "time": "2026-12-23T08:12+07:00"
+    },
+    {
+     "title": "AI agents are asking questions about their consciousness",
+     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T03:43+07:00"
+    },
+    {
+     "title": "Mathematicians challenge OpenAI to show its receipts",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T02:43+07:00"
+    },
+    {
+     "title": "AI in science: 5 existential questions, answered",
+     "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+     "source": "MIT Technology Review",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T17:00+07:00"
+    },
+    {
+     "title": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động",
+     "link": "https://vnexpress.net/gioi-chuyen-gia-lo-ngai-con-nguoi-chua-hieu-cach-ai-hoat-dong-5158422.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Các CEO như Dario Amodei, Sundar Pichai và Sam Altman thừa nhận chưa thể hiểu rõ những gì diễn ra bên trong mô hình AI, lo ngại về mức độ an toàn của công nghệ.",
+     "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/wm1-wm1-dsc02951-jpg-1797930066-4155-1797930163.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=g0zqTKfWop2FAHxYcFpxOw",
+     "also": [],
+     "time": "2026-12-23T07:00+07:00"
+    },
+    {
+     "title": "Thiết bị 5G Việt Nam phủ 2.800 trạm, nhận đơn hàng từ Mỹ, Ấn Độ, UAE",
+     "link": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm",
+     "source": "Tuổi Trẻ Công nghệ",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Thiết bị mạng 5G do doanh nghiệp Việt Nam phát triển đã có đơn hàng từ Ấn Độ, Mỹ và UAE, trong khi mạng 5G trong nước phủ sóng 93,4% dân số.",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/17979080551861941912619438373494191054179184037807d4f3c254877f145df5d2adfb918c0f8-1797908113716690415975-61-0-1080-1630-crop-179790812906161005248.jpg",
+     "also": [],
+     "time": "2026-12-22T12:03+07:00"
+    },
+    {
+     "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+     "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T02:33+07:00"
+    },
+    {
+     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T23:41+07:00"
+    },
+    {
+     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+     "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+     "source": "Ars Technica AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Developers are turning free data export into shareable cards.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
+     "also": [],
+     "time": "2026-12-22T04:44+07:00"
+    },
+    {
+     "title": "MIT Technology Review’s most popular stories of 2026",
+     "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+     "source": "MIT Technology Review",
+     "lang": "en",
+     "paywall": false,
+     "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T17:00+07:00"
+    },
+    {
+     "title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
+     "link": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Lần đầu tiên trong lịch sử, tên lửa Starship bay lên quỹ đạo và trở về Trái Đất nguyên vẹn, được bắt kép thành công trên cánh tay robot còn gọi là \"đũa gắp\".",
+     "image": "https://i1-vnexpress.vnecdn.net/2026/12/23/anhgif-1797975487-1451-1797975583.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=MfL2xYR64w-EqNsBLcUf4A&t=image",
+     "also": [],
+     "time": "2026-12-23T04:40+07:00"
+    },
+    {
+     "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+     "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T00:49+07:00"
+    },
+    {
+     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+     "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T22:45+07:00"
+    },
+    {
+     "title": "When AI can outthink us, what still makes humans special?",
+     "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+     "source": "Ars Technica AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
+     "also": [],
+     "time": "2026-12-22T04:08+07:00"
+    },
+    {
+     "title": "Mỹ muốn cài 'công tắc tự khóa' vào chip AI, Nvidia và chuyên gia cảnh báo",
+     "link": "https://tuoitre.vn/my-muon-cai-cong-tac-tu-khoa-vao-chip-ai-nvidia-va-chuyen-gia-canh-bao-100261221133221477.htm",
+     "source": "Tuổi Trẻ Công nghệ",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Mỹ muốn trang bị tính năng tự khóa cho chip AI, nhưng Nvidia và nhiều chuyên gia cảnh báo nguy cơ tin tặc lợi dụng để tấn công.",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/21/afp20261217e2ut66qv1highres776608724-1797834007515810191159-58-0-1658-2560-crop-1797834064960271542226.jpg",
+     "also": [],
+     "time": "2026-12-21T16:30+07:00"
+    },
+    {
+     "title": "Lương IT Việt giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
+     "link": "https://vnexpress.net/luong-it-viet-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Lương nhân sự công nghệ thông tin giảm ở nhiều cấp bậc, trong đó nhóm trưởng phòng mất gần một phần tư so với kỳ trước, nhưng vẫn cao trên thị trường.",
+     "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/wm1-wm1-dsc00645-jpg-1797935443-8749-1797936047.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TyX_b18fGvQ29YPm8dHbOw",
+     "also": [],
+     "time": "2026-12-23T00:00+07:00"
+    },
+    {
+     "title": "Amazon is now knocking more than 80 percent off select streaming services",
+     "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T23:00+07:00"
+    },
+    {
+     "title": "Are we in the middle of the next crypto war?",
+     "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T22:00+07:00"
+    }
+   ]
+  },
+  {
+   "id": "fashion",
+   "name": "Thời trang",
+   "digest": [],
+   "items": [
+    {
+     "title": "Dương Tử đạt thành tích phim ảnh nổi bật dù vướng tranh cãi về ngoại hình",
+     "link": "https://bazaarvietnam.vn/thanh-tich-phim-cua-duong-tu/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Giữa những cuộc thảo luận về thành tích phim truyền hình Hoa ngữ cuối năm 2026, Dương Tử một lần nữa nhận được sự công nhận của khán giả khi sở hữu những tác phẩm ăn khách trên cả bốn nền tảng trực tuyến lớn. The post…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T11:00+07:00"
+    },
+    {
+     "title": "Fashion",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0Y3dSMDI0dG10NXVOazJBcmZvVEFlcHF4dDZ6QnFsMzN5X0VGcm5uTnRJOVhfc3pfU3Jtc2NEREhOVXllc2NCZGNiSmNZZk52?oc=5",
+     "source": "The Guardian Fashion",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T10:31+07:00"
+    },
+    {
+     "title": "Clint Eastwood—Icon of the American Western—Has Died at 96",
+     "link": "https://www.vogue.com/slideshow/clint-eastwood-vintage-pictures",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Clint Eastwood, the Oscar-winning director and producer whose body of work left an indelible mark on American culture, died on Tuesday at his Carmel, California, home, according to a statement from his family…",
+     "image": "https://assets.vogue.com/photos/6b2b348a42eaafc7ce91148a/master/pass/1151213368",
+     "also": [],
+     "time": "2026-12-23T09:41+07:00"
+    },
+    {
+     "title": "Margaux Is Seeking A Product Development Intern In New York, NY (Paid Internship)",
+     "link": "https://fashionista.com/2026/12/margaux-is-seeking-a-product-development-intern-in-new-york-ny-paid-internship",
+     "source": "Fashionista",
+     "lang": "en",
+     "paywall": false,
+     "summary": "We’re looking for a hands-on Product Development Intern to keep the physical side of our sampling running smoothly.",
+     "image": "https://fashionista.com/.image/MjA0NTM1NTA1NDExMzg0NjM1/margaux-demi_jane_groups_v1_comp.jpg?profile=rss",
+     "also": [],
+     "time": "2026-12-23T06:26+07:00"
+    },
+    {
+     "title": "Quick Takes From the Pre-Fall 2027 Luxury and Alternative Collections",
+     "link": "https://wwd.com/fashion-news/shows-reviews/pre-fall-2027-luxury-alternative-collections-1239477002/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "From statement-making vacationwear to more minimal jackets and knits, this season offered everything on the spectrum.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T02:14+07:00"
+    },
+    {
+     "title": "“Family Matters 2”: Gia đình dị biệt trở lại với cuộc chiến nguy hiểm hơn",
+     "link": "https://www.elle.vn/the-gioi-van-hoa/family-matters-2-review-elle-2026/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Sau thành công của mùa đầu tiên, \"Family Matters\" chính thức trở lại với mùa 2, tiếp tục câu chuyện về gia đình đặc biệt sở hữu những năng lực phi thường nhưng luôn phải sống dưới thân phận bình thường. Bộ phim do Kim…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T20:22+07:00"
+    },
+    {
+     "title": "Thường Hoa Sâm kinh qua vô số vai phụ để đợi chờ một vai chính",
+     "link": "https://bazaarvietnam.vn/thuong-hoa-sam-kinh-qua-vo-so-vai-phu-de-doi-cho-mot-vai-chinh/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Nhiều năm đảm nhận những vai diễn với màu sắc khác nhau, Thường Hoa Sâm cuối cùng cũng có cơ hội trở thành nam chính trong Tân Liêu Trai. The post Thường Hoa Sâm kinh qua vô số vai phụ để đợi chờ một vai chính appeared…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T10:00+07:00"
+    },
+    {
+     "title": "The Best Films of 2026, According to Vogue",
+     "link": "https://www.vogue.com/article/best-films-of-2026",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Should you find yourself idly scrolling through the streamers or googling showtimes over the holiday break, consider this list a guide to some of the can’t-miss performances of the year.",
+     "image": "https://assets.vogue.com/photos/6b2b0cede15eaa5f72e472ee/master/pass/MCDLAGR_EC044.jpg",
+     "also": [],
+     "time": "2026-12-23T06:51+07:00"
+    },
+    {
+     "title": "Must Read: Lily-Rose Depp Covers Elle, Model Agencies Push for AI Labels",
+     "link": "https://fashionista.com/2026/12/lily-rose-depp-elle-february-2027-cover",
+     "source": "Fashionista",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Plus, how tariffs upended fashion's supply chain in 2026.",
+     "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExNjMw/untitled.jpg?profile=rss&x=53&y=7",
+     "also": [],
+     "time": "2026-12-23T00:00+07:00"
+    },
+    {
+     "title": "Hàn Quốc triển khai K-Mark tăng cường xác thực mỹ phẩm chính hãng, ngăn chặn hàng giả",
+     "link": "https://www.elle.vn/tin-lam-dep/k-mark-han-quoc-xac-thuc-my-pham-chinh-hang/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Với 546 sản phẩm từ 108 doanh nghiệp đã được phê duyệt sử dụng dấu xác thực quốc gia K-Mark, Hàn Quốc đang triển khai một cơ chế bảo vệ thương hiệu nội địa trước tình trạng hàng giả trên thị trường quốc tế. Sáng kiến…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T20:10+07:00"
+    },
+    {
+     "title": "Yoox Takes Over Italian Ski Resort of Courmayeur With Brand Activations",
+     "link": "https://wwd.com/fashion-news/fashion-scoops/yoox-brand-activations-ski-resort-courmayeur-italy-1239508198/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The three-pronged brand activation in the tony ski destination kicks off a series of lifestyle initiatives under the moniker “Leave Your Mark.”",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T12:01+07:00"
+    },
+    {
+     "title": "La Lune kiến tạo những tàn tích của tương lai với BST Neo Relic",
+     "link": "https://bazaarvietnam.vn/la-lune-bst-neo-relic-depa-trunk-show-2026/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Khi những hình dung về quá khứ và tương lai giao thoa cùng nỗi niềm riêng tư của Vicki Virus, La Lune kiến tạo nên NEO RELIC – những di vật của một nền văn minh chưa từng hiện hữu, mang vẻ đẹp thiêng liêng đến rợn ngợp…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T08:00+07:00"
+    },
+    {
+     "title": "The 50 Best New Hotels Opening in 2027",
+     "link": "https://www.vogue.com/article/most-anticipated-hotel-openings-2027",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Whether you’re dreaming of a grand European summer or a far-flung wilderness escape, here, find Vogue’s roundup of the buzziest new hotel openings of 2027—and all the travel inspiration you need for the year ahead.",
+     "image": "https://assets.vogue.com/photos/6b2a6542a563cf742f1b639c/master/pass/CF032036_ret.jpg",
+     "also": [],
+     "time": "2026-12-23T06:10+07:00"
+    },
+    {
+     "title": "The K-Beauty Hair-Care Boom Is Coming — But Is It Leaving Black Shoppers Behind? (Best of 2026)",
+     "link": "https://fashionista.com/2026/12/korean-hair-care-brands-coily-textures-black-consumers-2",
+     "source": "Fashionista",
+     "lang": "en",
+     "paywall": false,
+     "summary": "As Korean hair brands roll out in the U.S., some are rethinking their product formulations and marketing strategies to attract coily- and kinky-haired shoppers.",
+     "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg1MzY4/unove_mainstills_shot_04_ciara_deep_damage_repair_shampoo_014_4622fc_c_adobergb.jpg?profile=rss&x=52&y=41",
+     "also": [],
+     "time": "2026-12-22T23:00+07:00"
+    },
+    {
+     "title": "Cách bảo vệ làn da dân văn phòng trước tác động của ánh sáng xanh",
+     "link": "https://www.elle.vn/bi-quyet-khoe-va-dep/cach-bao-ve-lan-da-truoc-anh-sang-xanh/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Bên cạnh tia UV, ánh sáng xanh từ thiết bị điện tử cũng là yếu tố môi trường có thể ảnh hưởng đến sức khỏe làn da. Cùng ELLE tìm hiểu cách bảo vệ da mỗi ngày. The post Cách bảo vệ làn da dân văn phòng trước tác động của…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T19:40+07:00"
+    },
+    {
+     "title": "Võ Hoàng Yến và Quán quân The Face Vietnam 2026 catwalk cho CAOSTU",
+     "link": "https://bazaarvietnam.vn/caostu-thu-dong-2026-depa-trunk-show/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Ngày 20/12, tại DEPA TRUNK SHOW 2026, CAOSTU mang đến BST Thu Đông 2026 \"The Path of Water and Stone\". Sàn diễn có sự tham gia mở màn của Quán quân The Face Vietnam 2026 Hương Nguyên và kết màn bởi HLV Võ Hoàng Yến. The…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T07:30+07:00"
+    },
+    {
+     "title": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen",
+     "link": "https://www.vogue.com/article/kendall-jenner-jacob-elordi-dakota-johnson-mgk-double-date",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The two couples linked up for dinner at Casa Tua in Aspen—all wearing their individual takes on wintery fashion, of course.",
+     "image": "https://assets.vogue.com/photos/6b2a9bc6c8825acbd8faad7c/master/pass/BGUS_3764698_014-1.jpg",
+     "also": [],
+     "time": "2026-12-23T03:00+07:00"
+    },
+    {
+     "title": "Donde Esteban’s ‘La Tiendita’ Returns to The Standard Miami Beach",
+     "link": "https://wwd.com/fashion-news/fashion-scoops/donde-estabans-la-tiendita-returns-to-standard-miami-1239507998/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Designer Esteban Cortázar is brightening up stormy South Florida heading into the holidays.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-21T23:47+07:00"
+    },
+    {
+     "title": "My Sunday Ski: A London-Based, Fashion-Forward Skiwear Brand",
+     "link": "https://fashionista.com/2026/12/my-sunday-ski-skiwear-brand",
+     "source": "Fashionista",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The label is \"redefining slope style through couture-inspired silhouettes and functional design.\"",
+     "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMjg2/my-sunday-ski.jpg?profile=rss",
+     "also": [],
+     "time": "2026-12-22T22:30+07:00"
+    },
+    {
+     "title": "Tóc khô xơ nên làm gì? Cách phân biệt tóc thiếu ẩm hay hư tổn",
+     "link": "https://www.elle.vn/bi-quyet-khoe-va-dep/toc-kho-xo-cach-phan-biet-va-cham-soc/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Trước khi đổi dầu gội hay mua thêm kem ủ, bạn hãy kiểm tra độ đàn hồi của sợi tóc để xác định đúng nhu cầu cấp ẩm hay phục hồi cho mái tóc. The post Tóc khô xơ nên làm gì? Cách phân biệt tóc thiếu ẩm hay hư tổn appeared…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T18:30+07:00"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "Tài chính thế giới",
+   "digest": [],
+   "items": [
+    {
+     "title": "Chip stocks fall on US export curbs",
+     "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+     "image": "",
+     "also": [
+      {
+       "source": "Bloomberg",
+       "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates"
+      }
+     ],
+     "time": "2026-12-23T05:22+07:00"
+    },
+    {
+     "title": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Thailand’s first venture capital-backed startup to go public is offering a rare bright spot for a stock market where new listings have fallen to the lowest level in at least 24 years despite a double-digit rally in…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T10:53+07:00"
+    },
+    {
+     "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+     "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+     "also": [],
+     "time": "2026-12-23T10:03+07:00"
+    },
+    {
+     "title": "Christmas tree indicator points to cautious consumer spending",
+     "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T22:27+07:00"
+    },
+    {
+     "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Industrial metals fell as renewed concerns over US restrictions on chip exports dampened risk appetite across financial markets.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T10:49+07:00"
+    },
+    {
+     "title": "Why TV prices are beating inflation",
+     "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+     "also": [],
+     "time": "2026-12-23T07:01+07:00"
+    },
+    {
+     "title": "Euro set for biggest yearly drop in more than a decade",
+     "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T23:20+07:00"
+    },
+    {
+     "title": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "The rupee fell for the fifth straight day, its longest losing streak in more than three months.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T09:35+07:00"
+    },
+    {
+     "title": "Share Energy set to increase electricity prices by 21%",
+     "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
+     "also": [],
+     "time": "2026-12-23T04:37+07:00"
+    },
+    {
+     "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+     "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T12:53+07:00"
+    },
+    {
+     "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a one-off hike.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T09:04+07:00"
+    },
+    {
+     "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+     "link": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T20:18+07:00"
+    },
+    {
+     "title": "Festive 1p supermarket veg sale causes farmer fury",
+     "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+     "also": [],
+     "time": "2026-12-22T22:02+07:00"
+    },
+    {
+     "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+     "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T08:08+07:00"
+    },
+    {
+     "title": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "In the Hong Kong warrants market, the biggest of its kind in the world, the premium that investors pay to own heavily traded securities comes with a twist — and a buyer-beware warning.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T08:01+07:00"
+    },
+    {
+     "title": "European bank stocks set for worst year since 2022",
+     "link": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Concerns over rising public debt and AI cyber risk weigh on sector",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T18:00+07:00"
+    },
+    {
+     "title": "China and EU criticise US move to restrict AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+     "also": [],
+     "time": "2026-12-22T21:38+07:00"
+    },
+    {
+     "title": "More Australians Selling Homes at Loss",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "More Australians are having to offload their homes at a loss as a plummeting property market slashes the value of houses and apartments. More than 5% of sales in the three months through September were made for less…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T07:36+07:00"
+    },
+    {
+     "title": "Capital One to buy Cars.com for about $993 million",
+     "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T04:05+07:00"
+    },
+    {
+     "title": "The sell-off in bank stocks",
+     "link": "https://www.ft.com/content/2ce42294-ed17-47d3-8ca2-0f1abd4f2c45?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Plus, more on the chip-dollar",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T13:30+07:00"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Tài chính Việt Nam",
+   "digest": [],
+   "items": [
+    {
+     "title": "Chủ tịch một ông lớn bất động sản vừa gom lại 10 triệu cổ phiếu sau quãng liên tục bị bán giải chấp",
+     "link": "https://cafef.vn/chu-tich-mot-ong-lon-bat-dong-san-vua-gom-lai-10-trieu-co-phieu-sau-quang-lien-tuc-bi-ban-giai-chap-188261223110844579.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Dù liên tiếp mua vào lượng lớn cổ phiếu, vị Chủ tịch vẫn chưa thể trở lại danh sách cổ đông lớn của chính doanh nghiệp do mình đứng đầu.",
+     "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797998902654-1797998902959108796595.png",
+     "also": [
+      {
+       "source": "Tuổi Trẻ Kinh doanh",
+       "link": "https://tuoitre.vn/chu-tich-dic-corp-gom-10-trieu-co-phieu-dig-sau-nhieu-lan-bi-ban-giai-chap-100261222175747852.htm"
+      }
+     ],
+     "time": "2026-12-23T11:08+07:00"
+    },
+    {
+     "title": "KIS tổ chức cuộc thi sáng tạo nội dung tài chính trên TikTok",
+     "link": "https://vneconomy.vn/kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-tren-tiktok.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Thông qua cuộc thi KIS Content Challenge Mùa 2, Chứng khoán KIS khuyến khích sinh viên tìm hiểu tài chính, chứng khoán và truyền tải kiến thức thông qua các video ngắn trên TikTok.",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/5cd7aa8dbddc422b809e73e8a1b19e5a-145656.jpg?w=1200&h=630&mode=crop",
+     "also": [
+      {
+       "source": "CafeF",
+       "link": "https://cafef.vn/chung-khoan-kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-cho-sinh-vien-188261222143949105.chn"
+      }
+     ],
+     "time": "2026-12-23T08:00+07:00"
+    },
+    {
+     "title": "Chủ tịch Lương Trí Thìn muốn gom thêm 20 triệu cổ phiếu DXG khi thị giá rơi về mức 9.000 đồng",
+     "link": "https://cafef.vn/chu-tich-luong-tri-thin-muon-gom-them-20-trieu-co-phieu-dxg-khi-thi-gia-roi-ve-muc-9000-dong-188261223102744881.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Chủ tịch Lương Trí Thìn đăng ký mua thêm 20 triệu cổ phiếu DXG, dự kiến chi gần 190 tỷ đồng nếu tính theo thị giá kết phiên 22/12. Giao dịch thành công sẽ nâng tỷ lệ sở hữu của vị lãnh đạo này lên 17,11% vốn điều lệ…",
+     "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797996447675-17979964490021670856068.png",
+     "also": [
+      {
+       "source": "VnExpress Kinh doanh",
+       "link": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html"
+      }
+     ],
+     "time": "2026-12-23T10:28+07:00"
+    },
+    {
+     "title": "Giá cả đầu ngày: Thị trường củ kiệu vào mùa Tết, giá bán lẻ lên 70.000 đồng/kg",
+     "link": "https://tuoitre.vn/gia-ca-dau-ngay-thi-truong-cu-kieu-vao-mua-tet-gia-ban-le-len-70000-dong-kg-100261223100420524.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Củ kiệu tươi bắt đầu vào mùa Tết, được bày bán nhộn nhịp tại các chợ truyền thống ở TP.HCM và miền Tây. Giá bán lẻ hiện dao động 50.000 - 70.000 đồng/kg, tăng 20.000 - 30.000 đồng/kg so với tháng trước tại một số địa…",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/kieutuoi-17979948002301528867969-0-0-2304-3686-crop-1797994806351599294809.jpg",
+     "also": [],
+     "time": "2026-12-23T10:14+07:00"
+    },
+    {
+     "title": "CEO Coinbase: Thời kỳ đầu cơ token tiền số đã kết thúc",
+     "link": "https://vnexpress.net/ceo-coinbase-thoi-ky-dau-co-token-tien-so-da-ket-thuc-5159179.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Brian Armstrong cho rằng phần lớn token chỉ là thứ \"ồn ào và đầu cơ\", còn tiền số đang chuyển sang các sản phẩm tài chính có nhu cầu thực.",
+     "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/gdfm5sxigbiflbtbudgybmfcfa-179-6469-5746-1797993836.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=cMYlfD9w9oUjJF_g3vi3sg",
+     "also": [],
+     "time": "2026-12-23T10:12+07:00"
+    },
+    {
+     "title": "Legal & General Multi-Index 4 Fund L Class Distribution, GB00B8W8D315:GBX historical prices",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92dk9TWHVWUWdtMWNQR0o5TVBjRDhHdG9hOFFmX29PZWZSVVk1VFJPWVlNTkxucTQ1b3ZmVEM1VnFQam0tMndnYVVHUi02U0pWbTctNkVyTTcwWlJmOXFyeEtWUGFuNEhodzZRd0VhdktoSkVyb0FQVWpOX0lTZw?oc=5",
+     "source": "Financial Times: Vietnam",
+     "lang": "en",
+     "paywall": true,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2026-12-23T02:47+07:00"
+    },
+    {
+     "title": "SACOMBANK tuổi 35: Tiếp nối giá trị, kiến tạo tương lai, phát triển cùng đất nước",
+     "link": "https://tuoitre.vn/sacombank-tuoi-35-tiep-noi-gia-tri-kien-tao-tuong-lai-phat-trien-cung-dat-nuoc-100261223100336075.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "35 năm hình thành và phát triển đã tạo dựng cho SACOMBANK nền tảng vững chắc về thương hiệu, mạng lưới, con người và niềm tin của khách hàng.",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/khat-vong-vuon-xa-1-17979946665491569432503-0-82-1080-1810-crop-17979946720871146929481.png",
+     "also": [],
+     "time": "2026-12-23T10:13+07:00"
+    },
+    {
+     "title": "\"Cá mập\" Pyn Elite Fund: Nhiều cổ phiếu định giá rất rẻ, P/E 3-4 lần nhưng vẫn có thể giảm thêm",
+     "link": "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Cổ phiếu đang rất rẻ và tiềm năng tăng giá là điều khá rõ ràng. Tuy nhiên, vẫn cần chờ xem yếu tố nào và thời điểm nào sẽ tạo ra động lực cho đợt tăng giá tiếp theo. Trong những giai đoạn như hiện nay của thị trường…",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/24d285cb9e21460386d4372937932fde-145573.png?w=1200&h=630&mode=crop",
+     "also": [],
+     "time": "2026-12-23T09:58+07:00"
+    },
+    {
+     "title": "30 năm từ mở rộng đến hỗ trợ chuỗi cung ứng của Masan",
+     "link": "https://vnexpress.net/30-nam-tu-mo-rong-den-ho-tro-chuoi-cung-ung-cua-masan-5159129.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Trong quá trình phát triển mạng lưới kết nối các đơn vị sản xuất, cung ứng và bán lẻ, Masan còn hỗ trợ nhóm này ứng dụng công nghệ, tăng năng lực quản trị, mở rộng thị trường.",
+     "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/hang-hoa-viet-hien-dang-chiem-4340-9124-1797990452.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TAAG5Ku02twgfzRsMfY5zw",
+     "also": [],
+     "time": "2026-12-23T09:00+07:00"
+    },
+    {
+     "title": "Còn 9 ngày nữa là hết năm, một doanh nghiệp bất ngờ hạ 55% mục tiêu lợi nhuận, cắt hơn nửa kế hoạch cổ tức",
+     "link": "https://cafef.vn/con-9-ngay-nua-la-het-nam-mot-doanh-nghiep-bat-ngo-ha-55-muc-tieu-loi-nhuan-cat-hon-nua-ke-hoach-co-tuc-188261223110226562.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Ngay cả khi mạnh tay điều chỉnh kế hoạch kinh doanh, doanh nghiệp này vẫn cần kiếm được số lãi trong quý cuối năm gấp gần 2,7 lần tổng lợi nhuận 9 tháng đầu năm để hoàn thành mục tiêu.",
+     "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797998513056-17979985136232100651382.jpg",
+     "also": [],
+     "time": "2026-12-23T11:02+07:00"
+    },
+    {
+     "title": "Chuyện gì khiến Tổng thống Trump đắn đo, chưa ký dự luật siết xuất khẩu chip sang Trung Quốc?",
+     "link": "https://tuoitre.vn/chuyen-gi-khien-tong-thong-trump-dan-do-chua-ky-du-luat-siet-xuat-khau-chip-sang-trung-quoc-100261223093813829.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Tổng thống Trump cho biết ông vẫn chưa quyết định có ký ban hành dự luật kiểm soát xuất khẩu chip sang Trung Quốc hay không, sau khi Hạ viện và Thượng viện Mỹ nhất trí thông qua giữa bê bối liên quan Tập đoàn Nvidia.",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/tong-thong-my-donald-trump-17979933923491131921363-0-602-695-1714-crop-1797996754284459520555.jpg",
+     "also": [],
+     "time": "2026-12-23T10:05+07:00"
+    },
+    {
+     "title": "Bitcoin sắp khép lại quý giảm mạnh nhất kể từ “mùa đông tiền số” 2022",
+     "link": "https://vneconomy.vn/bitcoin-sap-khep-lai-quy-giam-manh-nhat-ke-tu-mua-dong-tien-so-2022.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Giá bitcoin đang hướng tới quý tệ nhất kể từ năm 2022 và dần xác lập mặt bằng giá thấp hơn, sau đợt bán tháo mạnh xuất phát từ mối lo về độ an toàn trong dài hạn của đồng tiền số này...",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/eb57547c0e4343fcabb1b7443aefc885-145802.png?w=1200&h=630&mode=crop",
+     "also": [],
+     "time": "2026-12-23T09:57+07:00"
+    },
+    {
+     "title": "Häfele vào top 10 bảng xếp hạng doanh nghiệp tạo giá trị",
+     "link": "https://vnexpress.net/h-fele-vao-top-10-bang-xep-hang-doanh-nghiep-tao-gia-tri-5159108.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Häfele Việt Nam vào top 10 \"Doanh nghiệp tạo giá trị hàng đầu Việt Nam\" và \"Nơi làm việc tốt nhất\" ngành Vật liệu xây dựng – Nhóm nội thất, công bố ngày 17/12.",
+     "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/pppws-1797988429-8643-1797988447.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=WkgspIr34f5yBeV-uYwSCA",
+     "also": [],
+     "time": "2026-12-23T09:00+07:00"
+    },
+    {
+     "title": "Daily Net Asset Value – Company Announcement",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVzZYNk9wNHIyTGhIWDRUQV9JSGRQM1dvcEl5OFV2SkNXbFNOTVdzUTlTZzI2aWpacFoyUzVJTUw1MGRjTENpd1Exc1M0M3JtNWpyTDJDQXQ0UHZmS1c4SlM4YmE3MlhqMG96YmRhcEtaVXlzNnRyX2Znc1lYcmNvOVg5NFl4WmdQZ1FXSXlrc2RadXdL?oc=5",
+     "source": "Financial Times: Vietnam",
+     "lang": "en",
+     "paywall": true,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T17:00+07:00"
+    },
+    {
+     "title": "Giá vàng bạc 23/12: SJC, Phú Quý, Mi Hồng, BTMC ra sao sau phiên rơi mạnh của thế giới?",
+     "link": "https://cafef.vn/gia-vang-bac-23-12-sjc-phu-quy-mi-hong-btmc-ra-sao-sau-phien-roi-manh-cua-the-gioi-188261223101147736.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Diễn biến giá vàng thế giới trong tháng cuối năm là điều chỉnh giảm và dò đáy.",
+     "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797995491422-17979954920251161841524.jpg",
+     "also": [],
+     "time": "2026-12-23T11:02+07:00"
+    },
+    {
+     "title": "10 nhóm tài khoản phải liên kết với VNeID trước ngày 31-12: Trách nhiệm không chỉ của người dân",
+     "link": "https://tuoitre.vn/10-nhom-tai-khoan-phai-lien-ket-voi-vneid-truoc-ngay-31-12-trach-nhiem-khong-chi-cua-nguoi-dan-100261222194213713.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Các nền tảng phải là bên chủ động rà soát đúng đối tượng tài khoản, thông báo rõ lý do liên kết với VNeID, hạn chót, cách thao tác và đầu mối hỗ trợ khi lỗi.",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/vneid-tai-khoan-dinh-danh-dien-tu-qdinh-1797943104212790007544-85-0-1365-2048-crop-17979432780581744757832.jpg",
+     "also": [],
+     "time": "2026-12-23T10:00+07:00"
+    },
+    {
+     "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+     "link": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ, hướng đến củng cố năng lực tài chính và mở rộng hoạt động kinh doanh.",
+     "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/anh-1797985738-1479-1797989819.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ycw9AO2XCVjzMEAnZq5JSQ",
+     "also": [],
+     "time": "2026-12-23T09:00+07:00"
+    },
+    {
+     "title": "Chứng khoán Mỹ mất điểm vì cổ phiếu chip lại bị xả, giá dầu leo thang mạnh",
+     "link": "https://vneconomy.vn/chung-khoan-my-mat-diem-vi-co-phieu-chip-lai-bi-xa-gia-dau-leo-thang-manh.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Thị trường chứng khoán Mỹ giảm điểm trong phiên giao dịch ngày thứ Ba (22/12), kết thúc chuỗi bốn phiên tăng trước đó, do nhà đầu tư bán cổ phiếu chip vì lo ngại việc Mỹ có thể tăng cường kiểm soát xuất khẩu mặt hàng…",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/15202a60e2dc4652970f9f66bbaa201c-145789.webp?w=1200&h=630&mode=crop",
+     "also": [],
+     "time": "2026-12-23T08:27+07:00"
+    },
+    {
+     "title": "BlackRock Frontiers Investment Trust Plc - Portfolio Update – Company Announcement",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWlGNjQxb0VuWWhxNUpfVmRHN2ZCeWpINWlVcUhPM0xEcWNXUmFMYzI1MUtFY3pkRGcwd09zNEhodWo3enR5Q3dVN1FBdFRxbGdIUXN1SzhnSFNMRHZybEdkc0hfcXZNSjBnV1dfQTVTZjlKck9CVUdNUE05dGIyZkxjendvbE51T2pPek1jMjloVjNW?oc=5",
+     "source": "Financial Times: Vietnam",
+     "lang": "en",
+     "paywall": true,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T16:50+07:00"
+    },
+    {
+     "title": "Hòa Phát sắp khởi công 2 toà tháp cao 28 tầng tại Hà Nội, tổng vốn đầu tư 4.000 tỷ",
+     "link": "https://cafef.vn/hoa-phat-sap-khoi-cong-2-toa-thap-cao-28-tang-tai-ha-noi-tong-von-dau-tu-4000-ty-188261223102827503.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Khi hoàn thành, dự án sẽ cung cấp 1.040 căn hộ chung cư cao cấp ra thị trường.",
+     "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797997235923-17979972366221908628091.jpg",
+     "also": [],
+     "time": "2026-12-23T10:28+07:00"
+    },
+    {
+     "title": "Bộ Công Thương điều tra chống bán phá giá một số sản phẩm nhựa PET xuất xứ từ Trung Quốc",
+     "link": "https://tuoitre.vn/bo-cong-thuong-dieu-tra-chong-ban-pha-gia-mot-so-san-pham-nhua-pet-xuat-xu-tu-trung-quoc-100261223093023468.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Cục Phòng vệ thương mại (Bộ Công Thương) cho hay vừa ban hành bản câu hỏi chọn mẫu dành cho nhà sản xuất, xuất khẩu nước ngoài trong vụ việc điều tra chống bán phá giá đối với một số sản phẩm nhựa polyethylene…",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/20260929143914-1797992780122728970777-794-712-1920-2514-crop-17979950492781793206530-0-53-1069-1763-crop-17979950632161617214424.jpg",
+     "also": [],
+     "time": "2026-12-23T09:50+07:00"
+    },
+    {
+     "title": "Người Việt định tiêu tiền Tết thế nào?",
+     "link": "https://vnexpress.net/nguoi-viet-dinh-tieu-tien-tet-the-nao-5158581.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Dự báo chi tiêu Tết của người Việt tăng nhưng xu hướng ưu tiên nhu cầu thiết thực đời sống, sức khỏe gia đình, bớt hình thức, xã giao.",
+     "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/td5-1797901195-9590-1797901244.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=glDwPY8EhLbLS7a8ItIUhA",
+     "also": [],
+     "time": "2026-12-23T08:09+07:00"
+    },
+    {
+     "title": "Giá vàng giảm xuống mức thấp nhất 3 tuần do lợi suất trái phiếu kho bạc Mỹ tăng",
+     "link": "https://vneconomy.vn/gia-vang-giam-xuong-muc-thap-nhat-3-tuan-do-loi-suat-trai-phieu-kho-bac-my-tang.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Giá vàng thế giới giảm phiên thứ ba liên tiếp trong phiên giao dịch ngày thứ Ba (22/12), xuống mức thấp nhất trong hơn 3 tuần trở lại đây, do giá dầu leo thang củng cố khả năng Cục Dự trữ Liên bang Mỹ (Fed) tiếp tục…",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/aacb4f8372954dd28077391cace612bd-145786.png?w=1200&h=630&mode=crop",
+     "also": [],
+     "time": "2026-12-23T07:57+07:00"
+    },
+    {
+     "title": "Building the perfect home: inside architects’ own houses",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rakdGM3BrVUlfU1VTQ29QdHZXdWtQOEFVckVEeVUzYWFIa0tlenN6REdSN3d2SzNYSFB2R1h3R2g3QjBSNTdtN2dDVm9KcUIxX3Z0ME1SY3pySjY0SktxUlpfLVJLYUh0elB3dFppeUg?oc=5",
+     "source": "Financial Times: Vietnam",
+     "lang": "en",
+     "paywall": true,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2026-12-22T12:00+07:00"
+    }
+   ]
+  }
+ ],
+ "health": [
+  {
+   "name": "TechCrunch AI",
+   "status": "direct",
+   "count": 17,
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "status": "direct",
+   "count": 10,
+   "topic": "tech"
+  },
+  {
+   "name": "MIT Technology Review",
+   "status": "direct",
+   "count": 6,
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica AI",
+   "status": "direct",
+   "count": 5,
+   "topic": "tech"
+  },
+  {
+   "name": "VnExpress Số hóa",
+   "status": "direct",
+   "count": 23,
+   "topic": "tech"
+  },
+  {
+   "name": "Tuổi Trẻ Công nghệ",
+   "status": "direct",
+   "count": 5,
+   "topic": "tech"
+  },
+  {
+   "name": "Vogue",
+   "status": "direct",
+   "count": 25,
+   "topic": "fashion"
+  },
+  {
+   "name": "WWD",
+   "status": "direct",
+   "count": 7,
+   "topic": "fashion"
+  },
+  {
+   "name": "Fashionista",
+   "status": "direct",
+   "count": 9,
+   "topic": "fashion"
+  },
+  {
+   "name": "The Guardian Fashion",
+   "status": "backup",
+   "count": 1,
+   "topic": "fashion"
+  },
+  {
+   "name": "ELLE Việt Nam",
+   "status": "direct",
+   "count": 10,
+   "topic": "fashion"
+  },
+  {
+   "name": "Harper's Bazaar Việt Nam",
+   "status": "direct",
+   "count": 25,
+   "topic": "fashion"
+  },
+  {
+   "name": "CNBC Finance",
+   "status": "direct",
+   "count": 4,
+   "topic": "world"
+  },
+  {
+   "name": "BBC Business",
+   "status": "direct",
+   "count": 15,
+   "topic": "world"
+  },
+  {
+   "name": "Financial Times",
+   "status": "direct",
+   "count": 13,
+   "topic": "world"
+  },
+  {
+   "name": "Bloomberg",
+   "status": "direct",
+   "count": 20,
+   "topic": "world"
+  },
+  {
+   "name": "VnExpress Kinh doanh",
+   "status": "direct",
+   "count": 25,
+   "topic": "vietnam"
+  },
+  {
+   "name": "VnEconomy",
+   "status": "direct",
+   "count": 20,
+   "topic": "vietnam"
+  },
+  {
+   "name": "CafeF",
+   "status": "direct",
+   "count": 25,
+   "topic": "vietnam"
+  },
+  {
+   "name": "Tuổi Trẻ Kinh doanh",
+   "status": "direct",
+   "count": 25,
+   "topic": "vietnam"
+  },
+  {
+   "name": "Financial Times: Vietnam",
+   "status": "backup",
+   "count": 9,
+   "topic": "vietnam"
+  }
+ ]
+}
