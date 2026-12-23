@@ -96,7 +96,9 @@ def parse_feed(body, src, via_backup=False):
             title, desc = re.sub(r"\s+-\s+[^-]+$", "", title), ""
         if not title or not link.startswith(("http://", "https://")):
             continue
-        summary = clean(desc, 220)
+        if via_backup and len(title.split()) < 4:  # trang chuyên mục, không phải bài báo
+            continue
+        summary = clean(re.split(r"The post\b.{0,400}?appeared first|The post <a", html.unescape(desc))[0], 220)
         out.append({
             "title": title, "link": link, "source": src["name"], "lang": src["lang"],
             "paywall": bool(src.get("paywall")),
@@ -144,7 +146,7 @@ def words(t):
     return {w for w in re.findall(r"\w+", t.lower()) if len(w) > 1 and w not in STOP}
 
 
-def select(items, limit, now, hours):
+def select(items, limit, now, hours, prefer=()):
     """Tin được nhiều báo cùng đưa lên trước, rồi tới tin mới; không để một báo chiếm hết."""
     groups = []
     for it in sorted(items, key=lambda i: i["_d"], reverse=True):
@@ -160,6 +162,9 @@ def select(items, limit, now, hours):
     for g in groups:
         age = (now - g["it"]["_d"]).total_seconds() / 3600
         g["score"] = 2.5 * len(g["also"]) + max(0, 1 - age / hours)
+        text = " " + (g["it"]["title"] + " " + g["it"]["summary"]).lower()
+        if any(re.search(r"\b" + re.escape(k), text) for k in prefer):  # đúng trọng tâm của chủ đề
+            g["score"] += 1.5
     pool = groups
     while pool and len(picked) < limit:
         best = max(pool, key=lambda g: g["score"] - 0.35 * per.get(g["it"]["source"], 0))
@@ -242,7 +247,7 @@ def main():
             health.append({**h, "topic": t["id"]})
             print(f"{h['status']:7} {h['count']:3}  {t['id']:8} {h['name']}  {h.get('error', '')}")
             pool += [i for i in items if i["link"] not in seen and not any(k in i["title"].lower() for k in skip)]
-        items = select(pool, t["max_items"], now, t["window_hours"])
+        items = select(pool, t["max_items"], now, t["window_hours"], t.get("prefer", ()))
         for i in items:
             i["time"] = i.pop("_d").astimezone(VN).isoformat(timespec="minutes")
         topics.append({"id": t["id"], "name": t["name"], "digest": [], "items": items})
