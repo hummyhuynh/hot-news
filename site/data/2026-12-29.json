@@ -1,0 +1,1175 @@
+{
+ "date": "2026-12-29",
+ "updated": "2026-12-29T06:25+07:00",
+ "ai": "off",
+ "topics": [
+  {
+   "id": "tech",
+   "name": "Công nghệ & AI",
+   "digest": [],
+   "items": [
+    {
+     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+     "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+     "also": [],
+     "time": "2026-12-29T05:30+07:00"
+    },
+    {
+     "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+     "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+     "also": [],
+     "time": "2026-12-29T00:16+07:00"
+    },
+    {
+     "title": "Cuộc đua chế tạo máy tính lượng tử hữu dụng",
+     "link": "https://vnexpress.net/cuoc-dua-che-tao-may-tinh-luong-tu-huu-dung-5160295.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Đường đua phát triển máy tính lượng tử đang trở thành màn đối đầu trực diện giữa công nghệ truyền thống nỗ lực hoàn thiện kỹ thuật sửa lỗi với những thiết kế qubit mới mẻ.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/25/VNEQubit1-1798196649-6861-1798196692.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=bmoAWeaKwtIkfPBQzeYliQ",
+     "also": [],
+     "time": "2026-12-29T00:00+07:00"
+    },
+    {
+     "title": "2026 was the year that AI changed security forever",
+     "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "source": "Ars Technica AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+     "also": [],
+     "time": "2026-12-28T20:00+07:00"
+    },
+    {
+     "title": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+     "link": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+     "source": "Tuổi Trẻ Công nghệ",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) vừa được cấp giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa, trở thành sàn giao dịch tài sản mã hóa đầu tiên được cấp phép tại Việt Nam.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/nguyen-duy-khoa-scex-tai-san-ma-hoa-17984518223511866524798-593-696-939-1356-crop-17984542440541371813833.jpg",
+     "also": [],
+     "time": "2026-12-28T17:34+07:00"
+    },
+    {
+     "title": "This invisible light could make indoor air safer",
+     "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+     "source": "MIT Technology Review",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside…",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
+     "also": [],
+     "time": "2026-12-28T17:00+07:00"
+    },
+    {
+     "title": "Can a word-guessing game keep AI under control?",
+     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+     "also": [],
+     "time": "2026-12-29T04:27+07:00"
+    },
+    {
+     "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+     "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "also": [],
+     "time": "2026-12-28T22:46+07:00"
+    },
+    {
+     "title": "Robot 'sâu cát' tự động thám hiểm dưới lòng đất",
+     "link": "https://vnexpress.net/robot-sau-cat-tu-dong-tham-hiem-duoi-long-dat-5160990.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Các nhà nghiên cứu Thụy Sĩ đang phát triển robot có thể tự di chuyển trong lòng đất và thu thập dữ liệu địa chất ở những địa điểm khó sử dụng máy khoan thông thường.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/28/VNESand-1798432909-7180-1798433381.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=RXhRnqDpLqnpHyZmwAOMng",
+     "also": [],
+     "time": "2026-12-28T19:00+07:00"
+    },
+    {
+     "title": "What’s next in space for 2027",
+     "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+     "source": "MIT Technology Review",
+     "lang": "en",
+     "paywall": false,
+     "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated…",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Artemis_III_SLS_Core_Stage_Integration_KSC-20261026-PH-FMX01_0024.jpg?resize=1200,600",
+     "also": [],
+     "time": "2026-12-28T17:00+07:00"
+    },
+    {
+     "title": "Google tăng cường bảo vệ Gemini trước nguy cơ AI phá vỡ mã hóa",
+     "link": "https://tuoitre.vn/google-tang-cuong-bao-ve-gemini-truoc-nguy-co-ai-pha-vo-ma-hoa-100261228111255485.htm",
+     "source": "Tuổi Trẻ Công nghệ",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Google bắt đầu triển khai các biện pháp bảo vệ trên những mô hình AI Gemini mới nhất, nhằm ngăn chúng bị lợi dụng để phá vỡ các hệ thống mã hóa bảo vệ ngân hàng trực tuyến, tin nhắn riêng tư và nhiều dịch vụ Internet.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/kh-gemini-app-reuters-1798430819848684092970-88-0-507-800-crop-1798430842462799031361.jpg",
+     "also": [],
+     "time": "2026-12-28T16:57+07:00"
+    },
+    {
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+     "also": [],
+     "time": "2026-12-29T03:33+07:00"
+    },
+    {
+     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "also": [],
+     "time": "2026-12-28T22:13+07:00"
+    },
+    {
+     "title": "Đà Nẵng thí điểm giao hàng bằng UAV",
+     "link": "https://vnexpress.net/da-nang-thi-diem-giao-hang-bang-uav-5161147.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Sở Khoa học và Công nghệ TP Đà Nẵng bắt tay loạt doanh nghiệp làm công nghệ lõi UAV, thử nghiệm giao hàng và kinh tế tầm thấp tại địa phương.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-dsc04744-jpg-1798451658-5115-1798451931.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=UCeaKJt84_1vb9FwMRhnig",
+     "also": [],
+     "time": "2026-12-28T16:59+07:00"
+    },
+    {
+     "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+     "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0%2C8.5099026825435%2C100%2C78.534031413613&w=1200",
+     "also": [],
+     "time": "2026-12-28T21:00+07:00"
+    },
+    {
+     "title": "GS Terence Tao: 'Phụ thuộc AI có thể gây béo phì nhận thức'",
+     "link": "https://vnexpress.net/gs-terence-tao-phu-thuoc-ai-co-the-gay-beo-phi-nhan-thuc-5160960.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Nhà toán học Terence Tao cảnh báo nguy cơ con người tiếp nhận quá nhiều giải pháp từ AI, khiến não không được rèn luyện và \"béo phì\".",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/28/terencetaodailyshow-1798431153-9098-1798431603.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=KRcOechnIwCd0FDcKje1Lg",
+     "also": [],
+     "time": "2026-12-28T16:00+07:00"
+    },
+    {
+     "title": "I’m ready to hand my inbox over to AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "also": [],
+     "time": "2026-12-28T20:00+07:00"
+    },
+    {
+     "title": "5 thiết bị có công nghệ hiển thị tương tác ấn tượng",
+     "link": "https://vnexpress.net/5-thiet-bi-co-cong-nghe-hien-thi-tuong-tac-an-tuong-5159503.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Số bình chọn cuối cùng của Sản phẩm tôi yêu 2026 là cuộc đua của 5 mẫu sản phẩm có công nghệ hiển thị tương tác ấn tượng.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/23/wafx-p-l-perspective-black-179-5609-8210-1798044564.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=xrOaf6ZvH7K2EwOPVvk8-g",
+     "also": [],
+     "time": "2026-12-28T15:00+07:00"
+    },
+    {
+     "title": "The year AI broke our faith in the written world",
+     "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "also": [],
+     "time": "2026-12-28T19:30+07:00"
+    },
+    {
+     "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
+     "link": "https://vnexpress.net/ha-noi-san-sang-thu-nghiem-y-tuong-moi-5160987.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Xác định khoa học công nghệ là một trong những động lực tăng trưởng, Phó bí thư Thành ủy Hà Nội khẳng định địa phương sẵn sàng đón nhận, thử nghiệm những ý tưởng do các cơ quan nghiên cứu và doanh nghiệp đề xuất.",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/robot-1798432563-8357-1798432706.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HuYNPxeH-gVN6TK73qpHbA",
+     "also": [],
+     "time": "2026-12-28T13:49+07:00"
+    },
+    {
+     "title": "The Pixel Tag is almost the best Android tracker around",
+     "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+     "also": [],
+     "time": "2026-12-28T19:00+07:00"
+    },
+    {
+     "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
+     "link": "https://vnexpress.net/pho-thu-tuong-khong-the-de-cong-nghe-viet-lam-ra-lai-di-nhap-khau-5160995.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Phát biểu tại Diễn đàn kinh tế số Việt Nam 2026, Phó thủ tướng Hồ Quốc Dũng yêu cầu tháo gỡ vướng mắc để nhà nước là người đặt hàng đầu tiên cho sản phẩm công nghệ nội địa.",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/dsc05435-jpg-1798434536-1413-1798434630.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=P1GuOk4B1MfZRwYaNdZCiQ",
+     "also": [],
+     "time": "2026-12-28T12:42+07:00"
+    },
+    {
+     "title": "The AI race to where?",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "also": [],
+     "time": "2026-12-28T19:00+07:00"
+    },
+    {
+     "title": "Mặt kính cong bốn cạnh của iPhone 20 Pro lộ diện",
+     "link": "https://vnexpress.net/mat-kinh-cong-bon-canh-cua-iphone-20-pro-lo-dien-5160787.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Hình ảnh được cho là rò rỉ từ nhà máy Foxconn cho thấy mẫu iPhone kỷ niệm 20 năm sẽ có màn hình cong ở cả bốn cạnh nhằm loại bỏ viền hiển thị.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/27/rcpeekhpwx3ujr9w2vmt86-jpg-179-6810-3165-1798380268.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=ybuvQdsmN3k_IG2LLB6Lvg",
+     "also": [],
+     "time": "2026-12-28T12:00+07:00"
+    }
+   ]
+  },
+  {
+   "id": "fashion",
+   "name": "Thời trang",
+   "digest": [],
+   "items": [
+    {
+     "title": "Gucci Fall 1997 Ready-to-Wear",
+     "link": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/gucci",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "https://assets.vogue.com/photos/6b21206fbc8a25e0ff1f1c5e/16:9/pass/00001-gucci-fall-1997-ready-to-wear-CN10074827-stella-tennant.jpg",
+     "also": [],
+     "time": "2026-12-29T06:23+07:00"
+    },
+    {
+     "title": "From the Archive: A Brief History of Men’s Grooming on the Red Carpet",
+     "link": "https://wwd.com/fashion-news/fashion-features/archive-a-brief-history-of-mens-grooming-on-the-red-carpet-1239512975/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "From Sinatra and Bowie to today's celebrity, a decade-by-decade look at how men's grooming became more than a statement of red carpet style.",
+     "image": "https://wwd.com/wp-content/uploads/2026/12/From-the-Archive-A-Brief-History-of-Mens-Grooming-on-the-Red-Carpet-1500.jpg?w=1000&h=563&crop=1",
+     "also": [],
+     "time": "2026-12-29T01:00+07:00"
+    },
+    {
+     "title": "Which Fashion Jobs Pay the Most? (Best of 2026)",
+     "link": "https://fashionista.com/2026/12/fashion-jobs-highest-salary-pay-2026-2",
+     "source": "Fashionista",
+     "lang": "en",
+     "paywall": false,
+     "summary": "See average salaries for design, retail, PR and more — and make sure you’re getting what you deserve.",
+     "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg5OTI0/fashion-job-salaries-pay-2026.jpg?profile=rss",
+     "also": [],
+     "time": "2026-12-28T22:00+07:00"
+    },
+    {
+     "title": "Trao gửi tâm ý đầu xuân với bộ quà tết Hamper Takashimaya phiên bản Đinh Mùi",
+     "link": "https://bazaarvietnam.vn/trao-gui-tam-y-dau-xuan-voi-bo-qua-tet-hamper-takashimaya-phien-ban-dinh-mui/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Mang cảm hứng từ tranh dân gian Việt Nam vào diện mạo quà Tết, Hamper Takashimaya phiên bản Đinh Mùi là sự giao hòa giữa mỹ cảm truyền thống và nghệ thuật tuyển chọn quà tặng. Mỗi hộp quà gửi trao lời chúc an khang…",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/Harpers-Bazaar-qua-tet-takashimaya_01.jpg",
+     "also": [],
+     "time": "2026-12-28T20:00+07:00"
+    },
+    {
+     "title": "5 cách ứng dụng chi tiết tua rua cho trang phục dự tiệc cuối năm",
+     "link": "https://www.elle.vn/xu-huong-thoi-trang/chi-tiet-tua-rua-trong-mua-le-hoi-cuoi-nam-2026/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Khi âm hưởng Art Deco thập niên 1920 giao thoa cùng kỹ thuật thêu tay, dệt jacquard và nghệ thuật đính kết đương đại, những dải tua rua lại một lần nữa trở thành tâm điểm của thời trang dạ tiệc, biến mỗi bước chân mùa…",
+     "image": "https://cdn.elle.vn/FB4ObbPPULSMyYv0DgYJ5HHkwTeIrJzlgsQA5ua1VeA/rs:fill:1200:630/sharpen:0.5/quality:85/2026/12/25/809321/thumbnail-2026-12-28t105228-492.jpg@jpeg",
+     "also": [],
+     "time": "2026-12-28T19:00+07:00"
+    },
+    {
+     "title": "Bibhu Mohapatra Finds a ‘More Permanent’ Paris Address at The Ritz",
+     "link": "https://wwd.com/fashion-news/designer-luxury/bibhu-mohapatra-the-ritz-paris-1239512476/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The Indian-born, New York-based eveningwear designer has inked a long-term deal with the iconic Parisian hotel to begin offering private appointments year-round.",
+     "image": "https://wwd.com/wp-content/uploads/2024/02/BFA_43475_6127969.jpg?crop=0px%2C165px%2C3600px%2C2015px&resize=1000%2C563",
+     "also": [],
+     "time": "2026-12-29T00:11+07:00"
+    },
+    {
+     "title": "2027 Haircut Trends: 7 Looks That Will Be Everywhere",
+     "link": "https://www.vogue.com/article/2027-haircut-trends",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "From the mullet comeback to the pixie movement, celebrity hairstylists Lacy Redway and Dindi Hojah break down the seven biggest haircut trends that will be everywhere in 2027.",
+     "image": "https://assets.vogue.com/photos/6b24496a6afda0391d36fba6/16:9/w_1280,c_limit/Hair.jpg",
+     "also": [],
+     "time": "2026-12-28T20:00+07:00"
+    },
+    {
+     "title": "Ba nàng hậu Miss Cosmo nhá hàng BST Lê Thanh Hòa Xuân Hè 2027",
+     "link": "https://bazaarvietnam.vn/ba-nang-hau-miss-cosmo-nha-hang-bst-le-thanh-hoa-xuan-he-2027/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Miss Cosmo 2025 Yolina Lindquist, Á hậu Miss Cosmo 2025 Chelsea Fernandez và Miss Cosmo Vietnam 2026 Đỗ Cẩm Ly cùng xuất hiện trong chiến dịch quảng bá bộ sưu tập LÊ THANH HOÀ Xuân Hè 2027, được thực hiện tại Khánh Hoà",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/Le-thanh-Hoa-Xuan-he-2027-1.jpg",
+     "also": [],
+     "time": "2026-12-28T15:00+07:00"
+    },
+    {
+     "title": "Áo khoác lông giả của local brand Việt: Từ phom dáng cổ điển đến tinh thần nổi loạn",
+     "link": "https://www.elle.vn/fashion/goi-y-ao-khoac-gia-long-tu-local-brand-viet-2026/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Áo khoác lông không chỉ là lớp áo giữ ấm trong những ngày lạnh mà còn góp phần định hình phong cách qua phom dáng, chất liệu và những cách kết hợp trang phục khác nhau.",
+     "image": "https://cdn.elle.vn/jog5yZjIZrZskfIT4uwfWozbk9ugQAGP5BfAL_otAxI/rs:fill:1200:630/sharpen:0.5/quality:85/2026/12/24/809078/thumbnail-social-16.png@jpeg",
+     "also": [],
+     "time": "2026-12-28T10:36+07:00"
+    },
+    {
+     "title": "Getting a Handle on Luxury’s Intangibles",
+     "link": "https://wwd.com/fashion-news/designer-luxury/luxury-fashion-intangible-brand-assets-governance-1239491295/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "\"Full brand responsibility has too often been handed to product designers without first determining whether they are brand builders,\" argues Floriane de Saint Pierre, a headhunter and governance specialist.",
+     "image": "https://wwd.com/wp-content/uploads/2026/12/IFM-2-Axel-Aurejac-copy-1.jpeg?crop=0px%2C817px%2C2000px%2C1120px&resize=1000%2C563",
+     "also": [],
+     "time": "2026-12-28T23:30+07:00"
+    },
+    {
+     "title": "How to Style a Puffer Jacket This Winter—8 Outfit Ideas to Re-create",
+     "link": "https://www.vogue.com/article/puffer-coat-outfit-ideas",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Puffer up! Take notes on how to wear the puffer jacket this season with eight Vogue-approved outfit ideas plus our favorite styles to shop this season.",
+     "image": "https://assets.vogue.com/photos/6b23f05d77d328f60f511bed/16:9/w_1280,c_limit/121726_puffercoatstryp.jpg",
+     "also": [],
+     "time": "2026-12-28T18:00+07:00"
+    },
+    {
+     "title": "Dự tiệc cưới mặc gì cho đẹp? Tham khảo thời trang dàn sao tại tiệc Trấn Thành và Hari Won",
+     "link": "https://bazaarvietnam.vn/du-tiec-cuoi-mac-gi-cho-dep-tham-khao-thoi-trang-dan-sao-tai-tiec-tran-thanh-va-hari-won/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Dàn khách mời tại tiệc kỷ niệm 10 năm bên nhau của Trấn Thành và Hari Won mang đến nhiều gợi ý mặc đẹp cho các cô gái dự đám cưới.",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/thoi-trang-tiec-cuoi-tran-thanh-hari-won-10.jpg",
+     "also": [],
+     "time": "2026-12-28T12:00+07:00"
+    },
+    {
+     "title": "Seven Skiwear Brands That Are Taking Fashion to the Slopes",
+     "link": "https://wwd.com/fashion-news/fashion-features/seven-skiwear-brands-taking-fashion-slopes-winter-luxury-1239509619/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "From Moncler’s technical Grenoble line to Bogner’s expressive designs, these seven brands offer distinct approaches to alpine dressing.",
+     "image": "https://wwd.com/wp-content/uploads/2026/12/AMERL-Resized.jpg?w=1000&h=563&crop=1",
+     "also": [],
+     "time": "2026-12-28T22:14+07:00"
+    },
+    {
+     "title": "It Was a Great Year for Men’s Power Bags",
+     "link": "https://www.vogue.com/article/mens-power-bags-trend-hermes-birkin-the-row",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Big Birkins and Bottegas! Men—from athletes to rappers—are going luxe.",
+     "image": "https://assets.vogue.com/photos/6b216da67dc7b7ab77aca624/16:9/w_1280,c_limit/GettyImages-2292473164.jpg",
+     "also": [],
+     "time": "2026-12-28T18:00+07:00"
+    },
+    {
+     "title": "Vẻ đẹp vượt thời gian trong hai chiếc váy cưới của Phan Anh Thư trong hôn lễ cùng thiếu gia Sơn Kim Hoàng Việt",
+     "link": "https://bazaarvietnam.vn/ve-dep-vuot-thoi-gian-trong-hai-chiec-vay-cuoi-cua-phan-anh-thu-trong-hon-le-cung-thieu-gia-son-kim-hoang-viet/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Hai chiếc váy cưới của Phan Anh Thư gợi nhớ đến Kate Middleton và Hề Mộng Dao, minh chứng cho vẻ đẹp của những thiết kế cổ điển.",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/thoi-trang-cuoi-cua-phan-anh-thu-8.jpg",
+     "also": [],
+     "time": "2026-12-28T11:00+07:00"
+    },
+    {
+     "title": "Forget the Backpack, the Boys Want Their Bags",
+     "link": "https://wwd.com/fashion-news/fashion-scoops/forget-the-backpack-the-boys-want-their-bags-2026-1239510814/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "In 2026, handbags and holdalls became menswear’s latest \"It\" pieces.",
+     "image": "https://wwd.com/wp-content/uploads/2026/12/GettyImages-2292473168.jpg?crop=0px%2C319px%2C4868px%2C2724px&resize=1000%2C563",
+     "also": [],
+     "time": "2026-12-28T12:01+07:00"
+    },
+    {
+     "title": "EXCLUSIVE: Ferragamo Gets Musical for Chinese New Year 2027",
+     "link": "https://wwd.com/fashion-news/designer-luxury/ferragamo-chinese-new-year-of-the-goat-1239511901/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The Italian fashion house skips traditional the Year of the Sheep motifs for a one-take airport singalong led by Mao Amin, the legendary Chinese songstress.",
+     "image": "https://wwd.com/wp-content/uploads/2026/12/2026-11-24-FERRAGAMO15600扩图.jpg?w=1000&h=563&crop=1",
+     "also": [],
+     "time": "2026-12-28T10:40+07:00"
+    },
+    {
+     "title": "6 cách giúp bạn vượt qua trì hoãn và làm việc hiệu quả",
+     "link": "https://www.elle.vn/bi-quyet-song/6-cach-giup-ban-vuot-qua-tri-hoan-va-lam-viec-hieu-qua/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Bạn đã bao giờ tự nhủ sẽ bắt tay vào công việc sau khi xem hết một video hoặc lướt mạng xã hội thêm vài phút? Đây là thói quen khá phổ biến và chưa hẳn là biểu hiện của sự lười biếng.",
+     "image": "https://cdn.elle.vn/rhcYZgF91YkOE7CKwMwUkvVKhZusASQMagLd70Nz2WA/rs:fill:1200:630/sharpen:0.5/quality:85/2026/12/28/809845/tri-hoan-elle-112.jpg@jpeg",
+     "also": [],
+     "time": "2026-12-28T23:50+07:00"
+    },
+    {
+     "title": "Multi-priming: Vì sao nên dùng các loại kem lót khác nhau cho từng vùng da?",
+     "link": "https://www.elle.vn/bi-quyet-khoe-va-dep/multi-priming-cach-dung-loai-kem-lot/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Một khuôn mặt có thể tồn tại nhiều đặc điểm da khác nhau: vùng chữ T bóng dầu, hai bên má thiếu ẩm, trong khi vùng quanh mũi lại có lỗ chân lông rõ. Thay vì sử dụng duy nhất một loại kem lót, kỹ thuật multi-priming gợi…",
+     "image": "https://cdn.elle.vn/pB6-viAdcHGv5kLGEaRWPuHlUSLU9hY2jHGdnDgOjQM/rs:fill:1200:630/sharpen:0.5/quality:85/2026/12/28/809928/kem-lot-trang-diem-dep-002.jpg@jpeg",
+     "also": [],
+     "time": "2026-12-28T21:30+07:00"
+    },
+    {
+     "title": "Mỹ Tâm, Trúc Nhân biến trung tâm TP.HCM thành đại tiệc âm nhạc hàng chục nghìn người",
+     "link": "https://bazaarvietnam.vn/my-tam-truc-nhan-le-hoi-am-nhac-hozo-2026/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Đêm bế mạc Liên hoan Âm nhạc Quốc tế Thành phố Hồ Chí Minh lần thứ 6 – Hò Dô 2026 chứng kiến màn bùng nổ cảm xúc khi Mỹ Tâm duyên dáng biến sự cố quên lời thành sân khấu thay đồ chớp nhoáng đầy mãn nhãn, còn Trúc Nhân…",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/bzvn-my-tam-truc-nhan-hoz-2026-8.jpg",
+     "also": [],
+     "time": "2026-12-29T06:00+07:00"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "Tài chính thế giới",
+   "digest": [],
+   "items": [
+    {
+     "title": "Latest Oil Market News and Analysis for Dec. 29",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Oil steadied as US-Iran diplomacy remained deadlocked against a backdrop of sustained attacks on shipping in the Middle East.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T06:08+07:00"
+    },
+    {
+     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+     "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+     "image": "https://image.cnbcfm.com/api/v1/image/107173133-1672756548639-gettyimages-1245889002-AFP_336B2XQ.jpeg?v=1701362786&w=1920&h=1080",
+     "also": [],
+     "time": "2026-12-29T00:31+07:00"
+    },
+    {
+     "title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Asian stocks were poised for broad gains on Tuesday as investors looked past the initial fallout from US strikes on Cuba, which sparked a haven-driven dollar rally and weighed on riskier assets and commodities.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T05:17+07:00"
+    },
+    {
+     "title": "Private equity is coming for your pension pot",
+     "link": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "The idea of funnelling more of the UK’s defined contribution schemes into private assets appeals to lots of different constituencies",
+     "image": "",
+     "also": [],
+     "time": "2026-12-28T12:46+07:00"
+    },
+    {
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+     "also": [],
+     "time": "2026-12-28T10:37+07:00"
+    },
+    {
+     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+     "image": "https://image.cnbcfm.com/api/v1/image/108311266-1779465141876-gettyimages-2277685152-0d6a1010_fsrb7ykf.jpeg?v=1779465172&w=1920&h=1080",
+     "also": [],
+     "time": "2026-12-28T21:33+07:00"
+    },
+    {
+     "title": "Trump Says “We’re Not Finished” After US Strikes",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken —…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T04:40+07:00"
+    },
+    {
+     "title": "Liquidity is not everything in markets",
+     "link": "https://www.ft.com/content/316e35fa-4968-472d-bfae-c5560dc9dea4",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Is the ease of reshuffling assets between investors really that vital in economic terms?",
+     "image": "",
+     "also": [],
+     "time": "2026-12-28T12:00+07:00"
+    },
+    {
+     "title": "World is in a transitional moment: NASDAQ’s Friedman",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "As she marks ten years leading the NASDAQ, CEO Adena Friedman discusses the acquisitions and strategies that have grown the trading venue. She talks with Bloomberg’s Dani Burger about how she has led NASDAQ through…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T03:39+07:00"
+    },
+    {
+     "title": "Botched mis-selling redress harms UK reputation",
+     "link": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "FCA must be seen to be holding those responsible for car finance compensation fiasco to account",
+     "image": "",
+     "also": [],
+     "time": "2026-12-28T12:00+07:00"
+    },
+    {
+     "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T03:21+07:00"
+    },
+    {
+     "title": "Year in a word: The house",
+     "link": "https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Scott Bessent is daring you to bet against him",
+     "image": "",
+     "also": [],
+     "time": "2026-12-28T12:00+07:00"
+    },
+    {
+     "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Kim Forrest, founder and chief investment officer at Bokeh Capital Partners, expects 2027 to be rocky, similar to the second half of 2026, with substantial market volatility. Still, she says a longer investment horizon…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T01:58+07:00"
+    },
+    {
+     "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+     "link": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
+     "image": "",
+     "also": [],
+     "time": "2026-12-28T09:39+07:00"
+    },
+    {
+     "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Economist, historian and professor Perry Mehrling was a friend of Odd Lots. As both a teacher to many and a longtime guest of the show, he changed the way we and others think about money and its central role in our…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T01:34+07:00"
+    },
+    {
+     "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "It’s a December to forget for the $4.6 trillion US municipal bond market.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T01:13+07:00"
+    },
+    {
+     "title": "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/cuba-always-posed-a-national-security-threat-gen-clark-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "General Wesley Clark (Ret.), former US Southern Command commander-in-chief, discusses the history of Cuba’s national security threat to the United States and examines the state of US foreign policy under the Trump…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T00:44+07:00"
+    },
+    {
+     "title": "Operational Questions Emerge on Cuba Strike",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/operational-questions-emerge-on-cuba-strike-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in the Trump administration’s push to weaken — and potentially topple — the country’s Communist…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T00:42+07:00"
+    },
+    {
+     "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "The Securities and Exchange Commission is defending the rescission of a rule intended to ensure trades were executed at the best displayed price on an exchange, saying the measure has not kept up with market…",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T00:42+07:00"
+    },
+    {
+     "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "In offices around Washington in October, senior US officials welcomed a select group of Wall Street investors who place big bets on which corporate deals the government might block or bless.",
+     "image": "",
+     "also": [],
+     "time": "2026-12-29T00:10+07:00"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Tài chính Việt Nam",
+   "digest": [],
+   "items": [
+    {
+     "title": "Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba",
+     "link": "https://vnexpress.net/gia-vang-the-gioi-lao-doc-sau-tin-my-tap-kich-cuba-5161237.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Giá vàng giao ngay giảm hơn 40 USD mỗi ounce trong phiên giao dịch đầu ngày 28/12 tại Mỹ, sau thông báo tập kích Cuba của ông Trump.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/2025t134320z-rc2x6ca7w56m-rtrm-6324-7981-1798472932.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=z-9JYPymdraOQokwMly9kg",
+     "also": [
+      {
+       "source": "Tuổi Trẻ Kinh doanh",
+       "link": "https://tuoitre.vn/gia-vang-giam-manh-sau-tin-my-tan-cong-cuba-100261228153624707.htm"
+      }
+     ],
+     "time": "2026-12-28T23:30+07:00"
+    },
+    {
+     "title": "Khối ngoại bất ngờ mua ròng",
+     "link": "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Giao dịch khối ngoại là điểm sáng hiếm hoi trong phiên hôm nay khi mua ròng 116,4 tỷ đồng.",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/024bf7ef48bb4654bb317b66b58fb9c6-147212.png?w=1200&h=630&mode=crop",
+     "also": [
+      {
+       "source": "CafeF",
+       "link": "https://cafef.vn/khoi-ngoai-bat-ngo-mua-rong-phien-vn-index-giam-16-diem-gom-manh-mot-co-phieu-bluechip-188261228152852265.chn"
+      }
+     ],
+     "time": "2026-12-28T22:11+07:00"
+    },
+    {
+     "title": "Thêm một doanh nhân rời danh sách tỉ phú USD, Việt Nam còn 6 người",
+     "link": "https://tuoitre.vn/them-mot-doanh-nhan-roi-danh-sach-ti-phu-usd-viet-nam-con-6-nguoi-100261228212004516.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Sau ông Nguyễn Đăng Quang - Chủ tịch Tập đoàn Masan, đến lượt ông Ngô Chí Dũng - Chủ tịch VPBank - không còn góp mặt trong danh sách tỉ phú USD thế giới.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/ong-ngo-dung-17984675154561730625176-39-43-345-628-crop-17984703967891497109912.jpg",
+     "also": [
+      {
+       "source": "CafeF",
+       "link": "https://cafef.vn/sau-ong-nguyen-dang-quang-them-mot-doanh-nhan-viet-vua-rot-khoi-danh-sach-ty-phu-usd-188261228142619006.chn"
+      }
+     ],
+     "time": "2026-12-28T21:37+07:00"
+    },
+    {
+     "title": "Giá vàng, chứng khoán thế giới biến động dữ dội",
+     "link": "https://cafef.vn/gia-vang-chung-khoan-the-gioi-bien-dong-du-doi-188261228210000948.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Giá vàng thế giới thủng mốc 3.600 USD/ounce, chứng khoán tương lai Mỹ đồng loạt giảm, Bitcoin lao dốc. Thị trường tài chính toàn cầu đối mặt rủi ro địa chính trị.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/28/avatar1798466377393-17984663777771521151925.webp",
+     "also": [
+      {
+       "source": "VnEconomy",
+       "link": "https://vneconomy.vn/mot-nam-day-bien-dong-tai-thi-truong-chung-khoan-nong-nhat-the-gioi.htm"
+      }
+     ],
+     "time": "2026-12-28T20:59+07:00"
+    },
+    {
+     "title": "Sàn giao dịch tài sản mã hóa Việt Nam đầu tiên được cấp phép",
+     "link": "https://vneconomy.vn/san-giao-dich-tai-san-ma-hoa-viet-nam-dau-tien-duoc-cap-phep.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Ngày 24/12, Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam theo Nghị quyết 05/2025/NQ-CP (Giấy phép số…",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/a3e9d40f72544dfc951bffd5d60133d4-147184.jpg?w=1200&h=630&mode=crop",
+     "also": [
+      {
+       "source": "Tuổi Trẻ Kinh doanh",
+       "link": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm"
+      }
+     ],
+     "time": "2026-12-28T18:38+07:00"
+    },
+    {
+     "title": "Vatgia.com chính thức ngừng hoạt động sau gần 20 năm",
+     "link": "https://tuoitre.vn/vatgiacom-chinh-thuc-ngung-hoat-dong-sau-gan-20-nam-100261228160523275.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Truy cập vào địa chỉ vatgia.com, người dùng hiện chỉ còn thấy thông báo ngắn gọn xác nhận website thương mại điện tử này đã ngừng hoạt động.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/vatgia-1798455378058308757261-655-741-1397-2159-crop-17984554330711744191339.png",
+     "also": [
+      {
+       "source": "CafeF",
+       "link": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn"
+      }
+     ],
+     "time": "2026-12-28T17:40+07:00"
+    },
+    {
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "link": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Áp lực bán tháo gia tăng vào cuối phiên khiến hàng loạt cổ phiếu vốn hóa lớn giảm sàn, kéo VN-Index mất hơn 16 điểm. Đáng chú ý, nhóm ngân hàng, bất động sản, chứng khoán và dầu khí đồng loạt chìm trong sắc đỏ.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/28/avatar1798452105896-179845210613646002488.jpg",
+     "also": [
+      {
+       "source": "VnExpress Kinh doanh",
+       "link": "https://vnexpress.net/hon-70-co-phieu-cham-san-phien-dau-tuan-5161109.html"
+      }
+     ],
+     "time": "2026-12-28T17:02+07:00"
+    },
+    {
+     "title": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAGL",
+     "link": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAG, bằng lượng từng mua năm 2020 và gấp hơn hai lần tổng số gom trong 5 đợt năm nay.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/dong7735-jpg-1798442258-9315-1798442412.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=5h1Xbo-u2cb2vCXQUfF9BA",
+     "also": [
+      {
+       "source": "CafeF",
+       "link": "https://cafef.vn/tung-tuyen-bo-neu-lo-cu-keu-toi-ra-chui-bau-duc-bat-ngo-dang-ky-mua-50-trieu-co-phieu-hoang-anh-gia-lai-hag-188261228135647772.chn"
+      }
+     ],
+     "time": "2026-12-28T14:38+07:00"
+    },
+    {
+     "title": "Tổng thống Trump lại chỉ trích Fed, kêu gọi cắt giảm lãi suất",
+     "link": "https://vneconomy.vn/tong-thong-trump-lai-chi-trich-fed-keu-goi-cat-giam-lai-suat.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Ông chủ Nhà Trắng cáo buộc ngân hàng trung ương Mỹ gây trở ngại cho sự thịnh vượng của nước Mỹ và ngăn cản “cỗ máy kinh tế vĩ đại”...",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/4fcb148613c9403b8ba2ead99802c0a5-147063.png?w=1200&h=630&mode=crop",
+     "also": [
+      {
+       "source": "VnExpress Kinh doanh",
+       "link": "https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html"
+      }
+     ],
+     "time": "2026-12-28T14:29+07:00"
+    },
+    {
+     "title": "299 mã cổ phiếu sàn HNX chính thức chuyển sang HoSE",
+     "link": "https://cafef.vn/299-ma-co-phieu-san-hnx-chinh-thuc-chuyen-sang-hose-188261228112910066.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Với việc tiếp nhận 299 mã cổ phiếu niêm yết từ HNX, tổng số mã cổ phiếu niêm yết tại HoSE tăng lên 711 mã, đánh dấu việc hoàn thành lộ trình sắp xếp lại thị trường giao dịch cổ phiếu niêm yết tại Việt Nam.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/28/avatar1798432107524-17984321081501606106294.webp",
+     "also": [
+      {
+       "source": "VnEconomy",
+       "link": "https://vneconomy.vn/299-ma-co-phieu-hnx-chinh-thuc-chuyen-sang-hose.htm"
+      }
+     ],
+     "time": "2026-12-28T12:11+07:00"
+    },
+    {
+     "title": "Giá đồng leo thang, nhập khẩu lần đầu vượt 6,8 tỷ USD",
+     "link": "https://vnexpress.net/gia-dong-leo-thang-nhap-khau-lan-dau-vuot-6-8-ty-usd-5161016.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Giá đồng tăng gần 40% cùng lượng nhập khẩu đi lên 46% đẩy kim ngạch nhập khẩu kim loại này của Việt Nam lên 6,85 tỷ USD sau 11 tháng.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/screen-shot-at-pm-1798445500-4500-1798445760.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=CWcmTux1lkvaa-_Tom7sQQ",
+     "also": [],
+     "time": "2026-12-29T00:03+07:00"
+    },
+    {
+     "title": "Giá vàng sẽ chịu tác động ra sao khi căng thẳng địa chính trị gia tăng?",
+     "link": "https://tuoitre.vn/gia-vang-se-chiu-tac-dong-ra-sao-khi-cang-thang-dia-chinh-tri-gia-tang-100261228222947539.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Nhiều nhà đầu tư đặt câu hỏi: Với diễn biến địa chính trị hiện nay, liệu giá vàng có giảm sâu như khi xảy ra cuộc chiến Mỹ - Iran?",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/vang-28-12-2026-1798470825582218349622-110-0-780-1280-crop-17984708414351916030964.jpg",
+     "also": [],
+     "time": "2026-12-28T23:08+07:00"
+    },
+    {
+     "title": "CTCK chỉ tên 3 nhóm cổ phiếu đang được \"ưu ái\"",
+     "link": "https://cafef.vn/ctck-chi-ten-3-nhom-co-phieu-dang-duoc-uu-ai-188261228222320837.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Trong kịch bản thận trọng, nếu áp lực bán tiếp tục gia tăng khiến chỉ số vi phạm khu vực hỗ trợ nêu trên, nhà đầu tư được khuyến nghị nên thu hẹp tỷ trọng rủi ro và kiên nhẫn chờ đợi tín hiệu cân bằng mới.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/28/avatar1798471394317-1798471394663100450651.png",
+     "also": [],
+     "time": "2026-12-29T00:04+07:00"
+    },
+    {
+     "title": "Phó thủ tướng yêu cầu Vinachem phát triển hóa chất phục vụ bán dẫn, xe điện",
+     "link": "https://vnexpress.net/pho-thu-tuong-yeu-cau-vinachem-phat-trien-hoa-chat-phuc-vu-ban-dan-xe-dien-5161233.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Phó thủ tướng Thường trực Phạm Gia Túc yêu cầu Vinachem phát triển hóa chất tinh khiết phục vụ công nghiệp bán dẫn, vật liệu mới, pin và ắc quy cho xe điện.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/wm31-wm31-base641798462681624473831-3299-3616-1798468597.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=tPyh0s2ajk2vQqcratvL5g",
+     "also": [],
+     "time": "2026-12-29T00:00+07:00"
+    },
+    {
+     "title": "BenThanh Tourist bổ nhiệm nữ Tổng giám đốc mới",
+     "link": "https://tuoitre.vn/benthanh-tourist-bo-nhiem-nu-tong-giam-doc-moi-100261228223540314.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Bà Nguyễn Như Quỳnh được bổ nhiệm làm Tổng giám đốc BenThanh Tourist từ ngày 1-1-2027. Bà Quỳnh hiện là Phó Chủ tịch hội đồng quản trị doanh nghiệp này.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/baquynh-179847149002672997948-193-205-681-1138-crop-1798475143215504688865.jpg",
+     "also": [],
+     "time": "2026-12-28T22:53+07:00"
+    },
+    {
+     "title": "Sunshine Group vào bảng Prime Board của HoSE: Vốn hóa gần 2,3 tỷ USD, đón chu kỳ bàn giao hàng chục ngàn sản phẩm trong 3 năm tới",
+     "link": "https://vneconomy.vn/sunshine-group-vao-bang-prime-board-cua-hose-von-hoa-gan-23-ty-usd-don-chu-ky-ban-giao-hang-chuc-ngan-san-pham-trong-3-nam-toi.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Là một trong 22 cổ phiếu trên tổng số 299 mã chuyển từ HNX sang HoSE đủ điều kiện gia nhập Bảng chính (Prime Board), cổ phiếu KSF của Sunshine Group gây chú ý với vốn hoá, doanh thu, lợi nhuận đều nằm trong top đầu…",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/e1b8437ab9694bbfbc0c78d79ddbd50a-147282.png?w=1200&h=630&mode=crop",
+     "also": [],
+     "time": "2026-12-28T22:13+07:00"
+    },
+    {
+     "title": "\"Diễn biến lạ\" ở cổ phiếu ngân hàng tăng dựng đứng 170% trong 1 tháng",
+     "link": "https://cafef.vn/dien-bien-la-o-co-phieu-ngan-hang-tang-dung-dung-170-trong-1-thang-188261228220411341.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Đà tăng dựng đứng của cổ phiếu diễn ra bất chấp việc khối ngoại bán ròng 22/23 phiên giao dịch.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/28/avatar1798470216042-17984702166611255104532.png",
+     "also": [],
+     "time": "2026-12-29T00:03+07:00"
+    },
+    {
+     "title": "Ngân hàng rao bán khoản nợ gần 439 tỉ của Ba Huân Long An, tài sản thế chấp có trại gà, cổ phần...",
+     "link": "https://tuoitre.vn/ngan-hang-rao-ban-khoan-no-gan-439-ti-cua-ba-huan-long-an-tai-san-the-chap-co-trai-ga-co-phan-100261228210528218.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Ngân hàng TMCP Công Thương Việt Nam - chi nhánh Quang Trung (VietinBank Quang Trung) vừa thông báo bán đấu giá toàn bộ khoản nợ của Công ty cổ phần Ba Huân Long An với giá khởi điểm gần 439 tỉ đồng.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/ba-huan-17909239489581321735801-105-0-1536-2290-crop-17909239706271735199556-68-0-986-1753-crop-1798474594228416458411.jpg",
+     "also": [],
+     "time": "2026-12-28T22:32+07:00"
+    },
+    {
+     "title": "VN-Index giảm mạnh, rủi ro điều chỉnh về 1500 điểm",
+     "link": "https://vneconomy.vn/vn-index-giam-manh-rui-ro-dieu-chinh-ve-1500-diem.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 29/12/2026.",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/4b06f53ef2eb49c49bf5319d0adc8258-147276.gif",
+     "also": [],
+     "time": "2026-12-28T22:09+07:00"
+    },
+    {
+     "title": "Doanh nghiệp Trung Quốc 'rút dây mạng' để ngăn tấn công",
+     "link": "https://vnexpress.net/doanh-nghiep-trung-quoc-rut-day-mang-de-ngan-tan-cong-5161199.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Cuối tuần qua, nhiều nhân viên kế toán doanh nghiệp được gọi lại văn phòng để thực hiện nhiệm vụ bất thường: ngắt kết nối Internet của máy tính.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/fotofixautomatnetworkcable2755-2933-4079-1798460929.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=SZZO94OGRZl21eUbwvFUZg",
+     "also": [],
+     "time": "2026-12-28T19:47+07:00"
+    },
+    {
+     "title": "Cổ phiếu ngân hàng vừa tăng trần 5 phiên bất ngờ \"lau sàn\" sau động thái mới",
+     "link": "https://cafef.vn/co-phieu-ngan-hang-vua-tang-tran-5-phien-bat-ngo-lau-san-sau-dong-thai-moi-188261228222413559.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Dù giảm sàn, thị giá cổ phiếu này vẫn cao hơn khoảng 48% so với mức đóng cửa ngày 16/12, thời điểm trước khi bắt đầu chuỗi tăng trần.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/28/avatar1798471422988-1798471423458987187380.png",
+     "also": [],
+     "time": "2026-12-29T00:02+07:00"
+    },
+    {
+     "title": "Robusta Việt có thể chinh phục người uống cà phê Arabica, tại sao không?",
+     "link": "https://tuoitre.vn/robusta-viet-co-the-chinh-phuc-nguoi-uong-ca-phe-arabica-tai-sao-khong-100261228183009217.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Không chỉ dẫn đầu thế giới về sản lượng robusta, Việt Nam còn sở hữu những thế mạnh về nghệ thuật pha chế và văn hóa thưởng thức để nâng cao giá trị thương mại của loại hạt này.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/img8783-17984572754622114401290-222-0-1562-2560-crop-1798457341485898788191.jpg",
+     "also": [],
+     "time": "2026-12-28T21:58+07:00"
+    },
+    {
+     "title": "Quỹ trái phiếu hụt hơi trước lãi suất tiết kiệm: 10/28 quỹ có hiệu suất thấp hơn gửi ngân hàng",
+     "link": "https://vneconomy.vn/quy-trai-phieu-hut-hoi-truoc-lai-suat-tiet-kiem-1028-quy-co-hieu-suat-thap-hon-gui-ngan-hang.htm",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Quỹ trái phiếu tiếp tục duy trì vai trò tạo thu nhập ổn định, nhưng lợi thế so với kênh tiết kiệm đang thu hẹp.",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/54996a22cb954a3a97773e49960bc9e2-147144.png?w=1200&h=630&mode=crop",
+     "also": [],
+     "time": "2026-12-28T18:39+07:00"
+    },
+    {
+     "title": "Tập đoàn cảng biển Trung Quốc muốn đầu tư cảng, logistics tại Việt Nam",
+     "link": "https://vnexpress.net/tap-doan-cang-bien-trung-quoc-muon-dau-tu-cang-logistics-tai-viet-nam-5161181.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Tập đoàn Cảng vụ quốc tế Vịnh Bắc Bộ (Trung Quốc) đề xuất đầu tư cảng biển, kho bãi, logistics tại Việt Nam, coi đây là \"trọng điểm của trọng điểm\" trong hợp tác với ASEAN.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/wm31-wm31-editbac111561798441942540-6762-4948-1798454361.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=Ral4A4cSDBu8vStK_4R32w",
+     "also": [],
+     "time": "2026-12-28T17:52+07:00"
+    }
+   ]
+  }
+ ],
+ "health": [
+  {
+   "name": "TechCrunch AI",
+   "status": "direct",
+   "count": 6,
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "status": "direct",
+   "count": 10,
+   "topic": "tech"
+  },
+  {
+   "name": "MIT Technology Review",
+   "status": "direct",
+   "count": 2,
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica AI",
+   "status": "direct",
+   "count": 1,
+   "topic": "tech"
+  },
+  {
+   "name": "VnExpress Số hóa",
+   "status": "direct",
+   "count": 25,
+   "topic": "tech"
+  },
+  {
+   "name": "Tuổi Trẻ Công nghệ",
+   "status": "direct",
+   "count": 3,
+   "topic": "tech"
+  },
+  {
+   "name": "Vogue",
+   "status": "direct",
+   "count": 25,
+   "topic": "fashion"
+  },
+  {
+   "name": "WWD",
+   "status": "direct",
+   "count": 10,
+   "topic": "fashion"
+  },
+  {
+   "name": "Fashionista",
+   "status": "direct",
+   "count": 1,
+   "topic": "fashion"
+  },
+  {
+   "name": "The Guardian Fashion",
+   "status": "direct",
+   "count": 2,
+   "topic": "fashion"
+  },
+  {
+   "name": "ELLE Việt Nam",
+   "status": "direct",
+   "count": 10,
+   "topic": "fashion"
+  },
+  {
+   "name": "Harper's Bazaar Việt Nam",
+   "status": "direct",
+   "count": 25,
+   "topic": "fashion"
+  },
+  {
+   "name": "CNBC Finance",
+   "status": "direct",
+   "count": 2,
+   "topic": "world"
+  },
+  {
+   "name": "BBC Business",
+   "status": "direct",
+   "count": 7,
+   "topic": "world"
+  },
+  {
+   "name": "Financial Times",
+   "status": "direct",
+   "count": 6,
+   "topic": "world"
+  },
+  {
+   "name": "Bloomberg",
+   "status": "direct",
+   "count": 20,
+   "topic": "world"
+  },
+  {
+   "name": "VnExpress Kinh doanh",
+   "status": "direct",
+   "count": 25,
+   "topic": "vietnam"
+  },
+  {
+   "name": "VnEconomy",
+   "status": "direct",
+   "count": 16,
+   "topic": "vietnam"
+  },
+  {
+   "name": "CafeF",
+   "status": "direct",
+   "count": 25,
+   "topic": "vietnam"
+  },
+  {
+   "name": "Tuổi Trẻ Kinh doanh",
+   "status": "direct",
+   "count": 25,
+   "topic": "vietnam"
+  }
+ ]
+}
