@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated": "2027-01-01T06:17+07:00",
+ "updated": "2027-01-01T08:13+07:00",
  "ai": "off",
  "topics": [
   {
@@ -8,6 +8,17 @@
    "name": "Công nghệ & AI",
    "digest": [],
    "items": [
+    {
+     "title": "Bệnh viện Tâm Anh đầu tư hàng nghìn tỷ đồng cho y tế công nghệ cao",
+     "link": "https://vnexpress.net/benh-vien-tam-anh-dau-tu-hang-nghin-ty-dong-cho-y-te-cong-nghe-cao-5162492.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "BVĐK Tâm Anh đầu tư gần 2.000 tỷ đồng cho hệ thống xạ trị proton của Mỹ, tiếp nhận công nghệ tế bào chữa ung thư, liên tục lập kỷ lục về số ca phẫu thuật với robot.",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/1-1798730737-8668-1798731287.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c5M9EGt6ahAWaxFOeOyyHA",
+     "also": [],
+     "time": "2027-01-01T07:30+07:00"
+    },
     {
      "title": "AI is coming up with math that even experts find strange",
      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -29,17 +40,6 @@
      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0%2C10.736894961026%2C100%2C78.526210077947&w=1200",
      "also": [],
      "time": "2027-01-01T02:24+07:00"
-    },
-    {
-     "title": "Thế giới công nghệ sẽ thay đổi ra sao năm 2027?",
-     "link": "https://vnexpress.net/the-gioi-cong-nghe-se-thay-doi-ra-sao-nam-2027-5161887.html",
-     "source": "VnExpress Số hóa",
-     "lang": "vi",
-     "paywall": false,
-     "summary": "AI làm việc theo nhóm, tham gia khám phá khoa học và thay đổi cách con người dùng Internet, trong khi ranh giới thật - giả ngày càng mong manh.",
-     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/Congnghetuonglai2027Nangluongv-1721-5320-1798623615.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=DprF2FgFpM_QEty9RRs2XA",
-     "also": [],
-     "time": "2027-01-01T00:00+07:00"
     },
     {
      "title": "Amazon’s “indigenous breads,” thought to be a fungus, were actually bread",
@@ -75,6 +75,17 @@
      "time": "2026-12-31T15:15+07:00"
     },
     {
+     "title": "Những chính sách khoa học công nghệ thay đổi trong năm 2027",
+     "link": "https://vnexpress.net/nhung-chinh-sach-khoa-hoc-cong-nghe-thay-doi-trong-nam-2027-5161724.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Năm 2027, nhiều chính sách khoa học công nghệ bắt đầu có hiệu lực, tác động đến cả hoạt động nghiên cứu, sản xuất, kinh doanh và đời sống.",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/image004-5410-1798617852.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1yvYChFVV3YRcEEbUM5-gA",
+     "also": [],
+     "time": "2027-01-01T07:00+07:00"
+    },
+    {
      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
      "source": "TechCrunch AI",
@@ -84,17 +95,6 @@
      "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
      "also": [],
      "time": "2027-01-01T01:30+07:00"
-    },
-    {
-     "title": "Mô hình AI Xiaomi giúp robot hình người tự thích nghi",
-     "link": "https://vnexpress.net/mo-hinh-ai-xiaomi-giup-robot-hinh-nguoi-tu-thich-nghi-5162185.html",
-     "source": "VnExpress Số hóa",
-     "lang": "vi",
-     "paywall": false,
-     "summary": "Mô hình AI Xiaomi-Robotics-2 giúp robot hình người hoàn thành hơn 200 nhiệm vụ trong môi trường mới không cần phải huấn luyện trước.",
-     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/TwitterSaverNetQbInfZFZuKee4Om-9755-4855-1798690855.gif?w=1200&h=675&q=100&dpr=1&fit=crop&s=iMxEhmYSoU8Gwb9-PUeRag&t=image",
-     "also": [],
-     "time": "2026-12-31T21:00+07:00"
     },
     {
      "title": "2026: a year in art on The Verge",
@@ -119,15 +119,15 @@
      "time": "2026-12-31T19:00+07:00"
     },
     {
-     "title": "Công ty Mỹ - Na Uy bắt đầu giao robot hình người giúp việc",
-     "link": "https://vnexpress.net/cong-ty-my-na-uy-bat-dau-giao-robot-hinh-nguoi-giup-viec-5162385.html",
+     "title": "Mô hình AI Xiaomi giúp robot hình người tự thích nghi",
+     "link": "https://vnexpress.net/mo-hinh-ai-xiaomi-giup-robot-hinh-nguoi-tu-thich-nghi-5162185.html",
      "source": "VnExpress Số hóa",
      "lang": "vi",
      "paywall": false,
-     "summary": "Công ty 1X mở đợt giao robot hình người NEO đầu tiên, giới hạn cho bạn bè, người thân, hướng đến thu thập phản hồi và cải tiến sản phẩm.",
-     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/16ac313d16c3550c96e2d9432ca52b-5631-5337-1798708805.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=2RhvMj8aCaqP0Wwz4DgYBw",
+     "summary": "Mô hình AI Xiaomi-Robotics-2 giúp robot hình người hoàn thành hơn 200 nhiệm vụ trong môi trường mới không cần phải huấn luyện trước.",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/TwitterSaverNetQbInfZFZuKee4Om-9755-4855-1798690855.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=eLl-JmxQe7EC0r7h-PMacA&t=image",
      "also": [],
-     "time": "2026-12-31T20:00+07:00"
+     "time": "2026-12-31T21:00+07:00"
     },
     {
      "title": "2026’s biggest power play",
@@ -152,13 +152,13 @@
      "time": "2026-12-31T03:12+07:00"
     },
     {
-     "title": "Samsung giới thiệu loa thanh cao cấp trước thềm CES 2027",
-     "link": "https://vnexpress.net/samsung-gioi-thieu-loa-thanh-cao-cap-truoc-them-ces-2027-5162417.html",
+     "title": "Công ty Mỹ - Na Uy bắt đầu giao robot hình người giúp việc",
+     "link": "https://vnexpress.net/cong-ty-my-na-uy-bat-dau-giao-robot-hinh-nguoi-giup-viec-5162385.html",
      "source": "VnExpress Số hóa",
      "lang": "vi",
      "paywall": false,
-     "summary": "Mẫu loa thanh HW-Q1000J được định vị cao cấp, có cấu hình 13.2.4 kênh, bổ sung loa hướng sàn và hai loa siêu trầm.",
-     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/2hgb6fwnk8wbt2sgbtprjkffd1iats-7086-7743-1798717590.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=11XkMHHNh7PXbOcY_Qs0eg",
+     "summary": "Công ty 1X mở đợt giao robot hình người NEO đầu tiên, giới hạn cho bạn bè, người thân, hướng đến thu thập phản hồi và cải tiến sản phẩm.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/16ac313d16c3550c96e2d9432ca52b-5631-5337-1798708805.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=2RhvMj8aCaqP0Wwz4DgYBw",
      "also": [],
      "time": "2026-12-31T20:00+07:00"
     },
@@ -174,15 +174,15 @@
      "time": "2026-12-31T19:00+07:00"
     },
     {
-     "title": "Lỗi chuông báo khiến nhiều smartkey tại Bắc Ninh tê liệt",
-     "link": "https://vnexpress.net/loi-chuong-bao-khien-nhieu-smartkey-tai-bac-ninh-te-liet-5162447.html",
+     "title": "Samsung giới thiệu loa thanh cao cấp trước thềm CES 2027",
+     "link": "https://vnexpress.net/samsung-gioi-thieu-loa-thanh-cao-cap-truoc-them-ces-2027-5162417.html",
      "source": "VnExpress Số hóa",
      "lang": "vi",
      "paywall": false,
-     "summary": "Một thiết bị chuông báo người ra vào bị lỗi, phát sóng gây nhiễu, khiến chìa khóa thông minh của nhiều ôtô, xe máy tại Bắc Ninh không thể sử dụng.",
-     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/989661309-n-jpeg-1798719289-2043-1798719338.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=5KoampCYE2ofGJvsSZSBPQ",
+     "summary": "Mẫu loa thanh HW-Q1000J được định vị cao cấp, có cấu hình 13.2.4 kênh, bổ sung loa hướng sàn và hai loa siêu trầm.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/2hgb6fwnk8wbt2sgbtprjkffd1iats-7086-7743-1798717590.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=11XkMHHNh7PXbOcY_Qs0eg",
      "also": [],
-     "time": "2026-12-31T19:47+07:00"
+     "time": "2026-12-31T20:00+07:00"
     },
     {
      "title": "Smart gadget vendors made dumb devices feel smart in 2026",
@@ -196,6 +196,28 @@
      "time": "2026-12-30T20:32+07:00"
     },
     {
+     "title": "Lỗi chuông báo khiến nhiều smartkey tại Bắc Ninh tê liệt",
+     "link": "https://vnexpress.net/loi-chuong-bao-khien-nhieu-smartkey-tai-bac-ninh-te-liet-5162447.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Một thiết bị chuông báo người ra vào bị lỗi, phát sóng gây nhiễu, khiến chìa khóa thông minh của nhiều ôtô, xe máy tại Bắc Ninh không thể sử dụng.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/989661309-n-jpeg-1798719289-2043-1798719338.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=5KoampCYE2ofGJvsSZSBPQ",
+     "also": [],
+     "time": "2026-12-31T19:47+07:00"
+    },
+    {
+     "title": "Elon Musk proposes Tesla move to Texas after Delaware judge voids $56 billion pay | Page 13 | Ars OpenForum",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMTMxVkNtMlEwVUR3eGZhMW44S1ZVZjh5V003a0NPMUNQVE94dl9CNFpSS3VlN1J3YWNnT1YzZmJvQkNOaHRTTmJFa0ladG5OVDVxUzQtOEU5c2UweFpfcXRWeXNGNl9yNmZWbE81bE9wZzhWZW5pajNvc2VPV3JKdnZ1MWl2TUItSlFQMFRTYy1DOHlnNmV5Yjk4cmNWZFJHRVVvWnhwX2w2S0F3N3dReFhnQkFBdXhQemtfRVp0NHhlMDh2RFNaWjkzWWZJOEItclJBV3M0amFGRENoYkxfWW9TanRoQQ?oc=5",
+     "source": "Ars Technica AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2026-12-30T19:00+07:00"
+    },
+    {
      "title": "iPhone 20 Pro dự kiến nâng cấp màn hình, quay lại vỏ titan",
      "link": "https://vnexpress.net/iphone-20-pro-du-kien-nang-cap-man-hinh-quay-lai-vo-titan-5162019.html",
      "source": "VnExpress Số hóa",
@@ -207,8 +229,8 @@
      "time": "2026-12-31T19:00+07:00"
     },
     {
-     "title": "Elon Musk proposes Tesla move to Texas after Delaware judge voids $56 billion pay | Page 13 | Ars OpenForum",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMTMxVkNtMlEwVUR3eGZhMW44S1ZVZjh5V003a0NPMUNQVE94dl9CNFpSS3VlN1J3YWNnT1YzZmJvQkNOaHRTTmJFa0ladG5OVDVxUzQtOEU5c2UweFpfcXRWeXNGNl9yNmZWbE81bE9wZzhWZW5pajNvc2VPV3JKdnZ1MWl2TUItSlFQMFRTYy1DOHlnNmV5Yjk4cmNWZFJHRVVvWnhwX2w2S0F3N3dReFhnQkFBdXhQemtfRVp0NHhlMDh2RFNaWjkzWWZJOEItclJBV3M0amFGRENoYkxfWW9TanRoQQ?oc=5",
+     "title": "Prediction markets in 2026: We don’t offer gambling. Judges: Yes you do.",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0h1Mk9ObzhpdkxEaEVEYUowUGUtLVdFbmJhcTRQYl9HZG5CeXBkMnFXaWxiSHBFcGNnNTNfZGhUWWdBX0R6bV9RczRfSlo5Smc2d3YxMGFMSHQxQl9jUkxQMS1kLVpJZllIUktaWGxHaVdBRDhpTFZsRGNJM3NoeDhNYzNSSGNXQVhsSEhxdWQ2RHVGSDNUUGx3V3doSkJvTGVEUnZlVGtTcy15VDY5NzJ3?oc=5",
      "source": "Ars Technica AI",
      "lang": "en",
      "paywall": false,
@@ -229,28 +251,6 @@
      "time": "2026-12-31T19:00+07:00"
     },
     {
-     "title": "Prediction markets in 2026: We don’t offer gambling. Judges: Yes you do.",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0h1Mk9ObzhpdkxEaEVEYUowUGUtLVdFbmJhcTRQYl9HZG5CeXBkMnFXaWxiSHBFcGNnNTNfZGhUWWdBX0R6bV9RczRfSlo5Smc2d3YxMGFMSHQxQl9jUkxQMS1kLVpJZllIUktaWGxHaVdBRDhpTFZsRGNJM3NoeDhNYzNSSGNXQVhsSEhxdWQ2RHVGSDNUUGx3V3doSkJvTGVEUnZlVGtTcy15VDY5NzJ3?oc=5",
-     "source": "Ars Technica AI",
-     "lang": "en",
-     "paywall": false,
-     "summary": "",
-     "image": "",
-     "also": [],
-     "time": "2026-12-30T19:00+07:00"
-    },
-    {
-     "title": "Elon Musk phủ nhận được Nvidia giảm giá chip AI",
-     "link": "https://vnexpress.net/elon-musk-phu-nhan-duoc-nvidia-giam-gia-chip-ai-5162017.html",
-     "source": "VnExpress Số hóa",
-     "lang": "vi",
-     "paywall": false,
-     "summary": "Elon Musk khẳng định SpaceXSI phải trả mức giá tương đương các khách hàng khác khi mua GPU từ Nvidia, nhưng không đề cập đến việc được ưu tiên giao hàng sớm.",
-     "image": "https://i2-vnexpress.vnecdn.net/2026/12/30/2024t005352z-rc2bv6aqeerh-rtrm-1423-9832-1798639558.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=UKS8GAqWzg2wuiuBVvb5NA",
-     "also": [],
-     "time": "2026-12-31T17:00+07:00"
-    },
-    {
      "title": "We got a leaked look at NASA’s future Moon missions—and likely delays",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUENhQmhNR1VIdm5PUkdndXBqcjFmMVVwelgyc3pYSDBUN3YxTWJ1ZkhSTWoxQUM2TTVqbFdYcjQtV1dzaVRCcWtCVW9nU3llOTY3NEF1dDN4OU1ZakZZWTNidVhxRExtOHlGQm4yNkhxNEtwZjZYOXdRQzhCeUtBQlQ2Y1FOSnljZVhxT1pOQmJKXzl1M1hhS3Bld29aQllBZ2lwa0dPNlp5TjdMM1Q4cDlMYlJqTUQ5dlNqcEZTaExYd185eEtoV21DQXdPNGtHTXN5SWhTSXBoSFhRQkZIaVAzNGdmOVVaODUtaA?oc=5",
      "source": "Ars Technica AI",
@@ -262,15 +262,15 @@
      "time": "2026-12-30T18:51+07:00"
     },
     {
-     "title": "Robot hình người của VinDynamics phục vụ tại hai trung tâm thương mại lớn",
-     "link": "https://vnexpress.net/robot-hinh-nguoi-cua-vindynamics-phuc-vu-tai-hai-trung-tam-thuong-mai-lon-5162347.html",
+     "title": "Elon Musk phủ nhận được Nvidia giảm giá chip AI",
+     "link": "https://vnexpress.net/elon-musk-phu-nhan-duoc-nvidia-giam-gia-chip-ai-5162017.html",
      "source": "VnExpress Số hóa",
      "lang": "vi",
      "paywall": false,
-     "summary": "Từ 31/12, bốn robot Dyno hoạt động tại Vincom Times City và Royal City, nhằm kiểm tra, cảnh báo bất thường liên quan tới an toàn, chất lượng biển báo.",
-     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/a2-1798705283-1656-1798705352.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tr7Kx7yjgIQhD_kAS1g_cw",
+     "summary": "Elon Musk khẳng định SpaceXSI phải trả mức giá tương đương các khách hàng khác khi mua GPU từ Nvidia, nhưng không đề cập đến việc được ưu tiên giao hàng sớm.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/30/2024t005352z-rc2bv6aqeerh-rtrm-1423-9832-1798639558.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=UKS8GAqWzg2wuiuBVvb5NA",
      "also": [],
-     "time": "2026-12-31T16:00+07:00"
+     "time": "2026-12-31T17:00+07:00"
     }
    ]
   },
@@ -288,7 +288,7 @@
      "summary": "",
      "image": "https://assets.vogue.com/photos/6b29030501590cc99007d668/16:9/pass/00012-balenciaga-fall-1999-ready-to-wear-CN10078409-anne-catherine-lacroix.jpg",
      "also": [],
-     "time": "2027-01-01T06:17+07:00"
+     "time": "2027-01-01T08:10+07:00"
     },
     {
      "title": "The Resale Market Will Continue to Impact Consumer Spending in 2027",
@@ -412,13 +412,13 @@
      "time": "2026-12-31T12:00+07:00"
     },
     {
-     "title": "Our Favorite Celebrity Runway Cameos of 2026",
-     "link": "https://www.vogue.com/article/2026-best-celebrity-runway-cameos",
+     "title": "“It Was for Real Life, but With Some Drama”—Michael Kors on His Favorite Fashion Collection",
+     "link": "https://www.vogue.com/article/michael-kors-favorite-fashion-collection",
      "source": "Vogue",
      "lang": "en",
      "paywall": false,
-     "summary": "From Tom Brady in Times Square for Gucci to Chloë Sevigny at Miu Miu, a look back at our favorite celebrity runway cameos of the year.",
-     "image": "https://assets.vogue.com/photos/6b244e72a3d3ed12ba1c044a/16:9/w_1280,c_limit/Alex_12.17.jpg",
+     "summary": "Michael Kors on why this 1975 collection by Halston remains a touchstone.",
+     "image": "https://assets.vogue.com/photos/6b29607f3de0cf7793507137/16:9/w_1280,c_limit/GettyImages-1939562970.jpg",
      "also": [],
      "time": "2026-12-31T20:00+07:00"
     },
@@ -434,13 +434,13 @@
      "time": "2026-12-31T10:00+07:00"
     },
     {
-     "title": "“It Was for Real Life, but With Some Drama”—Michael Kors on His Favorite Fashion Collection",
-     "link": "https://www.vogue.com/article/michael-kors-favorite-fashion-collection",
+     "title": "Our Favorite Celebrity Runway Cameos of 2026",
+     "link": "https://www.vogue.com/article/2026-best-celebrity-runway-cameos",
      "source": "Vogue",
      "lang": "en",
      "paywall": false,
-     "summary": "Michael Kors on why this 1975 collection by Halston remains a touchstone.",
-     "image": "https://assets.vogue.com/photos/6b29607f3de0cf7793507137/16:9/w_1280,c_limit/GettyImages-1939562970.jpg",
+     "summary": "From Tom Brady in Times Square for Gucci to Chloë Sevigny at Miu Miu, a look back at our favorite celebrity runway cameos of the year.",
+     "image": "https://assets.vogue.com/photos/6b244e72a3d3ed12ba1c044a/16:9/w_1280,c_limit/Alex_12.17.jpg",
      "also": [],
      "time": "2026-12-31T20:00+07:00"
     },
@@ -456,15 +456,15 @@
      "time": "2026-12-31T09:00+07:00"
     },
     {
-     "title": "Beauty Wishlist 1/2027: 11 sản phẩm làm đẹp giúp bạn chạm vào sắc xuân",
-     "link": "https://bazaarvietnam.vn/beauty-wishlist-1-2027/",
+     "title": "Có gì hay về chiếc khăn Hermès “hẹn hò” cùng Lisa trong kỳ nghỉ tại Cabo?",
+     "link": "https://bazaarvietnam.vn/khan-tam-giac-hermes-lisa-blackpink-cabo/",
      "source": "Harper's Bazaar Việt Nam",
      "lang": "vi",
      "paywall": false,
-     "summary": "Mùa xuân là lời mời gọi làm mới những giác quan. Từ hương thơm đánh thức cảm xúc, sắc son thắp sáng nụ cười, đến những dưỡng chất chăm chút làn da, mỗi sản phẩm đều mang theo một niềm vui làm đẹp cho mùa mới",
-     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/BZ_1_27_WEB_SHOPPING-BEAUTY-1080x810.jpg",
+     "summary": "Gấp đôi một chiếc khăn vuông theo đường chéo là có ngay một chiếc khăn tam giác. Vậy vì sao vẫn đáng để đầu tư vào một chiếc khăn tam giác như Lisa (BLACKPINK)?",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/bzvn-thumb-lisa-blackpink-cabo-khan-tam-giac-hermes.jpg",
      "also": [],
-     "time": "2027-01-01T06:00+07:00"
+     "time": "2027-01-01T08:00+07:00"
     },
     {
      "title": "In Defense of Dressing Up For New Year’s (Even If You Hate It)",
@@ -489,15 +489,15 @@
      "time": "2026-12-30T23:00+07:00"
     },
     {
-     "title": "Tử vi 12 cung hoàng đạo tháng 1/2027: Ai may mắn đầu năm?",
-     "link": "https://bazaarvietnam.vn/tu-vi-12-cung-hoang-dao-thang-1-2027/",
+     "title": "Sao Việt viết lời chúc năm mới gửi đến độc giả của Harper’s Bazaar Việt Nam",
+     "link": "https://bazaarvietnam.vn/sao-viet-viet-loi-chuc-nam-moi-gui-den-doc-gia-cua-harpers-bazaar-viet-nam/",
      "source": "Harper's Bazaar Việt Nam",
      "lang": "vi",
      "paywall": false,
-     "summary": "Bầu trời chiêm tinh tháng Giêng gửi đến một thông điệp: hãy bước chậm lại và lắng nghe nhịp đập nội tại",
-     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/pexels-leeloothefirst-4729630.jpg",
+     "summary": "Chào đón năm mới 2027, những vị khách mời từng đồng hành cùng Tea Time with Harper’s Bazaar tự tay viết lời chúc tốt đẹp dành tặng độc giả và những người yêu mến",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/Thom-Dalab-Tea-Time-with-Harpers-Bazaar-loi-chuc-nam-moi.jpg",
      "also": [],
-     "time": "2027-01-01T05:00+07:00"
+     "time": "2027-01-01T07:00+07:00"
     }
    ]
   },
@@ -523,6 +523,17 @@
      "time": "2027-01-01T06:03+07:00"
     },
     {
+     "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+     "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cab8/live/33a6f690-fa6f-11f1-840a-f72beed61013.jpg",
+     "also": [],
+     "time": "2027-01-01T07:15+07:00"
+    },
+    {
      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
      "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
      "source": "Bloomberg",
@@ -534,15 +545,15 @@
      "time": "2027-01-01T06:00+07:00"
     },
     {
-     "title": "Why has the US banned Chinese cars?",
-     "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "title": "Energy bills rise for millions as new price cap kicks in",
+     "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "lang": "en",
      "paywall": false,
-     "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+     "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg",
      "also": [],
-     "time": "2026-12-31T22:16+07:00"
+     "time": "2027-01-01T07:03+07:00"
     },
     {
      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
@@ -567,17 +578,6 @@
      "time": "2027-01-01T04:03+07:00"
     },
     {
-     "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-     "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "lang": "en",
-     "paywall": false,
-     "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
-     "also": [],
-     "time": "2026-12-31T19:06+07:00"
-    },
-    {
      "title": "Stocks Slide as Oil Surges on Fresh War Worries",
      "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
      "source": "Bloomberg",
@@ -600,15 +600,15 @@
      "time": "2027-01-01T03:31+07:00"
     },
     {
-     "title": "Household energy bills forecast to fall in spring - but by just 1%",
-     "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+     "title": "Why has the US banned Chinese cars?",
+     "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "lang": "en",
      "paywall": false,
-     "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
+     "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
      "also": [],
-     "time": "2026-12-31T16:21+07:00"
+     "time": "2026-12-31T22:16+07:00"
     },
     {
      "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
@@ -622,6 +622,17 @@
      "time": "2027-01-01T03:43+07:00"
     },
     {
+     "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+     "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
+     "also": [],
+     "time": "2026-12-31T19:06+07:00"
+    },
+    {
      "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
      "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
      "source": "Financial Times",
@@ -631,17 +642,6 @@
      "image": "",
      "also": [],
      "time": "2026-12-31T18:00+07:00"
-    },
-    {
-     "title": "Bet365 boss gets £276m payout but profits fall",
-     "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "lang": "en",
-     "paywall": false,
-     "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
-     "also": [],
-     "time": "2026-12-31T15:11+07:00"
     },
     {
      "title": "Are Hedge Funds a Growing Risk to the Financial System?",
@@ -666,15 +666,15 @@
      "time": "2026-12-31T17:59+07:00"
     },
     {
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "title": "Household energy bills forecast to fall in spring - but by just 1%",
+     "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "lang": "en",
      "paywall": false,
-     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+     "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
      "also": [],
-     "time": "2026-12-31T14:20+07:00"
+     "time": "2026-12-31T16:21+07:00"
     },
     {
      "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
@@ -686,6 +686,17 @@
      "image": "",
      "also": [],
      "time": "2027-01-01T01:54+07:00"
+    },
+    {
+     "title": "Bet365 boss gets £276m payout but profits fall",
+     "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
+     "also": [],
+     "time": "2026-12-31T15:11+07:00"
     },
     {
      "title": "The CEO Job Is Being Rewritten",
@@ -710,26 +721,15 @@
      "time": "2026-12-31T12:00+07:00"
     },
     {
-     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "lang": "en",
      "paywall": false,
-     "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
      "also": [],
-     "time": "2026-12-31T08:52+07:00"
-    },
-    {
-     "title": "Humans are still needed as AI credit analysis accelerates",
-     "link": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
-     "source": "Financial Times",
-     "lang": "en",
-     "paywall": true,
-     "summary": "Even the best tool cannot replace the need for a reader’s own understanding of local documents",
-     "image": "",
-     "also": [],
-     "time": "2026-12-31T12:00+07:00"
+     "time": "2026-12-31T14:20+07:00"
     }
    ]
   },
@@ -759,6 +759,22 @@
      "time": "2026-12-31T18:24+07:00"
     },
     {
+     "title": "Dự báo bất ngờ về chứng khoán",
+     "link": "https://cafef.vn/du-bao-bat-ngo-ve-chung-khoan-188270101062044792.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "VinaCapital khẳng định, xu hướng đầu tư từ trên xuống đối với chứng khoán Việt Nam trong năm tới là khá rõ ràng. Dự kiến, VN-Index sẽ tăng khoảng 10-13% trong năm 2027, tương đồng với tăng trưởng lợi nhuận, thị trường…",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798759166647-17987591731581974332811.webp",
+     "also": [
+      {
+       "source": "VnEconomy",
+       "link": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm"
+      }
+     ],
+     "time": "2027-01-01T07:35+07:00"
+    },
+    {
      "title": "Chứng khoán HSC và công ty con Novaland cùng bị xử phạt 125 triệu đồng",
      "link": "https://tuoitre.vn/chung-khoan-hsc-va-cong-ty-con-novaland-cung-bi-xu-phat-125-trieu-dong-100261231172524341.htm",
      "source": "Tuổi Trẻ Kinh doanh",
@@ -775,6 +791,17 @@
      "time": "2026-12-31T17:40+07:00"
     },
     {
+     "title": "Mỹ tăng thuế nhập khẩu ôtô từ Canada lên 35%",
+     "link": "https://vnexpress.net/my-tang-thue-nhap-khau-oto-tu-canada-len-35-5162519.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Tổng thống Mỹ Donald Trump vừa nâng thuế nhập khẩu ôtô và linh kiện từ Canada lên 35%, cao hơn 10% so với trước đây.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/anhmanhinh20270101luc070708-17-7392-9653-1798762179.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=K6v3x_Vaxg7nOue97dUbEw",
+     "also": [],
+     "time": "2027-01-01T07:16+07:00"
+    },
+    {
      "title": "10 sự kiện - vấn đề kinh tế thế giới nổi bật năm 2026",
      "link": "https://vneconomy.vn/10-su-kien-van-de-kinh-te-the-gioi-noi-bat-nam-2026.htm",
      "source": "VnEconomy",
@@ -786,15 +813,15 @@
      "time": "2026-12-31T21:43+07:00"
     },
     {
-     "title": "MSB hỗ trợ hộ kinh doanh quản lý dòng tiền, thuế trên nền tảng số",
-     "link": "https://vnexpress.net/msb-ho-tro-ho-kinh-doanh-quan-ly-dong-tien-thue-tren-nen-tang-so-5162451.html",
+     "title": "Năm người Việt bận tâm về giá cả",
+     "link": "https://vnexpress.net/nam-nguoi-viet-ban-tam-ve-gia-ca-5162281.html",
      "source": "VnExpress Kinh doanh",
      "lang": "vi",
      "paywall": false,
-     "summary": "MSB phát triển Shop360, tích hợp các công cụ thanh toán, quản lý doanh thu, tư vấn thuế và giải pháp tín dụng, hỗ trợ hộ kinh doanh thích ứng với phương thức vận hành mới.",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/dgvchd-1798721270-1387-1798721391.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=BOV7mM-npqxbP3yz9gBq0w",
+     "summary": "Từ thịt rau đến từng bịch tã sữa, những biến động giá trở thành mối bận tâm chính của nhiều hộ gia đình Việt năm 2026.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/td5-1798701418-3270-1798702528.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=M59LnZarNMin3KXS9gHjVw",
      "also": [],
-     "time": "2026-12-31T20:00+07:00"
+     "time": "2027-01-01T07:06+07:00"
     },
     {
      "title": "Từ hôm nay 1-1-2027, hàng loạt chính sách thuế thay đổi, người dân cần biết",
@@ -808,26 +835,26 @@
      "time": "2027-01-01T04:00+07:00"
     },
     {
-     "title": "Hai năm liên tiếp, một ông lớn ngành dược Việt Nam thay người điều hành đúng ngày 1/1",
-     "link": "https://cafef.vn/hai-nam-lien-tiep-mot-ong-lon-nganh-duoc-viet-nam-thay-nguoi-dieu-hanh-dung-ngay-1-1-188261231235332999.chn",
+     "title": "Ngày 1/1, người có tài khoản chứng khoán tại các công ty sau cần đặc biệt lưu ý",
+     "link": "https://cafef.vn/ngay-1-1-nguoi-co-tai-khoan-chung-khoan-tai-cac-cong-ty-sau-can-dac-biet-luu-y-188270101002523231.chn",
      "source": "CafeF",
      "lang": "vi",
      "paywall": false,
-     "summary": "Cách đây đúng một năm, doanh nghiệp này cũng thực hiện một cuộc chuyển giao quyền điều hành giữa hai lãnh đạo người Nhật Bản.",
-     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798735984974-1798735985353200570928.png",
+     "summary": "Nhà đầu tư cần lưu ý thời điểm dịch vụ rút tiền hoạt động trở lại cũng như lịch nhận tiền bán cổ phiếu trong những phiên giao dịch cuối cùng của năm 2026.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798737914482-1798737914896392978023.png",
      "also": [],
-     "time": "2027-01-01T00:10+07:00"
+     "time": "2027-01-01T07:25+07:00"
     },
     {
-     "title": "Chị gái cựu Giám đốc PNJ Lab rời Công ty Vàng bạc đá quý Phú Nhuận",
-     "link": "https://vnexpress.net/chi-gai-cuu-giam-doc-pnj-lab-roi-cong-ty-vang-bac-da-quy-phu-nhuan-5162448.html",
+     "title": "Ngành tài chính châu Á đối phó tin tặc bằng giao dịch thủ công",
+     "link": "https://vnexpress.net/nganh-tai-chinh-chau-a-doi-pho-tin-tac-bang-giao-dich-thu-cong-5162429.html",
      "source": "VnExpress Kinh doanh",
      "lang": "vi",
      "paywall": false,
-     "summary": "Bà Đặng Thị Lài, chị gái của nguyên giám đốc PNJ Lab, người có hơn 35 năm làm việc tại PNJ, xin từ nhiệm khỏi HĐQT Công ty Vàng bạc đá quý Phú Nhuận.",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/20260707-pnj-ava-1798720090-2603-1798720099.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=vGUD2OTNnAiM_FX4TJgHVw",
+     "summary": "Trước làn sóng tấn công mạng bằng AI, một số tổ chức tài chính châu Á hạn chế dịch vụ số, quay lại giao dịch qua điện thoại, ký tay.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/growthnumberlinegreenmoneymark-4694-3160-1798714934.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QUrM0KEwB6VsZQMeFQ3Etg",
      "also": [],
-     "time": "2026-12-31T19:43+07:00"
+     "time": "2027-01-01T06:32+07:00"
     },
     {
      "title": "“Xanh” liền 3 phiên cuối năm, VN-Index vẫn giảm 11,46% cả năm 2026",
@@ -852,26 +879,26 @@
      "time": "2027-01-01T01:29+07:00"
     },
     {
-     "title": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát của tỷ phú Trần Đình Long hụt hơn 2.600 tỷ đồng",
-     "link": "https://cafef.vn/mot-bien-so-tang-them-10-usd-co-the-khien-loi-nhuan-hoa-phat-cua-ty-phu-tran-dinh-long-hut-hon-2600-ty-dong-188261231233827753.chn",
+     "title": "Dưới lòng đất một tỉnh miền Bắc có gần 20 tỷ lít nước nóng, nhiệt độ lên tới 53 độ C, đủ đổ đầy gần 8.000 bể bơi Olympic: Doanh nghiệp khai thác sắp lên sàn",
+     "link": "https://cafef.vn/duoi-long-dat-mot-tinh-mien-bac-co-gan-20-ty-lit-nuoc-nong-nhiet-do-len-toi-53-do-c-du-do-day-gan-8000-be-boi-olympic-doanh-nghiep-khai-thac-sap-len-san-188270101002449168.chn",
      "source": "CafeF",
      "lang": "vi",
      "paywall": false,
-     "summary": "Trong kịch bản bất lợi được công ty chứng khoán đưa ra, lợi nhuận của Hòa Phát năm 2027 có thể giảm tới 71%, xuống còn khoảng 9.000 tỷ đồng.",
-     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798735075072-179873507573360799918.jpeg",
+     "summary": "Doanh nghiệp được cấp phép khai thác tối đa 704.000 lít nước khoáng nóng mỗi ngày đêm tại Phú Thọ. Đứng sau công ty là nhóm cổ đông có mối liên hệ mật thiết với Tập đoàn Onsen Fuji.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798737878448-1798737878672735805852.png",
      "also": [],
-     "time": "2027-01-01T00:06+07:00"
+     "time": "2027-01-01T06:24+07:00"
     },
     {
-     "title": "Sân bay Phú Quốc vượt mốc 8 triệu khách sau một năm Sun Group tiếp quản",
-     "link": "https://vnexpress.net/san-bay-phu-quoc-vuot-moc-8-trieu-khach-sau-mot-nam-sun-group-tiep-quan-5162409.html",
+     "title": "Kinh doanh nhà hàng ở Mỹ gặp khó",
+     "link": "https://vnexpress.net/kinh-doanh-nha-hang-o-my-gap-kho-5162379.html",
      "source": "VnExpress Kinh doanh",
      "lang": "vi",
      "paywall": false,
-     "summary": "Cảng hàng không quốc tế Phú Quốc khép lại năm đầu Sun Group tiếp nhận vận hành với hơn 8,09 triệu lượt khách, đồng thời mở rộng hạ tầng, chuẩn bị cho APEC 2027.",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/Screenshot-2026-12-31-171333-1-8776-9798-1798712187.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=-NlDOAWNs4OJZr_efQKkpQ",
+     "summary": "Lãi vay, chi phí đầu vào tăng cao trong khi thực khách thắt chặt chi tiêu khiến số vụ nộp đơn phá sản nhà hàng tại Mỹ nhiều kỷ lục từ 2018.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/471353184-n-1798709630-6083-1798710613.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=TF_fqQ9DZbAuY0I9CPUPfw",
      "also": [],
-     "time": "2026-12-31T18:30+07:00"
+     "time": "2027-01-01T06:20+07:00"
     },
     {
      "title": "Bitcoin là tài sản chính giảm giá mạnh nhất thế giới năm nay",
@@ -896,48 +923,26 @@
      "time": "2027-01-01T00:22+07:00"
     },
     {
-     "title": "Điện Máy Xanh ước lãi 10.500 tỷ đồng năm 2026, tăng hơn 70% so với năm trước",
-     "link": "https://cafef.vn/dien-may-xanh-uoc-lai-10500-ty-dong-nam-2026-tang-hon-70-so-voi-nam-truoc-188261231231126527.chn",
-     "source": "CafeF",
-     "lang": "vi",
-     "paywall": false,
-     "summary": "Bước sang năm 2027, Điện Máy Xanh đặt mục tiêu doanh thu 155.000 tỷ đồng và lợi nhuận sau thuế 12.600 tỷ đồng.",
-     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798733459409-17987334596741121208029.png",
-     "also": [],
-     "time": "2027-01-01T00:04+07:00"
-    },
-    {
-     "title": "Mô hình đầu tư toàn diện - chiến lược tăng trưởng của HD Securities",
-     "link": "https://vnexpress.net/mo-hinh-dau-tu-toan-dien-chien-luoc-tang-truong-cua-hd-securities-5162390.html",
-     "source": "VnExpress Kinh doanh",
-     "lang": "vi",
-     "paywall": false,
-     "summary": "HD Securities định hướng phát triển mô hình ngân hàng đầu tư toàn diện, mở rộng dịch vụ quản lý gia sản, ứng dụng AI và đa dạng hóa nguồn vốn nhằm nâng cao hiệu quả kinh doanh, sau niêm yết trên HoSE.",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/2hgb6fwidm4sytn6pl9trnao0vlhwf-8376-3045-1798711455.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=OrY4TSQ5_L-A4XeMJpM2eA",
-     "also": [],
-     "time": "2026-12-31T17:45+07:00"
-    },
-    {
-     "title": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027",
-     "link": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm",
+     "title": "Bán tháo trái phiếu kho bạc Mỹ trong năm 2026 đưa lợi suất lên mức cao nhất 25 năm",
+     "link": "https://vneconomy.vn/ban-thao-trai-phieu-kho-bac-my-trong-nam-2026-dua-loi-suat-len-muc-cao-nhat-25-nam.htm",
      "source": "VnEconomy",
      "lang": "vi",
      "paywall": false,
-     "summary": "Dự báo VN-Index dao động trong vùng 1.648–2.261 điểm, kịch bản cơ sở đạt 1.994 điểm (tăng 20,2% so với ngày 15/12/2026), trong đó tăng trưởng EPS và định giá đóng góp gần tương đương nhau.",
-     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/23067188361e4dc1a3cd4503ef5d59cb-148061.png?w=1200&h=630&mode=crop",
+     "summary": "Thị trường trái phiếu chính phủ Mỹ trị giá 32 nghìn tỷ USD đã trải qua những đợt bán tháo mạnh mẽ trong năm nay, đẩy lợi suất các loại trái phiếu kỳ hạn dài lên trên 5%...",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/18a81c83783e4e5684bd5c22d70781f7-148066.webp?w=1200&h=630&mode=crop",
      "also": [],
-     "time": "2026-12-31T14:19+07:00"
+     "time": "2026-12-31T14:16+07:00"
     },
     {
-     "title": "Từ hôm nay (1/1), Việt Nam áp dụng quy định mới về tài sản mã hóa, liên quan trực tiếp đến số dư và giao dịch của nhà đầu tư",
-     "link": "https://cafef.vn/tu-hom-nay-1-1-viet-nam-ap-dung-quy-dinh-moi-ve-tai-san-ma-hoa-lien-quan-truc-tiep-den-so-du-va-giao-dich-cua-nha-dau-tu-188261231235034004.chn",
+     "title": "Hai năm liên tiếp, một ông lớn ngành dược Việt Nam thay người điều hành đúng ngày 1/1",
+     "link": "https://cafef.vn/hai-nam-lien-tiep-mot-ong-lon-nganh-duoc-viet-nam-thay-nguoi-dieu-hanh-dung-ngay-1-1-188261231235332999.chn",
      "source": "CafeF",
      "lang": "vi",
      "paywall": false,
-     "summary": "Một biểu mẫu báo cáo riêng dành cho tài sản mã hóa chính thức được áp dụng, chỉ ít ngày sau khi Việt Nam cấp phép cho sàn giao dịch tài sản mã hóa đầu tiên.",
-     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798735808024-17987358117731997627045.jpg",
+     "summary": "Cách đây đúng một năm, doanh nghiệp này cũng thực hiện một cuộc chuyển giao quyền điều hành giữa hai lãnh đạo người Nhật Bản.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798735984974-1798735985353200570928.png",
      "also": [],
-     "time": "2027-01-01T00:02+07:00"
+     "time": "2027-01-01T00:10+07:00"
     },
     {
      "title": "Thuế VAT trở lại 10%, người dùng tính toán lại túi tiền",
@@ -951,37 +956,37 @@
      "time": "2026-12-31T23:19+07:00"
     },
     {
-     "title": "Ông Trump ký luật cấm ôtô Trung Quốc",
-     "link": "https://vnexpress.net/ong-trump-ky-luat-cam-oto-trung-quoc-5162348.html",
+     "title": "MSB hỗ trợ hộ kinh doanh quản lý dòng tiền, thuế trên nền tảng số",
+     "link": "https://vnexpress.net/msb-ho-tro-ho-kinh-doanh-quan-ly-dong-tien-thue-tren-nen-tang-so-5162451.html",
      "source": "VnExpress Kinh doanh",
      "lang": "vi",
      "paywall": false,
-     "summary": "Ngày 30/12, một quan chức Nhà Trắng cho biết Tổng thống Mỹ Donald Trump đã ký luật cấm xe hơi Trung Quốc đến ít nhất là năm 2042.",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/Screenshot20261231155010-17987-7979-6436-1798707028.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=KMYOjLtKu3HSceqY7wrMuw",
+     "summary": "MSB phát triển Shop360, tích hợp các công cụ thanh toán, quản lý doanh thu, tư vấn thuế và giải pháp tín dụng, hỗ trợ hộ kinh doanh thích ứng với phương thức vận hành mới.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/dgvchd-1798721270-1387-1798721391.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=BOV7mM-npqxbP3yz9gBq0w",
      "also": [],
-     "time": "2026-12-31T16:20+07:00"
+     "time": "2026-12-31T20:00+07:00"
     },
     {
-     "title": "Bán tháo trái phiếu kho bạc Mỹ trong năm 2026 đưa lợi suất lên mức cao nhất 25 năm",
-     "link": "https://vneconomy.vn/ban-thao-trai-phieu-kho-bac-my-trong-nam-2026-dua-loi-suat-len-muc-cao-nhat-25-nam.htm",
+     "title": "Dự báo Fed cắt giảm lãi suất vào nửa cuối năm 2027, giúp tái định giá và cải thiện vốn ngoại vào Việt Nam",
+     "link": "https://vneconomy.vn/du-bao-fed-cat-giam-lai-suat-vao-nua-cuoi-nam-2027-giup-tai-dinh-gia-va-cai-thien-von-ngoai-vao-viet-nam.htm",
      "source": "VnEconomy",
      "lang": "vi",
      "paywall": false,
-     "summary": "Thị trường trái phiếu chính phủ Mỹ trị giá 32 nghìn tỷ USD đã trải qua những đợt bán tháo mạnh mẽ trong năm nay, đẩy lợi suất các loại trái phiếu kỳ hạn dài lên trên 5%...",
-     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/18a81c83783e4e5684bd5c22d70781f7-148066.webp?w=1200&h=630&mode=crop",
+     "summary": "\"Thị trường vẫn còn đối mặt với khả năng bán ra nếu khẩu vị rủi ro của nhà đầu tư toàn cầu suy yếu. Tuy nhiên, khác với đồng thuận chung của thị trường, chúng tôi cho rằng Fed bắt đầu cắt giảm lãi suất vào nửa cuối năm…",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/8c4683f98b5a4549a79052dad5b45d4c-147999.png?w=1200&h=630&mode=crop",
      "also": [],
      "time": "2026-12-31T14:16+07:00"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận BSR sau năm bứt tốc",
-     "link": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-bsr-sau-nam-but-toc-188261231225659195.chn",
+     "title": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát của tỷ phú Trần Đình Long hụt hơn 2.600 tỷ đồng",
+     "link": "https://cafef.vn/mot-bien-so-tang-them-10-usd-co-the-khien-loi-nhuan-hoa-phat-cua-ty-phu-tran-dinh-long-hut-hon-2600-ty-dong-188261231233827753.chn",
      "source": "CafeF",
      "lang": "vi",
      "paywall": false,
-     "summary": "Sau một năm lợi nhuận bứt phá mạnh nhờ chênh lệch giá xăng dầu và dầu thô tăng cao, BSR được dự báo sẽ bước vào giai đoạn lợi nhuận hạ nhiệt.",
-     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798732605293-1798732605837349113939.jpg",
+     "summary": "Trong kịch bản bất lợi được công ty chứng khoán đưa ra, lợi nhuận của Hòa Phát năm 2027 có thể giảm tới 71%, xuống còn khoảng 9.000 tỷ đồng.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798735075072-179873507573360799918.jpeg",
      "also": [],
-     "time": "2027-01-01T00:02+07:00"
+     "time": "2027-01-01T00:06+07:00"
     },
     {
      "title": "HoSE chính thức công bố quy tắc hai chỉ số mới VNPrime và VNStandard",
@@ -995,26 +1000,26 @@
      "time": "2026-12-31T23:06+07:00"
     },
     {
-     "title": "CDIMEX đổi nhận diện thương hiệu sau 30 năm hoạt động",
-     "link": "https://vnexpress.net/cdimex-doi-nhan-dien-thuong-hieu-sau-30-nam-hoat-dong-5162371.html",
+     "title": "Chị gái cựu Giám đốc PNJ Lab rời Công ty Vàng bạc đá quý Phú Nhuận",
+     "link": "https://vnexpress.net/chi-gai-cuu-giam-doc-pnj-lab-roi-cong-ty-vang-bac-da-quy-phu-nhuan-5162448.html",
      "source": "VnExpress Kinh doanh",
      "lang": "vi",
      "paywall": false,
-     "summary": "Từ thế mạnh xuất nhập khẩu văn hóa phẩm, CDIMEX định hướng mở rộng sang công nghiệp văn hóa, ẩm thực, nghệ thuật biểu diễn và thương mại hóa tài sản trí tuệ Việt Nam.",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/fbfg-1798707331-6742-1798707404.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=svmwDC4f-62ntnko6_fGHw",
+     "summary": "Bà Đặng Thị Lài, chị gái của nguyên giám đốc PNJ Lab, người có hơn 35 năm làm việc tại PNJ, xin từ nhiệm khỏi HĐQT Công ty Vàng bạc đá quý Phú Nhuận.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/20260707-pnj-ava-1798720090-2603-1798720099.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=F2tsBXakVLy9gdRAfwka4w",
      "also": [],
-     "time": "2026-12-31T16:00+07:00"
+     "time": "2026-12-31T19:43+07:00"
     },
     {
-     "title": "Dự báo Fed cắt giảm lãi suất vào nửa cuối năm 2027, giúp tái định giá và cải thiện vốn ngoại vào Việt Nam",
-     "link": "https://vneconomy.vn/du-bao-fed-cat-giam-lai-suat-vao-nua-cuoi-nam-2027-giup-tai-dinh-gia-va-cai-thien-von-ngoai-vao-viet-nam.htm",
+     "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
+     "link": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm",
      "source": "VnEconomy",
      "lang": "vi",
      "paywall": false,
-     "summary": "\"Thị trường vẫn còn đối mặt với khả năng bán ra nếu khẩu vị rủi ro của nhà đầu tư toàn cầu suy yếu. Tuy nhiên, khác với đồng thuận chung của thị trường, chúng tôi cho rằng Fed bắt đầu cắt giảm lãi suất vào nửa cuối năm…",
-     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/8c4683f98b5a4549a79052dad5b45d4c-147999.png?w=1200&h=630&mode=crop",
+     "summary": "Gần như toàn bộ thời gian giao dịch của phiên sáng nay VN-Index “xanh” nhờ sự nâng đỡ từ nhóm cổ phiếu blue-chips. Tuy VIC và VHM tăng yếu nhưng cổ phiếu ngân hàng, chứng khoán đã thay thế kịp thời. Nền thanh khoản cực…",
+     "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/3f1f4b3899c6424a870d3811d85fc504-148053.png?w=1200&h=630&mode=crop",
      "also": [],
-     "time": "2026-12-31T14:16+07:00"
+     "time": "2026-12-31T12:02+07:00"
     }
    ]
   }
@@ -1023,7 +1028,7 @@
   {
    "name": "TechCrunch AI",
    "status": "direct",
-   "count": 5,
+   "count": 3,
    "topic": "tech"
   },
   {
@@ -1101,7 +1106,7 @@
   {
    "name": "BBC Business",
    "status": "direct",
-   "count": 10,
+   "count": 12,
    "topic": "world"
   },
   {
@@ -1125,7 +1130,7 @@
   {
    "name": "VnEconomy",
    "status": "direct",
-   "count": 25,
+   "count": 23,
    "topic": "vietnam"
   },
   {
