@@ -1,0 +1,1150 @@
+{
+ "date": "2027-01-02",
+ "updated": "2027-01-02T06:15+07:00",
+ "ai": "off",
+ "topics": [
+  {
+   "id": "tech",
+   "name": "Công nghệ & AI",
+   "digest": [],
+   "items": [
+    {
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+     "also": [],
+     "time": "2027-01-02T04:08+07:00"
+    },
+    {
+     "title": "How to regain control of your feed if you’re sticking with social media",
+     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+     "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+     "also": [],
+     "time": "2027-01-02T01:00+07:00"
+    },
+    {
+     "title": "Những đột phá khoa học đáng chờ đợi năm 2027",
+     "link": "https://vnexpress.net/nhung-dot-pha-khoa-hoc-dang-cho-doi-nam-2027-5157997.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Năm 2027 hứa hẹn trở thành một năm sôi động với nhiều thành tựu trong lĩnh vực AI, y học di truyền, khám phá Mặt Trăng và sản xuất điện nhiệt hạch.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/19/VNEPath-1797675502-8077-1797675573.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=nE8uhBficsSNJqIdvoDMgw",
+     "also": [],
+     "time": "2027-01-02T00:00+07:00"
+    },
+    {
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "source": "Ars Technica AI",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+     "also": [],
+     "time": "2027-01-01T19:00+07:00"
+    },
+    {
+     "title": "Until breathing feels good",
+     "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+     "source": "MIT Technology Review",
+     "lang": "en",
+     "paywall": false,
+     "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because…",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-1238235682-thumb.jpg?resize=1200,600",
+     "also": [],
+     "time": "2027-01-01T17:00+07:00"
+    },
+    {
+     "title": "Google raises Pixel 11 prices by up to $350",
+     "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0%2C10.731298651824%2C100%2C78.537402696352&w=1200",
+     "also": [],
+     "time": "2027-01-02T01:03+07:00"
+    },
+    {
+     "title": "Phát hiện bêtông 132 năm tuổi vẫn còn khả năng tự phục hồi",
+     "link": "https://vnexpress.net/phat-hien-betong-132-nam-tuoi-van-con-kha-nang-tu-phuc-hoi-5162669.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Các nhà khoa học phân tích mẫu bêtông cốt thép do kỹ sư người Pháp François Hennebique phát triển sau 132 năm tuổi phát hiện chúng vẫn có thể tự lành các vết nứt.",
+     "image": "https://i2-vnexpress.vnecdn.net/2027/01/01/betong-1798797135-8330-1798797688.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=JU5UWO9xQ998IB70eQjgWA",
+     "also": [],
+     "time": "2027-01-01T20:37+07:00"
+    },
+    {
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "also": [],
+     "time": "2027-01-01T23:56+07:00"
+    },
+    {
+     "title": "Quyết tâm năm mới của các CEO công nghệ",
+     "link": "https://vnexpress.net/quyet-tam-nam-moi-cua-cac-ceo-cong-nghe-5162646.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Các CEO công nghệ chia sẻ kế hoạch cho năm 2027, từ tăng cường an ninh AI, thúc đẩy mã nguồn mở đến cân bằng công việc và gia đình.",
+     "image": "https://i2-vnexpress.vnecdn.net/2027/01/01/ap26337552927634-1798789843-1514-1798790264.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=yc6OKPWj0_oCDsx4WPWdXw",
+     "also": [],
+     "time": "2027-01-01T19:00+07:00"
+    },
+    {
+     "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+     "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0%2C16.70357013263%2C100%2C66.592859734739&w=1200",
+     "also": [],
+     "time": "2027-01-01T21:00+07:00"
+    },
+    {
+     "title": "Ảnh vệ tinh Trái Đất trong những phút đầu tiên của năm 2027",
+     "link": "https://vnexpress.net/anh-ve-tinh-trai-dat-trong-nhung-phut-dau-tien-cua-nam-2027-5162649.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Cơ quan vũ trụ Nga công bố hình ảnh từ vệ tinh Arktika-M, cho thấy toàn bộ Bắc bán cầu từ độ cao 37.000 km.",
+     "image": "https://i2-vnexpress.vnecdn.net/2027/01/01/trai-dat-1798791058-9638-1798791085.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=GUhqQqCLGakk82BMGkhRfg",
+     "also": [],
+     "time": "2027-01-01T16:47+07:00"
+    },
+    {
+     "title": "Meet the new tech laws of 2027",
+     "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "also": [],
+     "time": "2027-01-01T20:00+07:00"
+    },
+    {
+     "title": "Công ty Trung Quốc ra mắt robot thần tượng",
+     "link": "https://vnexpress.net/cong-ty-trung-quoc-ra-mat-robot-than-tuong-5162508.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Công ty Agibot giới thiệu Nora, robot hình người nữ có khả năng biểu diễn trên sân khấu, phục vụ các hoạt động giải trí và quảng bá.",
+     "image": "https://i2-vnexpress.vnecdn.net/2027/01/01/nora-1798742284-6589-1798743021.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=PrMsCUNAIXxXQH6WhewXUQ",
+     "also": [],
+     "time": "2027-01-01T15:00+07:00"
+    },
+    {
+     "title": "What to expect at CES 2027",
+     "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+     "source": "The Verge",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0%2C10.601766195594%2C100%2C78.796467608813&w=1200",
+     "also": [],
+     "time": "2027-01-01T20:00+07:00"
+    },
+    {
+     "title": "Màn hình Samsung đoạt giải công nghệ hiển thị tương tác ấn tượng",
+     "link": "https://vnexpress.net/man-hinh-samsung-doat-giai-cong-nghe-hien-thi-tuong-tac-an-tuong-5159507.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Samsung Interactive Display WAFX-P Android OS chiến thắng trong số bình chọn cuối cùng của Sản phẩm tôi yêu 2026 nhờ ưu điểm về thiết kế và hiệu năng sử dụng.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/24/WAFX-P-002-L-Perspective-Black-4558-1684-1798046272.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=9YH3YuWdAy-5f_t_cxlq-g",
+     "also": [],
+     "time": "2027-01-01T15:00+07:00"
+    },
+    {
+     "title": "Cốc Cốc ra mắt ứng dụng bản đồ, cạnh tranh Google Maps",
+     "link": "https://vnexpress.net/coc-coc-ra-mat-ung-dung-ban-do-canh-tranh-google-maps-5162620.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Cốc Cốc Maps cung cấp tính năng tìm kiếm địa điểm, dẫn đường và cảnh báo giao thông miễn phí, hướng đến người dùng trong nước.",
+     "image": "https://i2-vnexpress.vnecdn.net/2027/01/01/wm1-wm1-coc-coc-1798783710-3578-1798783834.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=oTrxAgudpwMAgrvdzwNCQg",
+     "also": [],
+     "time": "2027-01-01T14:00+07:00"
+    },
+    {
+     "title": "Những hiện tượng đáng chú ý trên bầu trời năm 2027",
+     "link": "https://vnexpress.net/nhung-hien-tuong-dang-chu-y-tren-bau-troi-nam-2027-5162587.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Người yêu thiên văn có cơ hội quan sát nhiều hiện tượng hấp dẫn năm nay, bao gồm những trận mưa sao băng, siêu trăng, nhật thực và nguyệt thực.",
+     "image": "https://i2-vnexpress.vnecdn.net/2027/01/01/wm1trang17981265581798127122-1-9903-1528-1798776704.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=vn4lxAO6vfLAdRocbSB-Gw",
+     "also": [],
+     "time": "2027-01-01T13:00+07:00"
+    },
+    {
+     "title": "Mạng lưới chuyên gia AI Việt Nam toàn cầu mở đăng ký hoạt động đầu tiên",
+     "link": "https://vnexpress.net/mang-luoi-chuyen-gia-ai-viet-nam-toan-cau-mo-dang-ky-hoat-dong-dau-tien-5162597.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Bộ Khoa học và Công nghệ bắt đầu tiếp nhận đề xuất của các nhà khoa học, chuyên gia Việt Nam trong và ngoài nước nghiên cứu về AI và tham gia giảng dạy, hướng dẫn.",
+     "image": "https://i2-vnexpress.vnecdn.net/2027/01/01/wm1-dien-dan-ai-4-1797598709-9-9180-1314-1798779383.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=-OM7jYe9GKan3Eq8gLe5fw",
+     "also": [],
+     "time": "2027-01-01T12:18+07:00"
+    },
+    {
+     "title": "Giới công nghệ chạy đua đưa trung tâm dữ liệu ra biển",
+     "link": "https://vnexpress.net/gioi-cong-nghe-chay-dua-dua-trung-tam-du-lieu-ra-bien-5161533.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Nhiều công ty trên khắp thế giới đang phát triển và thử nghiệm trung tâm dữ liệu ngoài khơi nhằm tận dụng khả năng làm mát của nước biển và năng lượng tái tạo sản xuất tại chỗ.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/29/VNEData-1798536864-4886-1798537029.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=QQaeZJF4wOYOAeT0ULA_9g",
+     "also": [],
+     "time": "2027-01-01T12:00+07:00"
+    },
+    {
+     "title": "Trái Đất sẽ tiến gần Mặt Trời nhất vào ngày 2/1",
+     "link": "https://vnexpress.net/trai-dat-se-tien-gan-mat-troi-nhat-vao-ngay-2-1-5162415.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Dù Bắc bán cầu đang chìm trong giá rét mùa đông, ngày 2/1 đánh dấu thời điểm Trái Đất nằm sát Mặt Trời hơn bất kỳ thời điểm nào khác trong năm.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/VNEEarth-1798712637-5928-1798713737.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=TgBOBeDREqXhnyMXW9vLaA",
+     "also": [],
+     "time": "2027-01-01T10:00+07:00"
+    },
+    {
+     "title": "Elon Musk khoe robot hình người tự chơi bóng, bê sofa",
+     "link": "https://vnexpress.net/elon-musk-khoe-robot-hinh-nguoi-tu-choi-bong-be-sofa-5162512.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Robot Optimus Gen 3 của Elon Musk có thể tự chơi bóng, phối hợp bê sofa mà không cần con người điều khiển.",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/Optimus34-1798750998-1728-1798751104.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=9oHnh6HhHH7AsBQE5LMlmQ&t=image",
+     "also": [],
+     "time": "2027-01-01T08:00+07:00"
+    },
+    {
+     "title": "Thế giới công nghệ sẽ thay đổi ra sao năm 2027?",
+     "link": "https://vnexpress.net/the-gioi-cong-nghe-se-thay-doi-ra-sao-nam-2027-5161887.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "AI làm việc theo nhóm, tham gia khám phá khoa học và thay đổi cách con người dùng Internet, trong khi ranh giới thật - giả ngày càng mong manh.",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/Congnghetuonglai2027Nangluongv-1721-5320-1798623615.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=DprF2FgFpM_QEty9RRs2XA",
+     "also": [],
+     "time": "2027-01-01T00:00+07:00"
+    },
+    {
+     "title": "Robot hình người của VinDynamics phục vụ tại hai trung tâm thương mại lớn",
+     "link": "https://vnexpress.net/robot-hinh-nguoi-cua-vindynamics-phuc-vu-tai-hai-trung-tam-thuong-mai-lon-5162347.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Từ 31/12, bốn robot Dyno hoạt động tại Vincom Times City và Royal City, nhằm kiểm tra, cảnh báo bất thường liên quan tới an toàn, chất lượng biển báo.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/a2-1798705283-1656-1798705352.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tr7Kx7yjgIQhD_kAS1g_cw",
+     "also": [],
+     "time": "2026-12-31T16:00+07:00"
+    },
+    {
+     "title": "Chương trình truyền hình tôn vinh người làm khoa học công nghệ",
+     "link": "https://vnexpress.net/chuong-trinh-truyen-hinh-ton-vinh-nguoi-lam-khoa-hoc-cong-nghe-5162258.html",
+     "source": "VnExpress Số hóa",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Chương trình Khát vọng Hải đăng 2026 kể sáu câu chuyện về hành trình nghiên cứu, làm chủ công nghệ và ứng dụng khoa học vào đời sống.",
+     "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/uav-vn-1798693586-6301-1798693626.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Z8vlTr0VmpXEr4njFxeRZw",
+     "also": [],
+     "time": "2026-12-31T15:41+07:00"
+    }
+   ]
+  },
+  {
+   "id": "fashion",
+   "name": "Thời trang",
+   "digest": [],
+   "items": [
+    {
+     "title": "Tử vi 12 con giáp thứ Bảy ngày 2/1/2027",
+     "link": "https://bazaarvietnam.vn/tu-vi-12-con-giap-thu-bay-ngay-2-1-2027/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Hạnh phúc sẽ đến theo cách bất ngờ nhất nhưng đáng hoan nghênh. Đặc biệt với top 5 con giáp may mắn nhất hôm nay, các bạn có trực giác nhạy bén hơn nhiều. Vì vậy, khi một tình huống khiến lòng khó chịu, bạn đơn giản…",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/@nicolekidman-1.jpg",
+     "also": [
+      {
+       "source": "ELLE Việt Nam",
+       "link": "https://www.elle.vn/cung-hoang-dao/tu-vi-ngay-01-01-2027/"
+      }
+     ],
+     "time": "2027-01-02T04:00+07:00"
+    },
+    {
+     "title": "Chanel Spring 1999 Ready-to-Wear",
+     "link": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/chanel",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "https://assets.vogue.com/photos/6b227ac58a84fd150f7cff15/16:9/pass/00001-chanel-spring-1999-ready-to-wear-CN10007461-zora-star.jpg",
+     "also": [],
+     "time": "2027-01-02T06:12+07:00"
+    },
+    {
+     "title": "7 xu hướng makeup được dự đoán sẽ “lên ngôi” năm 2027",
+     "link": "https://www.elle.vn/xu-huong-lam-dep/xu-huong-makeup-duoc-du-doan-se-len-ngoi-nam-2027/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Từ những thay đổi trong kỹ thuật trang điểm đến sự trở lại của các sắc màu cá tính, thế giới làm đẹp đang xuất hiện nhiều chuyển động thú vị. Đâu là những xu hướng được dự đoán sẽ định hình diện mạo makeup trong năm…",
+     "image": "https://cdn.elle.vn/MwxTrKdpkFBQemQd4fFXypWBxWvgehkYrleSVkx_RWM/rs:fill:1200:630/sharpen:0.5/quality:85/2027/01/01/810702/xu-huong-makeup-duoc-du-doan-se-len-ngoi-nam-2027-thumb-social.jpg@jpeg",
+     "also": [],
+     "time": "2027-01-01T17:00+07:00"
+    },
+    {
+     "title": "The 6 Biggest Wellness Trends of 2027, Predicted By Experts",
+     "link": "https://www.vogue.com/article/2027-wellness-trends",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The new year is about getting hyperfocused on your overall health goals. From maximum optimization to the evolution of GLP-1s, here are the six biggest wellness trends that will be on everyone's minds next year.",
+     "image": "https://assets.vogue.com/photos/66c0d55d9c02316218f129e5/16:9/w_1280,c_limit/Lympatic%20Drainage.jpg",
+     "also": [],
+     "time": "2027-01-02T03:30+07:00"
+    },
+    {
+     "title": "Dự đoán những thiết kế giày dẫn đầu đường đua xu hướng 2027 từ sàn diễn",
+     "link": "https://www.elle.vn/xu-huong-thoi-trang/du-doan-xu-huong-giay-2027/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Mùa Xuân-Hè 2027, các nhà mốt mang đến nhiều thiết kế giày với những biến tấu mới về phom dáng, chất liệu và chi tiết trang trí, góp phần định hình xu hướng giày dép trong năm 2027.",
+     "image": "https://cdn.elle.vn/rD0IYehyretRthYSK_8oINCYfKQj3Eiyj6So_ZcGlVo/rs:fill:1200:630/sharpen:0.5/quality:85/2026/12/30/810325/thumbnail-social-21.png@jpeg",
+     "also": [],
+     "time": "2027-01-01T15:00+07:00"
+    },
+    {
+     "title": "Xu hướng du lịch 2027: Mở lối cho những hành trình tự do",
+     "link": "https://bazaarvietnam.vn/xu-huong-du-lich-2027-mo-loi-cho-nhung-hanh-trinh-tu-do/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Không còn những khuôn mẫu hay lịch trình cố định, du lịch năm 2027 là lời mời gọi mỗi người lắng nghe cảm xúc và khám phá thế giới bằng nhịp điệu riêng",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/Harpers-Bazaar-xu-huong-du-lich-2027_01.jpg",
+     "also": [],
+     "time": "2027-01-01T13:00+07:00"
+    },
+    {
+     "title": "Rama Duwaji Brought Meaningful Sparkle to New Year’s Eve in an Up-and-Coming Syrian Designer",
+     "link": "https://www.vogue.com/article/rama-duwaji-new-years-eve-ball-drop-zeina-issa-syrian-designer",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "The first lady of New York City stepped out alongside her husband, Mayor Zohran Mamdani, to the Times Square Ball Drop wearing a top decorated with coins by the Central Saint Martins graduate Zeina Issa.",
+     "image": "https://assets.vogue.com/photos/6b37d9767a43b72745d3469c/16:9/w_1280,c_limit/GettyImages-2312465012.jpg",
+     "also": [],
+     "time": "2027-01-02T00:14+07:00"
+    },
+    {
+     "title": "Phong cách đời thường đậm chất Seoul của Kim Seolhyun – cô ca sĩ Kim Min-hee trong “Dream Era”",
+     "link": "https://www.elle.vn/sao-style/phong-cach-kim-seolhyun-dream-era-2026/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Sau vai diễn trong Dream Era, Kim Seolhyun tiếp tục thu hút sự chú ý với diện mạo trẻ trung ngoài màn ảnh. Không chạy theo những xu hướng cầu kỳ, nữ diễn viên ưu tiên trang phục thoải mái, linh hoạt giữa màu sắc tươi…",
+     "image": "https://cdn.elle.vn/EbE4nNGa6ffdAzk6qAsz47UAaPdn5Mufczc6eD-6JWc/rs:fill:1200:630/sharpen:0.5/quality:85/2026/12/30/810251/thumbnail-2026-12-30t153137-254.jpg@jpeg",
+     "also": [],
+     "time": "2027-01-01T15:00+07:00"
+    },
+    {
+     "title": "Law Roach hé lộ anh chưa tính tiền stylist Zendaya suốt một thập kỷ qua",
+     "link": "https://bazaarvietnam.vn/law-roach-he-lo-anh-chua-tinh-tien-stylist-zendaya-suot-mot-thap-ky-qua/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "\"Khi tôi mới bắt đầu làm việc với Zendaya, mức thù lao cô ấy trả cho tôi là 350 đô la cho mỗi bộ trang phục,\" nhà tạo mẫu chia sẻ.",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/09/zendaya-le-trao-giai-emmy-2026-00-thumb.jpg",
+     "also": [],
+     "time": "2027-01-01T11:00+07:00"
+    },
+    {
+     "title": "A Yaser Shaw Scarf Is the Shortcut to Olsen Style",
+     "link": "https://www.vogue.com/article/yaser-shaw-scarf-olsen-style",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Forget the wine-stained handbags. Mary-Kate and Ashley Olsen’s favourite accessory is a handmade Kashmiri shawl.",
+     "image": "https://assets.vogue.com/photos/6b11c938f9979db0517cf040/16:9/w_1280,c_limit/Goff_Mary_Kate_and__4857187.jpg",
+     "also": [],
+     "time": "2027-01-01T21:00+07:00"
+    },
+    {
+     "title": "Lịch cắt tóc tháng 1/2027: Đổi diện mạo đầu năm, đón tài lộc và may mắn",
+     "link": "https://www.elle.vn/cung-hoang-dao/lich-cat-toc-thang-1-2027-elle/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Khởi đầu năm mới với một kiểu tóc mới là cách để bạn làm mới hình ảnh bản thân, tìm thêm nguồn cảm hứng và tự tin theo đuổi những mục tiêu phía trước. Lựa chọn ngày phù hợp để cắt tóc vào tháng đầu tiên của năm còn mang…",
+     "image": "https://cdn.elle.vn/ohyZKF7i-sDkW10bTGuBPFJAjN80z9m4Kluk3Zcb3nU/rs:fill:1200:630/sharpen:0.5/quality:85/2027/01/01/810685/lich-cat-toc-thang-1-2027-elle.jpg@jpeg",
+     "also": [],
+     "time": "2027-01-01T10:35+07:00"
+    },
+    {
+     "title": "Celebrity Style From 2007 Proves That Some Things Never Change",
+     "link": "https://www.vogue.com/slideshow/celebrity-style-2007-look-back",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "It’s been two decades since the first iPhone launched, the final Harry Potter novel came out, and Rihanna released “Umbrella.” But some things aren’t so different!",
+     "image": "https://assets.vogue.com/photos/6b11e50000e8bfe23438f9b7/16:9/w_1280,c_limit/2231102182",
+     "also": [],
+     "time": "2027-01-01T19:00+07:00"
+    },
+    {
+     "title": "5 xu hướng skincare định hướng cách chăm sóc da năm 2027",
+     "link": "https://www.elle.vn/xu-huong-lam-dep/xu-huong-skincare-2027/",
+     "source": "ELLE Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Ngành công nghiệp làm đẹp đang chứng kiến nhiều chuyển động mới trong khoa học, công nghệ và quan niệm chăm sóc da. Bước sang năm 2027, những thay đổi nào được dự đoán sẽ tiếp tục định hình cách chúng ta lựa chọn sản…",
+     "image": "https://cdn.elle.vn/774rXyZ44clyyOBbXs1zbOzgwaTdRcRknVoxqYx6vDM/rs:fill:1200:630/sharpen:0.5/quality:85/2027/01/01/810682/xu-huong-skincare-2027-thumb-social.jpg@jpeg",
+     "also": [],
+     "time": "2027-01-01T09:00+07:00"
+    },
+    {
+     "title": "13 Vogue Editors Share Their 2027 Fashion Resolutions",
+     "link": "https://www.vogue.com/article/vogue-editors-share-2027-fashion-resolutions",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "In 2027, the Vogue staff hopes to focus on wardrobe building blocks, adopt a uniform, and plan their outfits ahead of time.",
+     "image": "https://assets.vogue.com/photos/6b219b288a84fd150f7ce6e0/16:9/w_1280,c_limit/VO0526_Pajama_01.jpg",
+     "also": [],
+     "time": "2027-01-01T19:00+07:00"
+    },
+    {
+     "title": "Kering Chief Apologizes for Gucci Town Hall Comments: ‘I Went Too Far’",
+     "link": "https://wwd.com/fashion-news/designer-luxury/kering-chief-apology-gucci-town-hall-lvmh-reaction-1239516036/",
+     "source": "WWD",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Luca de Meo's apology dropped during a meeting of Christian Dior shareholders, at which Antoine Arnault appeared to address the controversy by underscoring LVMH's \"respect and admiration\" for its customers.",
+     "image": "https://wwd.com/wp-content/uploads/2025/06/R-DAM_1598935-CP-1.jpg?crop=0px%2C53px%2C2000px%2C1119px&resize=1000%2C563",
+     "also": [],
+     "time": "2026-12-30T23:44+07:00"
+    },
+    {
+     "title": "30+ Best Sweatshirts That Channel Off-Duty Ease",
+     "link": "https://www.vogue.com/article/best-hoodies-and-sweatshirts",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "There’s no denying the appeal of effortless style. Here are our picks for the best sweatshirts and hoodies to get the look.",
+     "image": "https://assets.vogue.com/photos/6b22bfef30a8bef3e7f9507c/16:9/w_1280,c_limit/121626_hoodies%20and%20sweatshirts%20blended_collage.jpg",
+     "also": [],
+     "time": "2027-01-01T18:00+07:00"
+    },
+    {
+     "title": "SkinBerry: A Berry-Powered Skin-Care Brand for Tweens and Teens",
+     "link": "https://fashionista.com/2026/12/skinberry-skin-care-brand",
+     "source": "Fashionista",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Founder Sarah LaGreca created gentle formulas specifically designed for 8- to 18-year-olds.",
+     "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMzA3/skinberry.jpg?profile=rss&x=47&y=7",
+     "also": [],
+     "time": "2026-12-30T22:30+07:00"
+    },
+    {
+     "title": "Năm phiên bản đồng hồ Louis Vuitton Tambour Spin Time mới",
+     "link": "https://bazaarvietnam.vn/nam-phien-ban-dong-ho-louis-vuitton-tambour-spin-time-moi/",
+     "source": "Harper's Bazaar Việt Nam",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Năm tạo tác thời gian Tambour Spin Time phô diễn khả năng kết hợp màu sắc, nghệ thuật chế tác thượng thừa, tinh thần du hành và không ngừng đổi mới của Louis Vuitton",
+     "image": "https://bazaarvietnam.vn/wp-content/uploads/2026/12/BZ-Dong-ho-Louis-Vuitton-Tambour-Spin-Time-ava.jpg",
+     "also": [],
+     "time": "2027-01-02T06:00+07:00"
+    },
+    {
+     "title": "From Longchamp To Chanel, These Are The 2027 It-Bags To Know",
+     "link": "https://www.vogue.com/article/vogue-editors-it-bags-2027",
+     "source": "Vogue",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Discover the best bags – both vintage and new – from the likes of Chanel, Longchamp, Gucci, Loewe and more.",
+     "image": "https://assets.vogue.com/photos/6b2418785d253df961da7aac/16:9/w_1280,c_limit/50820813",
+     "also": [],
+     "time": "2027-01-01T18:00+07:00"
+    },
+    {
+     "title": "In the Age of Algorithms, Teen Magazines Are Making a Comeback (Best of 2026)",
+     "link": "https://fashionista.com/2026/12/teen-magazine-revival-2",
+     "source": "Fashionista",
+     "lang": "en",
+     "paywall": false,
+     "summary": "While new print titles like WYouth and Cuqui champion analog content, Teen Vogue and Seventeen meet Zoomers and Gen Alphas where they are: online. Maybe this mix of formats is exactly what teen media has been missing.",
+     "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA2MDcy/teen-magazines.png?profile=rss",
+     "also": [],
+     "time": "2026-12-30T19:30+07:00"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "Tài chính thế giới",
+   "digest": [],
+   "items": [
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+     "also": [
+      {
+       "source": "CNBC Finance",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5"
+      }
+     ],
+     "time": "2027-01-01T11:10+07:00"
+    },
+    {
+     "title": "US, Israel Launch Fresh Air Strikes in Iran, Axios Reports",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "The US and Israel launched strikes against multiple targets in Iran, Axios reported Friday, plunging the US back into a conflict that has failed to force the government in Tehran to capitulate after nearly a year and…",
+     "image": "",
+     "also": [],
+     "time": "2027-01-02T05:49+07:00"
+    },
+    {
+     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU5abzVmNmFlZWdnZDBBRlVORi1CWF9DeDlSVEV3VzhZZ19BQXI4d2trcFlWZjgzNGxGV1lRa3lrNVQtRkllZERuR0FUb01yRlpxSDlxNktCZW1UT1FQUWdVMzBzRUh4bXdnbHpKUi1uamJKc1Y0NVJTQ1hNQU5NY3pBZFMxeUXSAYwBQVVfeXFMTjJGaTRKUUVab3R1Z3d0UGszYXRudDJ0R3NmT3RsTnQwbVVDZG9FYUVGYWlNUDkxcDFWZC14Umo5ajNvMVBXRmg5dmVQWjBTR09EYVM2ZEJGaTJVTFQ0UG5jVEVjYXEybnRFY1pxNnBUMzZWT29zVU15N3VnRExjYjY4ZkpaZ1RCU3FRQzg?oc=5",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-02T03:58+07:00"
+    },
+    {
+     "title": "Odd Lots: The Story of the Year That Was Overblown",
+     "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode. Tune in wherever you get your podcasts…",
+     "image": "",
+     "also": [],
+     "time": "2027-01-02T03:30+07:00"
+    },
+    {
+     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2FCNWJudmJFa3RleVR4cWRSRjJ6U05pQUNFQ3hkZ2h0Sl95S0FORFRxZGZ3SmF4aTZPQVRyMmI0d2M1eng1X2M3YWgxMHljY1ZhbE95MmlETkY0Y2g0TkNleEJzMWtwS0RTUGJEMDJfa1FKSkdoXzlZX09MeFZiSFFwUmtMb0V3VTBCV0VXZUpoNVh1aWcwMXNvSW52MjltcVoxdjFBcWdFeWdIWFHSAbMBQVVfeXFMT2xtZkJQOThtV2didHVDMUxaX29jcUhPVTR5eVBlRnJzSzVnM0U0RHBlQnp5V1dZVGJWeUVvcFVEVjFUaDdrQ0J2cnE4NWlYSl9uNVI1YXV1WVZMQmlob1NaRE10YUNZV2VTX0hMOEtrSXdRWnhULTZQdlpnZ212bVhRbVo4YXY3Y1hTOFhCYmFnaXFxejFSR3A4VWNRMlZhTHRVcHprbmVhSzRwQnVjSHNrdWc?oc=5",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T22:49+07:00"
+    },
+    {
+     "title": "Trump says ‘nothing imminent’ on Iran",
+     "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+     "source": "Financial Times",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T09:55+07:00"
+    },
+    {
+     "title": "Energy bills are soaring - here are four things you can do",
+     "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg",
+     "also": [],
+     "time": "2027-01-01T16:15+07:00"
+    },
+    {
+     "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Multistrategy hedge fund giant D.E. Shaw & Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence…",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T22:16+07:00"
+    },
+    {
+     "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXNKWHptRmwzVDBreGd3c3ZSNnJoU3RkLUpOMGtsdXlSTVR5d01KUFppX3ZHa25FYUVuZkhjX3VIVkxsRmJLYWk2VHN2ZW5MRThCZjBqcHNaSjdBT0VWejFXOVFCVlMwSmNTZndabi03UzRkSEV2Y05WS0lIclU2bVAzT0FWOUtWMXdGVFdKQi1qdk1jSVRoSXNtLVM1bTR1Y1lBWG95QmFnQdIBrwFBVV95cUxNcWlCOERqcjJEc2k4Tk5hMGFDR29ZcDBpR2MzWFA1R3EtenV6akk1UG1UNUFlanA1UkQyNFFBYUc0YnU4XzBZYVBXaHc4ck9JTEJYcTFjQUNJbE5CS2tua3l6NFgxYm04Q1lINnF0ZTk1bzhqZzQydXVJZ1FIWUpWTWIwYlBmUmpIbmJlZ0JfNG5NS1lGMC1Pbk9kWjIwckhLUmlZRWw1SjB0elZEbG93?oc=5",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T21:21+07:00"
+    },
+    {
+     "title": "Why it's getting easier to end your subscriptions",
+     "link": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99da/live/bd630560-faf9-11f1-83aa-1be806eb3ef7.jpg",
+     "also": [],
+     "time": "2027-01-01T13:41+07:00"
+    },
+    {
+     "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWktDZktvUHozWTY5S1VFeXFjZmZNRWdLT0paMnRCNjdubkdoUEdCS2pielp5dm9GZGd4M2I2ZHE1eFlDRGM5NVpSNkZlczFpTVY1RFo1dVBOSGVlVGM3eDhvU29WZjhvbEhDODN5UVZUVkJKRElqRENwZ3J6am9OcTItSUJJdmRCazRTSTRJWDhtV05nNnFadU0xcUhTOGRUWFdn?oc=5",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T21:12+07:00"
+    },
+    {
+     "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+     "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What’s one topic Joe and Tracy would love to cover but don’t have the time during the ongoing news cycle? Listen…",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T21:00+07:00"
+    },
+    {
+     "title": "Could you be entitled to a £100 energy payment?",
+     "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "lang": "en",
+     "paywall": false,
+     "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite…",
+     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6ddd/live/7e6e02f0-f87f-11f1-a177-cdd300155b36.jpg",
+     "also": [],
+     "time": "2027-01-01T13:18+07:00"
+    },
+    {
+     "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic…",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T20:44+07:00"
+    },
+    {
+     "title": "How Tokenization Can Bring Public Companies Onchain: A Conversation with Carlos Domingo - CNBC Help Center",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96Qk1zR1FmYzhQdHhWaTNqMDFKZHZWMFB2WndCMGpCNm5ESklKbG1vbmdQdk9pWU5iX3FOSFV1bXMtT1JoNUxMcTdUaFN2Zw?oc=5",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T18:50+07:00"
+    },
+    {
+     "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore…",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T19:04+07:00"
+    },
+    {
+     "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T18:00+07:00"
+    },
+    {
+     "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+     "link": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T18:32+07:00"
+    },
+    {
+     "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3F0anRGSmpMeW04MmQyWnczb01WLUQyaGRGakVBcUZ1eEYtVFJ1bDVSY0g4bV9kZ3k3RUZEY3l3S09DeW93cGRsZU1hOEc0VDlWYTlSY1Nqb2dtR1h2eGRzVkVaQXp2MlMxWEFnOXNCNDBHbVoyV0J1LXpMQ3pKWkhHeDRkb0VvLXEtMERFZzhpZEtVdndr0gGcAUFVX3lxTE9pTzE0a1dTbkE1clNOZ0dHbEZjbXlMQTA0elhJS1J5LXM4ZWdUNTNBTzdnanctSHhVa2I2SWJhMVdvRzl2bl9PNVRKenhoRWR6ZHRSUl9USXVwN25zZVRxMkp6SHJ1aVB0WFZuZTEycUVYTU8xQ1ZOa2hOMHJMdnlRQ184YmxzM2ZrZWVQTFlMZUxKQlQya2MxQncxWQ?oc=5",
+     "source": "CNBC Finance",
+     "lang": "en",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T17:53+07:00"
+    },
+    {
+     "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+     "source": "Bloomberg",
+     "lang": "en",
+     "paywall": true,
+     "summary": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue.",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T17:06+07:00"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Tài chính Việt Nam",
+   "digest": [],
+   "items": [
+    {
+     "title": "Lạng Sơn đón những đoàn khách du lịch đầu tiên năm 2027",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX1AtckpQVFZSbWpuVGNWYnZBMGNTSnBGMlNfdVpJRm9VTVFEQWl2UVE5YV9xbmRHdFZXNXZTMEpvYXZzMWN4MkFvcjk2U2ZQT19hZzdqeW9HZ3d4Y0lUZjVrM3RHYVVtR1doc2Iyb3F5em95NEtvT2ZScFhqMVIyd19NanEyRDg?oc=5",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [
+      {
+       "source": "Tuổi Trẻ Kinh doanh",
+       "link": "https://tuoitre.vn/tphcm-ron-rang-don-khach-quoc-te-dau-nam-ky-vong-but-pha-du-lich-2027-100270101093421477.htm"
+      }
+     ],
+     "time": "2027-01-01T18:17+07:00"
+    },
+    {
+     "title": "Trung Quốc sẽ đáp trả luật cấm nhập khẩu ôtô của Mỹ",
+     "link": "https://vnexpress.net/trung-quoc-se-dap-tra-luat-cam-nhap-khau-oto-cua-my-5162656.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Hôm 1/1, Trung Quốc cho biết sẽ có biện pháp đáp trả sau khi Tổng thống Trump ký luật cấm nhập ôtô Trung Quốc vào Mỹ ít nhất đến 2042.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/Anhmanhinh20270101luc155820-17-9300-2338-1798794005.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=7G3r4rlw9p2mZMJIg8jxfA",
+     "also": [
+      {
+       "source": "Tuổi Trẻ Kinh doanh",
+       "link": "https://tuoitre.vn/trung-quoc-tuyen-bo-dap-tra-vu-my-cam-nhap-khau-xe-100270101140027836.htm"
+      }
+     ],
+     "time": "2027-01-01T17:11+07:00"
+    },
+    {
+     "title": "Gia Lai đón chuyến bay đầu tiên trong năm mới 2027, khách Hàn Quốc 'xông đất'",
+     "link": "https://tuoitre.vn/gia-lai-don-chuyen-bay-dau-tien-trong-nam-moi-2027-khach-han-quoc-xong-dat-100270101111349904.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Sáng nay, chuyến bay khởi hành từ TP.HCM đã đưa 200 hành khách đến Gia Lai, trong đó có 20 du khách Hàn Quốc. Đây là chuyến bay mở màn năm mới 2027 tại sân bay Phù Cát.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/1/1798774241840438801987023217458843880198702321745887052690caf9ecf52c066f84bc4fd612f-1798776345779988751086-359-40-1678-2560-crop-17987782266081037923609.jpg",
+     "also": [
+      {
+       "source": "VnExpress Kinh doanh",
+       "link": "https://vnexpress.net/san-bay-phu-quoc-don-chuyen-bay-quoc-te-dau-tien-cua-nam-2027-5162576.html"
+      }
+     ],
+     "time": "2027-01-01T11:28+07:00"
+    },
+    {
+     "title": "Bị loại khỏi rổ VN-Diamond, một cổ phiếu bất động sản bất ngờ được các quỹ gom ròng gần 30 triệu đơn vị",
+     "link": "https://cafef.vn/bi-loai-khoi-ro-vn-diamond-mot-co-phieu-bat-dong-san-bat-ngo-duoc-cac-quy-gom-rong-gan-30-trieu-don-vi-188270101224701258.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Bất chấp việc bị loại khỏi rổ VN-Diamond trong kỳ cơ cấu tháng 11, cổ phiếu này lại dẫn đầu danh sách được các quỹ đầu tư mua ròng mạnh nhất thị trường xét theo khối lượng.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798818379828-17988183804301324159018.png",
+     "also": [],
+     "time": "2027-01-02T00:04+07:00"
+    },
+    {
+     "title": "Tin tức sáng 2-1: TP.HCM phấn đấu vào top 5 địa phương dẫn đầu về cải cách hành chính năm 2027",
+     "link": "https://tuoitre.vn/tin-tuc-sang-2-1-tphcm-phan-dau-vao-top-5-dia-phuong-dan-dau-ve-cai-cach-hanh-chinh-nam-2027-100270101220341065.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Một số tin tức đáng chú ý: Cấp nước Chợ Lớn bị truy thu thuế và chậm nộp; Công ty dệt may 69 năm tuổi chính thức đổi tên thành doanh nghiệp bất động sản; 103 quỹ cổ phiếu có hiệu suất âm, dòng tiền bị rút ròng tháng thứ…",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/1/tphcm-ruc-ro-chao-don-nam-moi-2027-anh-huu-duy-17987393498371376646647-404-144-864-1022-crop-1798844392090142864409.jpg",
+     "also": [],
+     "time": "2027-01-02T04:37+07:00"
+    },
+    {
+     "title": "Kinh tế thế giới năm 2026 và dự báo năm 2027",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TSkYtc3EtY1NGSWh6OTYxSTNvcFJYaHJNa2tIR05GR2Q4eFBIUHNOczhIcWNmc0VMOXo3VllBLUppU19PYjJWYmRRN3VzcFhSN21oUzZYaWNid1drVF9BQ0MwZzQ4M3FzdXQxcHZ1bmNGVkZlNzViZldQUC1Zc0U?oc=5",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-02T01:00+07:00"
+    },
+    {
+     "title": "Elon Musk có thêm gần 227 tỷ USD năm 2026",
+     "link": "https://vnexpress.net/elon-musk-co-them-gan-227-ty-usd-nam-2026-5162694.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Hết năm 2026, tỷ phú Elon Musk sở hữu 953,2 tỷ USD, tăng gần 227 tỷ USD so với đầu năm và vượt quy mô GDP dự báo của một số quốc gia.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/2026t162337z-rc26znau7izn-rtrm-6582-5119-1798811117.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wwPk8KwRtFKvN6OevniSqg",
+     "also": [],
+     "time": "2027-01-02T00:12+07:00"
+    },
+    {
+     "title": "Một \"cá mập\" đình đám trên thị trường chứng khoán Việt Nam bị rút ròng hơn 19.000 tỷ đồng trong 3 năm",
+     "link": "https://cafef.vn/mot-ca-map-dinh-dam-tren-thi-truong-chung-khoan-viet-nam-bi-rut-rong-hon-19000-ty-dong-trong-3-nam-188270101224555908.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Từng quản lý khối tài sản trị giá hơn 19.000 tỷ đồng, quy mô của quỹ ETF này đến cuối tháng 11/2026 chỉ còn gần 7.500 tỷ đồng.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798818350726-17988183529812076873026.png",
+     "also": [],
+     "time": "2027-01-02T00:03+07:00"
+    },
+    {
+     "title": "10 dấu ấn nổi bật Kinh tế - Xã hội năm 2026",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DT09iZ09nTmU4Q3laeVNMZ3hFaDBkbll5dU1DMDdSdVNyLWFwckxXVmRtWHRXUG1hdW9tRnFabU9XMHNQanRvSFBkblNsUV8zczBvUEV4WmFhQk41Yklob0dHN0V4VEplaXVxNU1RV2hiUENH?oc=5",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-02T00:36+07:00"
+    },
+    {
+     "title": "Năm mới, bạn hợp với kênh đầu tư nào?",
+     "link": "https://vnexpress.net/nam-moi-ban-hop-voi-kenh-dau-tu-nao-5161529.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "7 câu hỏi về thời gian, tài chính và phản ứng trước thua lỗ giúp bạn xác định nên tìm hiểu kênh đầu tư nào phù hợp cho năm mới.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/wm1-wm1-00567b5df0c0dcc54aa89e29d2-2581-9434-1798536868.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=k-7bplOH5527r174rJx8ww",
+     "also": [],
+     "time": "2027-01-02T00:05+07:00"
+    },
+    {
+     "title": "Gần 2 tỷ USD vốn ngoại đang chờ giải ngân vào chứng khoán Việt Nam",
+     "link": "https://cafef.vn/gan-2-ty-usd-von-ngoai-dang-cho-giai-ngan-vao-chung-khoan-viet-nam-1882701012244391.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Theo ước tính của VNDIRECT, khoảng 90% dòng vốn thụ động liên quan đến việc FTSE Russell nâng hạng thị trường chứng khoán Việt Nam sẽ được giải ngân trong năm 2027.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798818272764-17988182732551076852535.jpeg",
+     "also": [],
+     "time": "2027-01-02T00:01+07:00"
+    },
+    {
+     "title": "Đầu năm mới, có ngân hàng chào lãi suất tiết kiệm tới 9,5%/năm",
+     "link": "https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Lãi suất tiết kiệm trực tuyến bất ngờ vượt 9%/năm ngay ngày đầu năm 2027 tại một số ngân hàng nhờ các chương trình ưu đãi. Trong đó mức cao nhất lên tới 9,5%/năm đối với tiền gửi kỳ hạn 12-13 tháng.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/1/tien-gui-base64-17680923503831366352948-17722042083431734108360-17866311423722038718960-0-0-1005-1920-crop-1798817369211508676731.jpeg",
+     "also": [],
+     "time": "2027-01-01T23:01+07:00"
+    },
+    {
+     "title": "Tạp chí Kinh tế Việt Nam số 02-2025",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15dDRPSnNKTmNXVENDdnVhcjBCeXlOYWZtUGUxdmQ3bVlTaEI0V2VPU3VEYTdPT2VvNTZhNUhLeUJGbC1wZG9NYWMwNzJkOE5RM0NWQkJleVp4T053XzBGNTRVd3pTellxTFBzTlNMYUJBWDFDTzZTQ1pDMG8?oc=5",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T23:56+07:00"
+    },
+    {
+     "title": "Thu ngân sách vượt 1 triệu tỉ đồng, TP.HCM có thêm dư địa để phát triển",
+     "link": "https://tuoitre.vn/thu-ngan-sach-vuot-1-trieu-ti-dong-tphcm-co-them-du-dia-de-phat-trien-10027010119433013.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Tổng thu ngân sách nhà nước trên địa bàn TP.HCM năm 2026 đã cán mốc kỷ lục: 1.001.158 tỉ đồng. Trong đó có đến 31 doanh nghiệp nộp thuế trên 3.000 tỉ đồng, trong khi năm 2025 chỉ có 16 doanh nghiệp đạt mức này.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/1/h2-1788837253490133459838-1798805684285148983016-14-0-396-730-crop-179880569744247382822.jpg",
+     "also": [],
+     "time": "2027-01-01T21:49+07:00"
+    },
+    {
+     "title": "Chủ tịch Hodeco và người thân bị bán giải chấp hơn 4 triệu cổ phiếu HDC",
+     "link": "https://cafef.vn/chu-tich-hodeco-va-nguoi-than-bi-ban-giai-chap-hon-4-trieu-co-phieu-hdc-188270101185834057.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Ông Đoàn Hữu Thuận- Chủ tịch HĐQT của Hodeco cùng vợ, 2 con trai và con dâu vừa bị công ty chứng khoán bán giải chấp tổng cộng gần 4,4 triệu cổ phiếu HDC.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798804710496-17988047106981932140493.png",
+     "also": [],
+     "time": "2027-01-01T19:43+07:00"
+    },
+    {
+     "title": "Không trồng hạt dẻ cười, Việt Nam vẫn thu hơn nửa tỷ USD",
+     "link": "https://vnexpress.net/khong-trong-hat-de-cuoi-viet-nam-van-thu-hon-nua-ty-usd-5162557.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Gần như không có vùng trồng thương mại, Việt Nam vẫn thu khoảng 637 triệu USD từ xuất khẩu hạt dẻ cười trong 11 tháng, chủ yếu nhờ hàng chế biến.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/wm1-wm1-hat-de-1798770927-6042-1798771053.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=zJo-Bx-V8fjKDhtto2oU8w",
+     "also": [],
+     "time": "2027-01-01T16:00+07:00"
+    },
+    {
+     "title": "Lâm Đồng và bài toán vốn cho mở rộng không gian phát triển",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3NuQjl6R19fa3pmMmRhVFZjU1A1clpEUUxkM3lZR09vMkZlM3pKeXpXYU02ZThZaFBQdHF0SHdMVUFudk1fWG5fRnJOeDFsWEhZM19ocGxTeGdwUkNsMnhpYmJNckI3NnlFX180dWgxaGhtdE9BLWN3LU94UHJGWVZyT2NURk5GV29pd3MwdXZTdw?oc=5",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T21:52+07:00"
+    },
+    {
+     "title": "Đã đến lúc doanh nghiệp công nghệ Việt bứt phá ra toàn cầu",
+     "link": "https://tuoitre.vn/da-den-luc-doanh-nghiep-cong-nghe-viet-but-pha-ra-toan-cau-100270101161129739.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Chưa bao giờ cơ hội để doanh nghiệp công nghệ Việt Nam vươn ra toàn cầu lại rộng mở và cấp bách như lúc này.",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/1/doanh-nghiep-cong-nghe-dthien-17987941983202069629408-193-0-1533-2560-crop-1798794367031721282585.jpg",
+     "also": [],
+     "time": "2027-01-01T21:13+07:00"
+    },
+    {
+     "title": "Dabaco đặt mục tiêu lãi sau thuế hơn 1.200 tỷ đồng năm 2027",
+     "link": "https://cafef.vn/dabaco-dat-muc-tieu-lai-sau-thue-hon-1200-ty-dong-nam-2027-188270101185309912.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Dabaco lên kế hoạch sản xuất kinh doanh năm 2027 với mục tiêu tổng doanh thu dự kiến đạt 33.824 tỷ đồng và lợi nhuận sau thuế 1.239 tỷ đồng.",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798804395306-1798804395483642148001.jpg",
+     "also": [],
+     "time": "2027-01-01T18:53+07:00"
+    },
+    {
+     "title": "Tasco Auto: 'Chúng tôi phải hoàn thành cả hệ sinh thái phục vụ người đi xe'",
+     "link": "https://vnexpress.net/tasco-auto-chung-toi-phai-hoan-thanh-ca-he-sinh-thai-phuc-vu-nguoi-di-xe-5162596.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Tasco Auto sẽ đầu tư và phát triển 10.000 trụ sạc đến 2030, phủ 34 địa phương, cao tốc Bắc - Nam, xem đây là động lực để thúc đẩy doanh thu mảng xe điện, theo CEO Hoàng Anh Tuấn.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/2aOboRNVkWcwPH76tDUQK527y08pUx-9557-9987-1798788544.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=khdsUFqWdxZht3kw4FjGQw",
+     "also": [],
+     "time": "2027-01-01T14:45+07:00"
+    },
+    {
+     "title": "Facebooker 'dạy làm giàu' Tần Nguyễn lập 3 doanh nghiệp, 2 công ty đã quyết định giải thể",
+     "link": "https://tuoitre.vn/facebooker-day-lam-giau-tan-nguyen-lap-3-doanh-nghiep-2-cong-ty-da-quyet-dinh-giai-the-100270101203619897.htm",
+     "source": "Tuổi Trẻ Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Được biết đến qua các video chia sẻ kinh nghiệm đầu tư, kinh doanh và làm giàu trên mạng xã hội, ông Nguyễn Văn Tần (Facebooker Tần Nguyễn) từng thành lập ba doanh nghiệp, sở hữu từ 90-98% vốn điều lệ. Trong đó, hai…",
+     "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/1/base64-1798687530700983298053-1798810114920286288607-19-0-401-730-crop-1798810134712988363005.png",
+     "also": [],
+     "time": "2027-01-01T21:02+07:00"
+    },
+    {
+     "title": "Trung Quốc tung trợ cấp kích cầu xe điện 2027, cổ phiếu nhiều hãng bứt tốc",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTdFcUtqeE1ScGJHdGVPMlJlS0NjZlJuZlFYaVFNdm14YTdVQV90YVY0V0RHTkJsdXJ0elN0UHdXTVpLVy1ERkhTNUlyM2w1dnFhMXhLZTVfbG5pNEhzRFRIZU9MX0FFSjlNQXJYVy1scnRLclFYM0NxLVVKSlc5dmNuSkF3UWxlSkptVk9oNGJFejZDbDZXYS1YRkYyX3dwSUpCT3ZOWVZWb096MFE?oc=5",
+     "source": "VnEconomy",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "",
+     "image": "",
+     "also": [],
+     "time": "2027-01-01T19:11+07:00"
+    },
+    {
+     "title": "Năm 2026, MobiFone đạt lợi nhuận cao nhất kể từ ngày thành lập",
+     "link": "https://cafef.vn/loi-nhuan-mobifone-len-dinh-lich-su-trong-nam-2026-dung-thu-2-toan-nganh-vien-thong-188270101185141192.chn",
+     "source": "CafeF",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Khép lại năm 2026 - năm đầu tiên triển khai Chiến lược phát triển đến năm 2030, tầm nhìn 2045, Tổng công ty Viễn thông MobiFone ghi nhận tổng doanh thu hợp nhất ước đạt 35.734 tỷ đồng và lợi nhuận trước thuế hợp nhất…",
+     "image": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798813998224-17988139985741063043607.png",
+     "also": [],
+     "time": "2027-01-01T18:52+07:00"
+    },
+    {
+     "title": "Tôm hùm, cua hoàng đế đắt chưa từng có",
+     "link": "https://vnexpress.net/tom-hum-cua-hoang-de-dat-chua-tung-co-5162526.html",
+     "source": "VnExpress Kinh doanh",
+     "lang": "vi",
+     "paywall": false,
+     "summary": "Muốn tiết kiệm khi đãi tiệc năm mới, chị Hoa ở phường Tân Định chuyển từ tôm hùm bông sang mua tôm hùm xanh, nhưng vẫn bất ngờ vì giá chạm 2 triệu đồng một kg.",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/cua-1798765198-4523-1798765768.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=IFIlHpenJH0H1Th9eCQ4vA",
+     "also": [],
+     "time": "2027-01-01T11:16+07:00"
+    }
+   ]
+  }
+ ],
+ "health": [
+  {
+   "name": "TechCrunch AI",
+   "status": "direct",
+   "count": 3,
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "status": "direct",
+   "count": 10,
+   "topic": "tech"
+  },
+  {
+   "name": "MIT Technology Review",
+   "status": "direct",
+   "count": 2,
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica AI",
+   "status": "direct",
+   "count": 1,
+   "topic": "tech"
+  },
+  {
+   "name": "VnExpress Số hóa",
+   "status": "direct",
+   "count": 25,
+   "topic": "tech"
+  },
+  {
+   "name": "Tuổi Trẻ Công nghệ",
+   "status": "direct",
+   "count": 1,
+   "topic": "tech"
+  },
+  {
+   "name": "Vogue",
+   "status": "direct",
+   "count": 25,
+   "topic": "fashion"
+  },
+  {
+   "name": "WWD",
+   "status": "direct",
+   "count": 7,
+   "topic": "fashion"
+  },
+  {
+   "name": "Fashionista",
+   "status": "direct",
+   "count": 5,
+   "topic": "fashion"
+  },
+  {
+   "name": "The Guardian Fashion",
+   "status": "direct",
+   "count": 4,
+   "topic": "fashion"
+  },
+  {
+   "name": "ELLE Việt Nam",
+   "status": "direct",
+   "count": 10,
+   "topic": "fashion"
+  },
+  {
+   "name": "Harper's Bazaar Việt Nam",
+   "status": "direct",
+   "count": 25,
+   "topic": "fashion"
+  },
+  {
+   "name": "CNBC Finance",
+   "status": "backup",
+   "count": 25,
+   "topic": "world"
+  },
+  {
+   "name": "BBC Business",
+   "status": "direct",
+   "count": 11,
+   "topic": "world"
+  },
+  {
+   "name": "Financial Times",
+   "status": "direct",
+   "count": 4,
+   "topic": "world"
+  },
+  {
+   "name": "Bloomberg",
+   "status": "direct",
+   "count": 11,
+   "topic": "world"
+  },
+  {
+   "name": "VnExpress Kinh doanh",
+   "status": "direct",
+   "count": 15,
+   "topic": "vietnam"
+  },
+  {
+   "name": "VnEconomy",
+   "status": "backup",
+   "count": 25,
+   "topic": "vietnam"
+  },
+  {
+   "name": "CafeF",
+   "status": "direct",
+   "count": 22,
+   "topic": "vietnam"
+  },
+  {
+   "name": "Tuổi Trẻ Kinh doanh",
+   "status": "direct",
+   "count": 25,
+   "topic": "vietnam"
+  }
+ ]
+}
